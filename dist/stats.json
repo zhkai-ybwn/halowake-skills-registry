@@ -1,20 +1,20 @@
 {
-  "totalSkills": 20835,
+  "totalSkills": 20927,
   "totalBundles": 2,
   "totalSubSkills": 34,
   "byStage": {
-    "requirement": 4491,
-    "design": 5618,
-    "delivery": 1983,
-    "coding": 7921,
-    "testing": 822
+    "requirement": 4501,
+    "design": 5638,
+    "delivery": 1990,
+    "coding": 7969,
+    "testing": 829
   },
   "byBadge": {
     "verified": 36,
     "community": 1957,
-    "trending": 7874,
-    "security": 10968
+    "trending": 7927,
+    "security": 11007
   },
   "avgHalowakeScore": 83,
-  "updatedAt": "2026-12-03T07:15:23.499Z"
+  "updatedAt": "2026-12-04T07:54:59.054Z"
 }
