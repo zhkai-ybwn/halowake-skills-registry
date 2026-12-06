@@ -662554,8 +662554,8 @@
         ],
         "example": "Compare two platforms (one discover and one run per source, small limits, results to disk):",
         "sourceUrl": "https://github.com/sandbaseai/cli/blob/HEAD/skills/sandbase/SKILL.md",
-        "sourceHash": "ea4f7d0e7048f5cd92d281e9e449e99920d9b1593c884f76ae3e81b534fb7388",
-        "extractedAt": 1793947364340
+        "sourceHash": "32cc12820efea3df1c5d49eb36f1e725f2ccea57025af2e442d9c5612e815cd2",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -662637,8 +662637,8 @@
       "howToUse": "Generate SITF-compliant attack flow JSON files from attack descriptions or incident reports. Use when analyzing supply chain attacks, breaches, or security incidents.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Generate SITF-compliant attack flow JSON files from attack descriptions or incident reports. Use when analyzing supply chain attacks, breaches, or security incidents.",
-        "trigger": "Generate SITF-compliant attack flow JSON files from attack descriptions or incident reports. Use when analyzing supply chain attacks, breaches, or security incidents.",
+        "summary": "Map a software supply chain, CI/CD, or SDLC security incident to SITF (SDLC Infrastructure Threat Framework) techniques and generate an attack flow JSON for the SITF flow builder, with the risks and controls that would have stopped it. Use when analyzing or reconstructing an attack on developer endpoints or IDEs, GitHub/GitLab repositories, GitHub Actions or other CI/CD pipelines, package or…",
+        "trigger": "Map a software supply chain, CI/CD, or SDLC security incident to SITF (SDLC Infrastructure Threat Framework) techniques and generate an attack flow JSON for the SITF flow builder, with the risks and controls that would have stopped it. Use when analyzing or reconstructing an attack on developer endpoints or IDEs, GitHub/GitLab repositories, GitHub Actions or other CI/CD pipelines, package or…",
         "steps": [
           "attack-name: Identifier for the attack (e.g., \"s1ngularity\", \"solarwinds\")",
           "source: URL, local file path (report, write-up), \"websearch\" for auto-research, or omit to use conversation context. A name plus a document (\"X, and use this report to augment\") means: research X and fold in the document",
@@ -662646,8 +662646,8 @@
         ],
         "example": "/attack-flow ultralytics websearch",
         "sourceUrl": "https://github.com/wiz-sec-public/SITF/blob/HEAD/.claude/skills/attack-flow/SKILL.md",
-        "sourceHash": "061702c35b91cf5170d579f10fe21cba921d759bebe82b1d9b1e4ce052e70042",
-        "extractedAt": 1793947363465
+        "sourceHash": "1119ab2a996f2edafe01de6bbfc68c70ac5d133ec939aa5da7f9a0ceb6c34928",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -662686,8 +662686,8 @@
       "howToUse": "Generate SITF-compliant attack flow JSON from red team or pentest reports. Accepts report files, URLs, or pasted findings. Use when documenting offensive security engagements.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Generate SITF-compliant attack flow JSON from red team or pentest reports. Accepts report files, URLs, or pasted findings. Use when documenting offensive security engagements.",
-        "trigger": "Generate SITF-compliant attack flow JSON from red team or pentest reports. Accepts report files, URLs, or pasted findings. Use when documenting offensive security engagements.",
+        "summary": "Map a red team, pentest, or purple team engagement against SDLC infrastructure (CI/CD pipelines, GitHub Actions, GitLab runners, VCS, registries, developer endpoints, build systems) to SITF (SDLC Infrastructure Threat Framework) techniques and generate an attack flow JSON with defensive recommendations. Use when documenting or reporting offensive security findings in software delivery…",
+        "trigger": "Map a red team, pentest, or purple team engagement against SDLC infrastructure (CI/CD pipelines, GitHub Actions, GitLab runners, VCS, registries, developer endpoints, build systems) to SITF (SDLC Infrastructure Threat Framework) techniques and generate an attack flow JSON with defensive recommendations. Use when documenting or reporting offensive security findings in software delivery…",
         "steps": [
           "engagement-name: Identifier for the engagement (e.g., \"acme-2026q1\", \"client-sdlc-audit\")",
           "source: One of:",
@@ -662696,8 +662696,8 @@
           "Omit to paste report text directly in conversation"
         ],
         "sourceUrl": "https://github.com/wiz-sec-public/SITF/blob/HEAD/.claude/skills/red-team-flow/SKILL.md",
-        "sourceHash": "9171cf0a5cac96e33dd38941b5f8e71354ce9376145b2c2705e8197a50a63141",
-        "extractedAt": 1793947363466
+        "sourceHash": "3d09ebff50af53f30558f22de02f799a14e206bc0bfceb980b2dbc0c583bc5d1",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -662736,15 +662736,16 @@
       "howToUse": "description: Description of the attack step or gap",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "name: technique-proposal description: Generate a PR-ready technique proposal when an attack step doesn't map to existing SITF techniques. Use after /attack-flow identifies technique gaps. argument",
+        "summary": "Propose a new SITF (SDLC Infrastructure Threat Framework) technique, with enabling risks, protective and detective controls, and OWASP SPVS and MITRE ATT&CK mappings, as a PR-ready techniques.json entry. Use when an attack step against CI/CD, VCS, registry, developer endpoint, or production cloud infrastructure does not map to an existing SITF technique, typically after /attack-flow or…",
+        "trigger": "Propose a new SITF (SDLC Infrastructure Threat Framework) technique, with enabling risks, protective and detective controls, and OWASP SPVS and MITRE ATT&CK mappings, as a PR-ready techniques.json entry. Use when an attack step against CI/CD, VCS, registry, developer endpoint, or production cloud infrastructure does not map to an existing SITF technique, typically after /attack-flow or…",
         "steps": [
           "description: Description of the attack step or gap",
           "component: Target component (endpoint, vcs, cicd, registry, production) - optional, will be inferred if omitted"
         ],
         "example": "/technique-proposal \"Malware invokes AI CLI tools with permission-bypass flags to scan filesystem\" endpoint",
         "sourceUrl": "https://github.com/wiz-sec-public/SITF/blob/HEAD/.claude/skills/technique-proposal/SKILL.md",
-        "sourceHash": "ad23813aa32d7dfc1e782e6532f16efaf0b714a87322aede219882f715ce0243",
-        "extractedAt": 1793947363466
+        "sourceHash": "db9a1efc79b7416f1472354a9817a035619939e5642f1d52b206d4cd4b56e755",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -662942,8 +662943,8 @@
           "On macOS bdg opens a Chrome window by default; pass --headless when running unattended (it is the default over SSH, in CI and on Linux without a display)."
         ],
         "sourceUrl": "https://github.com/szymdzum/browser-debugger-cli/blob/HEAD/.claude/skills/bdg/SKILL.md",
-        "sourceHash": "151349522f510fa575164e1a99758915738438e4f27936cfe4903e133e5ccc43",
-        "extractedAt": 1793947368591
+        "sourceHash": "4a0a5787bd105f7a0dc115d6d0c6c64aa0fec0b54930128e5172a3c778cff447",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -662986,8 +662987,8 @@
         "trigger": "bdg's shipping workflow: take verified issues from the queue to merged PRs with coding subagents (implementer, fresh reviewer, fresh-agent test before merge), with bdg's commands, gates, conventions and fresh-agent test scenarios. Use when the user asks to work through issues, run a session or wave, ship a feature end to end, run a fresh-agent test round or exploratory sweep, or says 'jedziemy w…",
         "steps": [],
         "sourceUrl": "https://github.com/szymdzum/browser-debugger-cli/blob/HEAD/.claude/skills/ship/SKILL.md",
-        "sourceHash": "5a8fce5acff0857645c67629de0e7f725db409c10d989af14d3618876b43a5dc",
-        "extractedAt": 1793947368592
+        "sourceHash": "cbc36be6083a53435bbc351d6e2bad8a25d20339dde01fc79325b2c3872e3d73",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774035,14 +774036,14 @@
         "extractorVersion": 3,
         "summary": "Perform image-based product search on the 1688 platform. Use an image URL to find visually similar supplier products, returning title, price, minimum order quantity, monthly sales, repurchase rate, trade score, and seller identity. Triggered when users mention 1688 image search, 1688 visual search, find supplier by image, reverse image search 1688, 1688 product sourcing by image, or Alibaba 1688…",
         "steps": [
-          "API Endpoint: POST /alibaba1688/imageSearch (see references/api.md for full parameters, responses, and error codes)",
+          "API Endpoint: POST /api/v1/tools/research/alibaba1688/imageSearch (see references/api.md for full parameters, responses, and error codes)",
           "Python Script: python scripts/alibaba1688imagesearch.py ''",
-          "Prints the full JSON response to stdout"
+          "Saves the full response under nexscope///data/; prints full JSON up to 8 KB and a summary for larger responses. --inline prints all JSON; --no-cache requests live results. The default local query cache lasts 24 hours."
         ],
         "example": "Search 1688 for products visually similar to this image: https://m.media-amazon.com/images/I/719mRAn2VrL.ACSL1500.jpg",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-1688-search-by-image/SKILL.md",
-        "sourceHash": "4b73d991eca4e64d3d7c5c0aa014dafff3da130eaab8192a9f7bd5a095f78097",
-        "extractedAt": 1793077433444
+        "sourceHash": "6a9a8942f56c59e5e366a10e34185abf383305486009cc0aeaa8468c19456228",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774134,8 +774135,8 @@
         ],
         "example": "python scripts/amazonapi.py '{\"operation\":\"sb.listadgroups\",\"workspaceId\":\"user:42\",\"connectionId\":7}'",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-ads-manager/SKILL.md",
-        "sourceHash": "ad9ff4ccf9bc7cdf5adce663dcb2c19b2b68d27a564dadc9d4031604a1024c6f",
-        "extractedAt": 1793077433444
+        "sourceHash": "9906f40f4c3a0c5c0eeded2e450c4c4380b9701beb4f167cec13d97f4992b814",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774180,8 +774181,8 @@
         ],
         "example": "python scripts/amazonadsreportworkflow.py '{\"workspaceId\":\"user:42\",\"connectionId\":7,\"startDate\":\"2026-07-01\",\"endDate\":\"2026-07-31\",\"reportTypeId\":\"spCampaigns\",\"adProduct\":\"SPONSOREDPRODUCTS\",\"groupBy\":[\"campaign\"],\"columns\":[\"campaignId\",\"impressions\",\"clicks\"]}'",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-ads-reporting-api/SKILL.md",
-        "sourceHash": "a862d2712f6bcaa9b2c7d99127c446a8491d492ae54dc72f8e56bd6528a0abc3",
-        "extractedAt": 1793077433445
+        "sourceHash": "82e677ddb7efde7980a40d9e363d1c256d93935dfe733c9db3f04e4ff3b9fba1",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774230,8 +774231,8 @@
           "On an ambiguous timeout or upstream failure, do not retry automatically. Report the trace ID and reconcile state first."
         ],
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-ads-sp-insights-report/SKILL.md",
-        "sourceHash": "1c248ea302adabe91da266f196d9b85917aaac3df0629dc293365b1dec8ec453",
-        "extractedAt": 1793077433445
+        "sourceHash": "d9050073693246394b92620f81ed4806fde2d73a49afafecc8d49a1f37d84c00",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774277,8 +774278,8 @@
         ],
         "example": "python scripts/amazonconnection.py '{\"action\":\"connections\",\"workspaceId\":\"user:42\"}'",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-advertising-api/SKILL.md",
-        "sourceHash": "98561dd179c16e18ab059c46278b86362b38ce1626123926ad447b2655160bfb",
-        "extractedAt": 1793077433445
+        "sourceHash": "919eededbb7545b3ae5cdf15e9858bc5bcad126497be3dc428ec804b502c52f8",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774327,8 +774328,8 @@
         ],
         "example": "{ \"prompts\": [\"best wireless earbuds for running on Amazon US under $100\"] }",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-alexa-search/SKILL.md",
-        "sourceHash": "6374cde21a63b7f1679d27a7859127ccb80d30d32d9b1bcd39421b42ac93c8ff",
-        "extractedAt": 1793077433446
+        "sourceHash": "80a3ab3b17ead9b03259749cca39ed36d3815e6f59c7aa5d1a9f991dbc0a9112",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774378,8 +774379,8 @@
         ],
         "example": "asin: \"B0XXXXXXXX\", country: \"US\"",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-asin-keywords/SKILL.md",
-        "sourceHash": "80a280b42bd440690eea8308f8d48144db718c5937e5b06f4c21d0a05ee358d5",
-        "extractedAt": 1793077433446
+        "sourceHash": "93e48719be2d3549bc179c8ebd04fa75873b001118714c51382dfd90d6fed1a4",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774429,8 +774430,8 @@
         ],
         "example": "searchValue: \"B0XXX\", country: \"US\", last7d: false, startDate: \"2026-03-08\", endDate: \"2026-03-14\"",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-asin-traffic-summary/SKILL.md",
-        "sourceHash": "e7901b6168ec079a92646d5604124d23a2e2c2696edd1676292bf7c1ad4fdfa8",
-        "extractedAt": 1793077433446
+        "sourceHash": "ad4e8722f8fa98342cf07f31bd556acf2e05370f3954b7cea1554079598cbda1",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774480,8 +774481,8 @@
         ],
         "example": "{ \"keyword\": \"yoga mat\", \"marketplace\": \"US\", \"minUnits\": 500, \"order\": {\"field\": \"totalunits\", \"desc\": \"true\"} }",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-broad-product-search/SKILL.md",
-        "sourceHash": "4a6a496fa2160dd333a2afa51cd3faf68c512f61045277d6a49bf5d6ce052552",
-        "extractedAt": 1793077433447
+        "sourceHash": "3a070fc66a15f6e84317671076908373ff59240839dab8cb446a47e85019f168",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774531,8 +774532,8 @@
         ],
         "example": "python scripts/amazoncategorylookup.py --mode lookup '{\"marketId\":\"1\",\"nodeId\":\"-1\"}' python scripts/amazoncategorylookup.py --mode like '{\"marketId\":\"1\",\"nodeLabel\":\"Electronics\"}'",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-category-lookup/SKILL.md",
-        "sourceHash": "793983c8e16eac75d9be950b83961e1ba65e7111757186eb8ff0e7ca974604dd",
-        "extractedAt": 1793077433447
+        "sourceHash": "51305cedc60c24e3c5e36fb2db7103e1eb357c8bdeaa7472a7ab8a5bbd1673f4",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -774582,8 +774583,8 @@
         ],
         "example": "{ \"marketplace\": \"US\", \"asinList\": \"B072MQ5BRX,B08N5WRWNW\" }",
         "sourceUrl": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/HEAD/ecommerce-amazon-competitor-lookup/SKILL.md",
-        "sourceHash": "287b6515b3532f5bc165f2cedcc5e77a95ca20f5584a43848d44b21fa2b5fd7d",
-        "extractedAt": 1793077433447
+        "sourceHash": "dd4076cb92ce071450de9f1e243d7b0419c5d536e2a38748c06ac8dc22271c2e",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -779065,8 +779066,8 @@
           "When in doubt about which row fits, ask one question instead of guessing."
         ],
         "sourceUrl": "https://github.com/Calibre-Labs/reforge-ai-evals/blob/HEAD/skills/eval-guide/SKILL.md",
-        "sourceHash": "6931fe4537cf05296307121e5247c04759fe95ec6ee8ce503e1a76144f73b743",
-        "extractedAt": 1793821497720
+        "sourceHash": "e720251e8fae18fb85531152c4acc8b8e43062f8f54ab687e98aad251f9aea19",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -781816,15 +781817,15 @@
         "summary": "Production readiness audit that turns a demo into a real product. Built for apps shipped fast with AI coding tools (Lovable, Bolt, v0, Cursor, Claude Code). Auto-detects your stack and audits 5 domains (Frontend, Backend & Data, Auth & Security, Infrastructure, Operations), then produces a scored scorecard and a prioritized punch list with exact file paths and copy-paste fixes. Use before you go…",
         "steps": [
           "PASS: all checks pass, or only [LOW] findings remain.",
-          "WARN: 1-2 [MEDIUM]/[HIGH] findings, nothing that causes data loss, a breach, or extended downtime.",
+          "WARN: any [MEDIUM] or [HIGH] findings that do not meet the FAIL rule.",
           "FAIL: any [CRITICAL], or 3+ [HIGH] in the domain. Must be fixed before real users touch this.",
           "Require a clean git state. No .git, or uncommitted changes present? Say so and recommend committing first so every change is reversible. Do not edit until the user confirms.",
           "Confirm each file before writing. Show what you will change and where. No silent bulk edits.",
           "Never touch secrets or production config blindly. Rotating a leaked key, changing a database URL, writing an RLS policy against real data, or editing deploy settings is the user's call. Guide them, do not perform it."
         ],
         "sourceUrl": "https://github.com/Wunderlandmedia/launchworthy/blob/HEAD/skills/launchworthy/SKILL.md",
-        "sourceHash": "0844998e6cebd4040795c9bb19e296ca519df4d8630fe23484e402dcca9dbf0e",
-        "extractedAt": 1793821495604
+        "sourceHash": "af97904965a3254e2c9dfb9ab163bcb000189a8ae1f61b9e92303b38bdf6c8cb",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783323,8 +783324,8 @@
           "Search for related alerts: getalerts with a recent time range. Pass ISO 8601 timestamps computed from the current date — e.g. createdafter=\"2026-07-03T00:00:00Z\", createdbefore=\"2026-07-10T00:00:00Z\" for a 7-day window…"
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/analyze-root-cause/SKILL.md",
-        "sourceHash": "432ae7ec457f47fc270a4a29be94a01a86a411e7149d27fd99f1d894751b7f22",
-        "extractedAt": 1793339248558
+        "sourceHash": "48b1ac4c6f65701814d7cca38e131bdf2ea63757f2618007536c3a359d01dac0",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783366,8 +783367,8 @@
         "summary": "Check the health of a data table/asset using Monte Carlo. Activates on \"how is table X\", \"check health of X\", \"is X healthy\", \"status of X\", \"check on X table\", or any health/status question about a data asset.",
         "steps": [],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/asset-health/SKILL.md",
-        "sourceHash": "e7894f130d8df292bc6c96957c6ca574c002ef155e93e55cc2b810f0f8c25e6a",
-        "extractedAt": 1793339248558
+        "sourceHash": "1ebef8f6ca2535c6e7836f06a0206a88882eae98608413e2c767be5ed609ed50",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783416,8 +783417,8 @@
           "Draw on references/triage-stages.md to propose a workflow structure that fits their goals. Present it for review — not as a finished document, but as a proposed approach — and iterate until they're happy."
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/automated-triage/SKILL.md",
-        "sourceHash": "b78a80b674f4bf47d99786cbd0885ac68a366e9e1ed7b845d854188a941986c6",
-        "extractedAt": 1793339248559
+        "sourceHash": "cbc69ea29dd2a68af506e4c1acc07a42e678daf8a8fdc4dc2023efc017003615",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783512,13 +783513,13 @@
           "Specific asset known (from file context or user mention) → proceed to Step 3",
           "Active incident, no scope → ask: \"Want me to check recent alerts? Any specific time range or severity?\"",
           "Coverage/monitoring, no scope → ask: \"Which warehouse should I look at, or should I check across all?\"",
-          "General/exploratory → present the categories: \"I can help with: (1) investigating active alerts or data issues, (2) analyzing monitoring coverage and creating monitors, or (3) checking the health of specific tables.…",
+          "General/exploratory → present the categories: \"I can help with: (1) investigating active alerts or data issues, (2) analyzing monitoring coverage and creating monitors, (3) checking the health of specific tables, (4)…",
           "Specific asset → call getalerts with the table's MCON or name filter, and getmonitors for that table",
           "Active incident with scope → call getalerts with the user's time range / severity filters"
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/context-detection/SKILL.md",
-        "sourceHash": "37dddfa67c33eeac6f64a5a21a347072f972935a7ac1e0c47b213ed46692709c",
-        "extractedAt": 1793339248560
+        "sourceHash": "c6e2fd96adfc8730dd10f09704b44a2cc7bc20408f6344464d5b842404146f84",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783611,8 +783612,8 @@
           "User is editing a dbt model — defer to prevent skill (auto-activates via hooks)"
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/incident-response/SKILL.md",
-        "sourceHash": "21de933bbf823eb891bd7e13e3b55ab7b01f725234df8f2dabd43ccc95c99170",
-        "extractedAt": 1793339248561
+        "sourceHash": "2b6e51d16f97536c640c3928e03e29c9692e7664d0530a747809b5203edb0480",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783661,8 +783662,8 @@
           "Propose dependency-file edits and wait for approval — install SDK + instrumentors at compatible versions (live-fetched from PyPI; fail closed and ask the user to consult…"
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/instrument-agent/SKILL.md",
-        "sourceHash": "6ed1c7b5194f76fa0dd88f2549100ea6e99c0f9805ce8d5f76f0d5492337d81b",
-        "extractedAt": 1793339248561
+        "sourceHash": "0cb05fafb68c978e1492657136740fa46ab41495b72a3ed57d1a4943b20f9312",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783711,8 +783712,8 @@
           "metric: ask for the metric to track if not provided (e.g. row count, null rate, freshness, custom metric expression)"
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/manage-mac/SKILL.md",
-        "sourceHash": "fcf678ffc7cb66f3a411b2761cfdb7993d692cf75d914ca3ad056e47ee7ba716",
-        "extractedAt": 1793339248562
+        "sourceHash": "5107fa40e6ceef2fb8e12e6c7d4040c19082fe90c6edfd8ff9244765740009a2",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783759,8 +783760,8 @@
           "If no use cases --> proceed to the Importance-based fallback (below)."
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/monitoring-advisor/SKILL.md",
-        "sourceHash": "daa3e162ecc9cc06709f2b3351cdc65e94c32e5f61243238622ec132f47bafc0",
-        "extractedAt": 1793339248563
+        "sourceHash": "3adb75615174657c44beb079c5c4d02bbd0aec68c34f8de6cf4057017ac2ea47",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783799,19 +783800,19 @@
       "howToUse": "getcurrentuser: identify the account; stop if accountfrozen. Confirm account ambiguity.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "name: monte-carlo-onboarding description: Connect warehouses, BI tools (Tableau, Looker, Power BI) and custom connectors to Monte Carlo with API v2 tools: show what exists, reference credentials,",
+        "summary": "Connect warehouses, BI tools (Tableau, Looker, Power BI) and custom connectors to Monte Carlo with API v2 tools: show what exists, reference credentials, create, validate and fix connections. Use to onboard platforms or generate Terraform or scripts.",
         "steps": [
           "getcurrentuser: identify the account; stop if accountfrozen. Confirm account ambiguity.",
           "listdeployments, listcollectionagents, listcollectiondatastores, listwarehouses, listbicontainers (when served) and listconnections. Also listconnectiontypes, which takes no arguments and reports what the account can…",
-          "Check support first, from the tool schemas in this session as the connection-inputs support section describes, before any other question about it. When the integration cannot be connected through these tools on any…",
+          "Check support first, from listconnectiontypes as the connection-inputs support section describes, before any other question about it. When the integration cannot be connected through these tools on any deployment, or…",
           "Resolve the route (Step 1): reuse a compatible deployment from the inventory where one fits. Integrations that fit the same deployment share it; do not create one per integration.",
           "Credentials, warehouse or BI container, connection, validation (Steps 2 to 5) run per integration. The inputs checklist (rule 8) covers every integration in the plan, and missing values for all of them are asked in one…",
           "Infer the integration's cloud and region from reliable existing information; otherwise ask only when needed to choose or configure the route. Do not infer an agent's cloud from the product name (Snowflake runs on…"
         ],
         "example": "Discover account, capabilities, deployments and connections. Infer Snowflake's cloud/region where possible. Reuse a verified existing connection instead of creating one.",
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/onboarding/SKILL.md",
-        "sourceHash": "e39603f370785a8ad15c1f1bf3040fa93b5148ae7363db076457ed68a37ace65",
-        "extractedAt": 1793339248564
+        "sourceHash": "5459feb23e06d706827d8d2ae583e803bcef9309fcd27441b02c1185fb489f94",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783860,8 +783861,8 @@
           "Look for: high avgDuration, negative runDurationTrend7d, high failure rates"
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/performance-diagnosis/SKILL.md",
-        "sourceHash": "8f1417047406c37ccb7cb6a73ed69196a06f61e87f678ed8ee1fcfdb9ee3d474",
-        "extractedAt": 1793339248565
+        "sourceHash": "4b9e461d9c5ff1f462d09ab3718c6c1ab0b4c44141c68cf44002945970e70d31",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -783906,8 +783907,8 @@
           "Stop-the-world signals. If the table is already on fire (active critical alerts firing, freshness severely stale), say so in one short line before W2."
         ],
         "sourceUrl": "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/HEAD/skills/prevent/SKILL.md",
-        "sourceHash": "3b7df608864183396a309f7e6b954aa4ff33111e4274a198bdcc4c66886a8d3b",
-        "extractedAt": 1793339248566
+        "sourceHash": "c760f7a04f46b462e7897ef88bc597a208aaf2c10f323d4b8cfde8bd12d7f039",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -784044,8 +784045,8 @@
         "trigger": "Orchestrate evidence-first engineering for WeChat and other mini programs from a vague idea or existing repository through project discovery, product specification, architecture, implementation, debugging, device adaptation, verification, and release readiness. Use when users ask to build a mini program from zero to one, take over an existing mini-program project, deliver a cross-stage feature,…",
         "steps": [],
         "sourceUrl": "https://github.com/NocodeMrLi/mini-program-engineering-skill-suite/blob/HEAD/SKILL.md",
-        "sourceHash": "1e9d70eafa009668f8a6fa65e5e740c2c063a781e5d420992cdf8e39d3e43f00",
-        "extractedAt": 1793339249795
+        "sourceHash": "18b5ea4a4cd5dd05097b9387ca36ff1d490d6375a1d45d34f30b15c9a5ad7a8c",
+        "extractedAt": 1796542192846
       },
       "compatibleAgents": [],
       "isBundle": false,
