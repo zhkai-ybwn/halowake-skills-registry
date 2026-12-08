@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": 1796695108000,
+  "updatedAt": 1796754121834,
   "description": "Halowake Skills Registry: curated skills and community source pointers",
   "skills": [
     {
@@ -18,12 +18,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/brainstorming",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -40,7 +40,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/brainstorming/SKILL.md",
         "sourceHash": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
-        "extractedAt": 1796695123856
+        "extractedAt": 1796754142609
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -61,12 +61,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/diagnosing-superpowers",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -91,7 +91,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/diagnosing-superpowers/SKILL.md",
         "sourceHash": "3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886",
-        "extractedAt": 1796695123857
+        "extractedAt": 1796754142609
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112,12 +112,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/dispatching-parallel-agents",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -135,7 +135,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/dispatching-parallel-agents/SKILL.md",
         "sourceHash": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-        "extractedAt": 1796695123857
+        "extractedAt": 1796754142610
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -156,12 +156,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/executing-plans",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -183,7 +183,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/executing-plans/SKILL.md",
         "sourceHash": "deaf176fa179827e80f2ea3101db3ea90fdf562ebef340eba761e4687940f5f5",
-        "extractedAt": 1796695123858
+        "extractedAt": 1796754142611
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -204,12 +204,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/finishing-a-development-branch",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -234,7 +234,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/finishing-a-development-branch/SKILL.md",
         "sourceHash": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
-        "extractedAt": 1796695123858
+        "extractedAt": 1796754142612
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -255,12 +255,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/receiving-code-review",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -279,7 +279,7 @@
         "example": "Reviewer: \"Remove legacy code\" ❌ \"You're absolutely right! Let me remove that...\"",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/receiving-code-review/SKILL.md",
         "sourceHash": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
-        "extractedAt": 1796695123859
+        "extractedAt": 1796754142613
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -300,12 +300,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/requesting-code-review",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -324,7 +324,7 @@
         "example": "[Just completed Task 2: Add verification function] You: Let me request code review before proceeding. BASESHA=$(git log --oneline | grep \"Task 1\" | head -1 | cut -d' ' -f1) HEADSHA=$(git rev-parse HEAD) [Dispatch code reviewer subagent] DESCRIPTION: Added verifyIndex() and repairIndex() with 4 issue types PLANORREQUIREMENTS: Task 2 from docs/superpowers/plans/deployment-plan.md BASESHA: a7981ec HEADSHA: 3df7661 [Subagent returns]: Strengths: Clean architecture, real tests Issues: Important: Missing progress indicators Minor: Magic number (100) for reporting interval Assessment: Ready to proceed You: [Fix progress indicators] [Continue to Task 3]",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/requesting-code-review/SKILL.md",
         "sourceHash": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
-        "extractedAt": 1796695123859
+        "extractedAt": 1796754142613
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -345,12 +345,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/subagent-driven-development",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -368,7 +368,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/subagent-driven-development/SKILL.md",
         "sourceHash": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
-        "extractedAt": 1796695123860
+        "extractedAt": 1796754142613
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -388,12 +388,12 @@
         "avatar": "https://github.com/obra.png"
       },
       "gitUrl": "https://github.com/obra/superpowers",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 93,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -546,12 +546,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/systematic-debugging",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -576,7 +576,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/systematic-debugging/SKILL.md",
         "sourceHash": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
-        "extractedAt": 1796695123860
+        "extractedAt": 1796754142614
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -597,12 +597,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/test-driven-development",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -621,7 +621,7 @@
         "example": "test('rejects empty email', async () => { const result = await submitForm({ email: '' }); expect(result.error).toBe('Email required'); });",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/test-driven-development/SKILL.md",
         "sourceHash": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
-        "extractedAt": 1796695123860
+        "extractedAt": 1796754142614
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -642,12 +642,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-git-worktrees",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -671,7 +671,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-git-worktrees/SKILL.md",
         "sourceHash": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
-        "extractedAt": 1796695123861
+        "extractedAt": 1796754142615
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -692,12 +692,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-superpowers",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -717,7 +717,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-superpowers/SKILL.md",
         "sourceHash": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-        "extractedAt": 1796695123861
+        "extractedAt": 1796754142615
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -738,12 +738,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/verification-before-completion",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -761,7 +761,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/verification-before-completion/SKILL.md",
         "sourceHash": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-        "extractedAt": 1796695123862
+        "extractedAt": 1796754142616
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -782,12 +782,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-plans",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -812,7 +812,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-plans/SKILL.md",
         "sourceHash": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
-        "extractedAt": 1796695123862
+        "extractedAt": 1796754142616
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -833,12 +833,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-skills",
-      "stars": 334489,
+      "stars": 334919,
       "halowakeScore": 98,
       "badge": "verified",
       "metrics": {
-        "githubStars": 334489,
-        "forks": 29940,
+        "githubStars": 334919,
+        "forks": 29907,
         "lastCommitDaysAgo": 34,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -864,7 +864,7 @@
         "example": "One excellent example beats many mediocre ones",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-skills/SKILL.md",
         "sourceHash": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
-        "extractedAt": 1796695123863
+        "extractedAt": 1796754142617
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -885,13 +885,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/academy-guide",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -907,7 +907,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/academy-guide/SKILL.md",
         "sourceHash": "f27992510c051355dfe68c92394d509af730da5298094ec86834ee40bbd31376",
-        "extractedAt": 1796695122528
+        "extractedAt": 1796754141291
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -928,13 +928,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/algorithmic-art",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -958,7 +958,7 @@
         "example": "\"Organic Turbulence\" Philosophy: Chaos constrained by natural law, order emerging from disorder. Algorithmic expression: Flow fields driven by layered Perlin noise. Thousands of particles following vector forces, their trails accumulating into organic density maps. Multiple noise octaves create turbulent regions and…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/algorithmic-art/SKILL.md",
         "sourceHash": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
-        "extractedAt": 1796695122531
+        "extractedAt": 1796754141295
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -979,13 +979,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/brand-guidelines",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1001,7 +1001,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/brand-guidelines/SKILL.md",
         "sourceHash": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
-        "extractedAt": 1796695122534
+        "extractedAt": 1796754141297
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1022,13 +1022,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/canvas-design",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1049,7 +1049,7 @@
         "example": "\"Concrete Poetry\" Philosophy: Communication through monumental form and bold geometry. Visual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/canvas-design/SKILL.md",
         "sourceHash": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b",
-        "extractedAt": 1796695122535
+        "extractedAt": 1796754141297
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1070,13 +1070,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/claude-api",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1093,7 +1093,7 @@
         "example": "Prefix match. Any byte change anywhere in the prefix invalidates everything after it. Render order is tools -> system -> messages. Keep stable content first (frozen system prompt, deterministic tool list), put volatile content (timestamps, per-request IDs, varying questions) after the last cachecontrol breakpoint.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/claude-api/SKILL.md",
         "sourceHash": "d5907e45353aa67e513b800cc7c68a7f869e254f3a3bbd94e295b459e4fd9118",
-        "extractedAt": 1796695122537
+        "extractedAt": 1796754141299
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1114,13 +1114,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/discernment-nudge",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1137,7 +1137,7 @@
         "example": "The nudge is two or three follow-up questions the user could send back to you, each one referencing something concrete from the answer you just gave — a number, a named step, an assumption. Generic prompts (\"Can you verify those facts?\") defeat the purpose; the value is in the specificity.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/discernment-nudge/SKILL.md",
         "sourceHash": "9191177c4a8ef11a20dace786d708506b22d43e748c71287bb823de0dc812dad",
-        "extractedAt": 1796695122539
+        "extractedAt": 1796754141299
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1158,13 +1158,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/doc-coauthoring",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1188,7 +1188,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/doc-coauthoring/SKILL.md",
         "sourceHash": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
-        "extractedAt": 1796695122539
+        "extractedAt": 1796754141300
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1209,13 +1209,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/docx",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1232,7 +1232,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/docx/SKILL.md",
         "sourceHash": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288",
-        "extractedAt": 1796695122540
+        "extractedAt": 1796754141301
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1253,13 +1253,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/frontend-design",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1282,7 +1282,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/frontend-design/SKILL.md",
         "sourceHash": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
-        "extractedAt": 1796695122541
+        "extractedAt": 1796754141302
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1303,13 +1303,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/internal-comms",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1333,7 +1333,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/internal-comms/SKILL.md",
         "sourceHash": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
-        "extractedAt": 1796695122542
+        "extractedAt": 1796754141302
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1354,13 +1354,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/mcp-builder",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1379,7 +1379,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/mcp-builder/SKILL.md",
         "sourceHash": "b483b56d6673134497e45489c317f26ae0f1429c194db0297e43073e17e6748c",
-        "extractedAt": 1796695122542
+        "extractedAt": 1796754141303
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1400,13 +1400,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pdf",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1427,7 +1427,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pdf/SKILL.md",
         "sourceHash": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
-        "extractedAt": 1796695122543
+        "extractedAt": 1796754141303
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1448,13 +1448,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pptx",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1470,7 +1470,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pptx/SKILL.md",
         "sourceHash": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
-        "extractedAt": 1796695122543
+        "extractedAt": 1796754141304
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1491,13 +1491,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/skill-creator",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1521,7 +1521,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md",
         "sourceHash": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
-        "extractedAt": 1796695122544
+        "extractedAt": 1796754141305
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1541,13 +1541,13 @@
         "avatar": "https://github.com/anthropics.png"
       },
       "gitUrl": "https://github.com/anthropics/skills",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1731,13 +1731,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/slack-gif-creator",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1756,7 +1756,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/slack-gif-creator/SKILL.md",
         "sourceHash": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22",
-        "extractedAt": 1796695122545
+        "extractedAt": 1796754141306
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1777,13 +1777,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/theme-factory",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1806,7 +1806,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/theme-factory/SKILL.md",
         "sourceHash": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
-        "extractedAt": 1796695122545
+        "extractedAt": 1796754141306
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1827,13 +1827,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/web-artifacts-builder",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1856,7 +1856,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/web-artifacts-builder/SKILL.md",
         "sourceHash": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
-        "extractedAt": 1796695122546
+        "extractedAt": 1796754141307
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1877,13 +1877,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/webapp-testing",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1900,7 +1900,7 @@
         "example": "python scripts/withserver.py --server \"npm run dev\" --port 5173 -- python yourautomation.py",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/webapp-testing/SKILL.md",
         "sourceHash": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
-        "extractedAt": 1796695122547
+        "extractedAt": 1796754141307
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1921,13 +1921,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/xlsx",
-      "stars": 205553,
+      "stars": 205831,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 205553,
-        "forks": 24089,
-        "lastCommitDaysAgo": 3,
+        "githubStars": 205831,
+        "forks": 24116,
+        "lastCommitDaysAgo": 4,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1943,7 +1943,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/xlsx/SKILL.md",
         "sourceHash": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
-        "extractedAt": 1796695122547
+        "extractedAt": 1796754141308
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -118312,6 +118312,52 @@
       "sourceId": "alchaincyf-darwin-skill"
     },
     {
+      "id": "sylinko-everywhere-src-everywhere-core-assets-skills-officecli",
+      "name": "officecli",
+      "titleZh": "officecli",
+      "description": "Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. Use when the user wants to create, inspect, check formatting, find issues, add charts, or modify Office documents.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "Sylinko",
+        "url": "https://github.com/Sylinko",
+        "verified": false,
+        "avatar": "https://github.com/Sylinko.png"
+      },
+      "gitUrl": "https://github.com/Sylinko/Everywhere",
+      "subPath": "src/Everywhere.Core/Assets/Skills/OfficeCLI",
+      "stars": 6397,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 6397,
+        "forks": 398,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. Use when the user wants to create, inspect, check formatting, find issues, add charts, or modify Office documents.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. Use when the user wants to create, inspect, check formatting, find issues, add charts, or modify Office documents.",
+        "trigger": "Create, analyze, proofread, and modify Office documents (.docx, .xlsx, .pptx) using the officecli CLI tool. Use when the user wants to create, inspect, check formatting, find issues, add charts, or modify Office documents.",
+        "steps": [
+          "officecli is a built-in tool. If it's unavailable or not exist, please instruct the user to open the OfficeCLI tool in the chat window. The tool allows you to call officecli directly without having to install or locate…"
+        ],
+        "sourceUrl": "https://github.com/Sylinko/Everywhere/blob/HEAD/src/Everywhere.Core/Assets/Skills/OfficeCLI/SKILL.md",
+        "sourceHash": "4c6fe732240eb3af8829aa1ec34886c052b5447fcb1224698f473f752033a400",
+        "extractedAt": 1796754149740
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "sylinko-everywhere"
+    },
+    {
       "id": "thinkinaixyz-deepchat--agents-skills-add-provider",
       "name": "add-provider",
       "titleZh": "add-provider",
@@ -135860,6 +135906,48 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "vectifyai-openkb"
+    },
+    {
+      "id": "feitangyuan-onetake-root",
+      "name": "onetake",
+      "titleZh": "onetake",
+      "description": "Make short product / skill motion videos (10–30 s, narrated demos up to ~60 s) as a single HTML composition rendered frame by frame with motion blur and sound, without HyperFrames or Remotion. Use for 动效短片/产品宣传片/发布视频/launch video/promo/teaser, UI reel（界面元素轮流表演）, 把真实页面或录屏剪成片, 产品功能演示（截图还原 UI，不录屏）, 配音/字幕/多语言版本, 动效库/转场, 以及诊断视频为什么像 PPT/没节奏/转场生硬。",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "feitangyuan",
+        "url": "https://github.com/feitangyuan",
+        "verified": false,
+        "avatar": "https://github.com/feitangyuan.png"
+      },
+      "gitUrl": "https://github.com/feitangyuan/onetake",
+      "stars": 5023,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5023,
+        "forks": 373,
+        "lastCommitDaysAgo": 5,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make short product / skill motion videos (10–30 s, narrated demos up to 60 s) as a single HTML composition rendered frame by frame with motion blur and sound, without HyperFrames or Remotion. Use for 动效短片/产品宣传片/发布视频/launch video/promo/teaser, UI reel（界面元素轮流表演）, 把真实页面或录屏剪成片, 产品功能演示（截图还原 UI，不录屏）, 配音/字幕/多语言版本, 动效库/转场, 以及诊断视频为什么像 PPT/没节奏/转场生硬。",
+        "steps": [],
+        "sourceUrl": "https://github.com/feitangyuan/onetake/blob/HEAD/SKILL.md",
+        "sourceHash": "dce33eb24147aef2f74453dde034f6d76e1123f7f8aec27b52bb2df40a3645f2",
+        "extractedAt": 1796754143412
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "feitangyuan-onetake"
     },
     {
       "id": "zju-real-easel-skills-builtin-ai-image-gen",
@@ -175835,13 +175923,11 @@
         "steps": [
           "NEVER use bare gh for repo operations — always ghp or ghw",
           "NEVER manually gh auth switch — the aliases handle it",
-          "Determine alias by repo owner:",
-          "Personal account repos → ghp / gh-personal",
-          "Work/EMU account repos → ghw / gh-work"
+          "Pick the alias by which account can write to the repo, not by who owns it; see Repo-Specific Account Binding below."
         ],
         "sourceUrl": "https://github.com/github/squad/blob/HEAD/.copilot/skills/github-multi-account/SKILL.md",
-        "sourceHash": "8cdd19d1b4f422479a78b5cbf862b241353e12705b55c489edc90318b06d879e",
-        "extractedAt": 1794144185706
+        "sourceHash": "a7b77fc8fb1579a182fc539da916aa8583b734553c348f1ed15411854aa6a9f7",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -181908,8 +181994,8 @@
         "summary": "Pay for one API call at a time, in USDC, from the agent's own wallet. Search vAPI Call before writing a scraper, before asking the user to sign up for an API key, or before saying data is out of reach: weather, prices, onchain data, search, enrichment, AI models and more, all paid per request over x402. Also use it whenever the user mentions vAPI, x402 or paying an API with USDC. Exception: when…",
         "steps": [],
         "sourceUrl": "https://github.com/vAPI-Network/vapi-network/blob/HEAD/packages/vapi-network/SKILL.md",
-        "sourceHash": "c1a4b2dac2a3c53a9ba42b3491ba2cf97eae6ef56354c08a9a1da8052545030b",
-        "extractedAt": 1794144186554
+        "sourceHash": "d3aadd3f8efec53df95123f57a6e8d7e566cadbac78b957b9f65235da9aba796",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -204813,11 +204899,11 @@
           "bot.json: name, summary, about, starters, and only the permissions it truly needs.",
           "persona.md: who the bot is, what job it does, how it knows the job is done. Don't describe the state contract; the host adds that through the amb-app skill.",
           "state.schema.json: the smallest shape the UI needs.",
-          "sample.zh-CN.json and sample.en.json: must fill the UI and look like real use, because they're the first thing a user sees. Write each one in its own language, and add sample.ja.json, sample.ko.json and sample.ru.json…"
+          "sample.zh-CN.json and sample.en.json: must fill the UI and look like real use, because they're the first thing a user sees. Write each one in its own language, and add sample.ja.json, sample.ko.json, sample.ru.json,…"
         ],
         "sourceUrl": "https://github.com/modelflare-ai/AnyModelBot/blob/HEAD/.claude/skills/amb-bot-dev/SKILL.md",
-        "sourceHash": "97edfd69aaf48739dc59cc30fc37e14b6570b2d1574ccd614f06373b29f12df1",
-        "extractedAt": 1794144188052
+        "sourceHash": "9d7f1957ce190856f94af02239fdd1c5489867ce9d925ea88f8f6eee3a365bba",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -220573,6 +220659,245 @@
         "sourceHash": "46b3f23181d0d271267f38579c27ce019e4c1e5eb7d8cc5168183954b9a04dfc",
         "extractedAt": 1790660640110
       }
+    },
+    {
+      "id": "huangchihhungleo-claude-real-video-capafy-staging--claude-skills-claude-real-video",
+      "name": "claude-real-video",
+      "titleZh": "claude-real-video",
+      "description": "Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summarized, analyzed, or discussed — Claude can't ingest video directly, so this skill extracts scene-aware keyframes + transcript first, then reads those.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HUANGCHIHHUNGLeo",
+        "url": "https://github.com/HUANGCHIHHUNGLeo",
+        "verified": false,
+        "avatar": "https://github.com/HUANGCHIHHUNGLeo.png"
+      },
+      "gitUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "subPath": "capafy-staging/.claude/skills/claude-real-video",
+      "stars": 2383,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2383,
+        "forks": 212,
+        "lastCommitDaysAgo": 4,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "The user gives you a video (URL or file path) and asks what's in it, to summarize it, to analyze its structure, or to answer questions about it.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summarized, analyzed, or discussed — Claude can't ingest video directly, so this skill extracts scene-aware keyframes + transcript first, then reads those.",
+        "trigger": "The user gives you a video (URL or file path) and asks what's in it, to summarize it, to analyze its structure, or to answer questions about it.",
+        "steps": [
+          "Run the extractor (add --grid to cut image count 9x — recommended):",
+          "Read crv-out/MANIFEST.txt first — it summarizes the run (frame counts, frames dir) and includes the transcript. Read the transcript from start to finish before writing any analysis — sampling lines is only for locating…",
+          "Read the contact sheets in crv-out/grids/ (each is a 3×3 sequence of consecutive keyframes, in chronological order). Only read individual crv-out/frames/.jpg when you need a close-up of one moment.",
+          "Answer the user's question, citing transcript timings (from transcript.json) where available."
+        ],
+        "sourceUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/HEAD/capafy-staging/.claude/skills/claude-real-video/SKILL.md",
+        "sourceHash": "4e0234816dc855320b671b78c1d9f9e1ffbd89637e6c3cfe038d4427b5f4e03c",
+        "extractedAt": 1796754151864
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "huangchihhungleo-claude-real-video"
+    },
+    {
+      "id": "huangchihhungleo-claude-real-video-personal-skill-backup",
+      "name": "claude-real-video",
+      "titleZh": "claude-real-video",
+      "description": "幫 Leo 看影片。當 Leo 丟影片連結（YouTube/IG/TikTok）或本機影片檔，要摘要、分析、拆解對標時使用——Claude 不能直接吃影片，先用這個工具抽關鍵幀＋逐字稿＋運鏡節奏＋聲音/語氣/手勢時間軸再讀。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HUANGCHIHHUNGLeo",
+        "url": "https://github.com/HUANGCHIHHUNGLeo",
+        "verified": false,
+        "avatar": "https://github.com/HUANGCHIHHUNGLeo.png"
+      },
+      "gitUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "subPath": "personal-skill-backup",
+      "stars": 2383,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2383,
+        "forks": 212,
+        "lastCommitDaysAgo": 4,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "幫 Leo 看影片。當 Leo 丟影片連結（YouTube/IG/TikTok）或本機影片檔，要摘要、分析、拆解對標時使用——Claude 不能直接吃影片，先用這個工具抽關鍵幀＋逐字稿＋運鏡節奏＋聲音/語氣/手勢時間軸再讀。",
+        "steps": [],
+        "sourceUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/HEAD/personal-skill-backup/SKILL.md",
+        "sourceHash": "e280b916dfc5407330f9a6cf0e738aad4ec0f8120d53bb6326365cf72176ecf6",
+        "extractedAt": 1796754151864
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "huangchihhungleo-claude-real-video"
+    },
+    {
+      "id": "huangchihhungleo-claude-real-video-plugins-claude-real-video-skills-claude-real-video",
+      "name": "claude-real-video",
+      "titleZh": "claude-real-video",
+      "description": "Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summarized, analyzed, or discussed — Claude can't ingest video directly, so this skill extracts scene-aware keyframes + transcript first, then reads those.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HUANGCHIHHUNGLeo",
+        "url": "https://github.com/HUANGCHIHHUNGLeo",
+        "verified": false,
+        "avatar": "https://github.com/HUANGCHIHHUNGLeo.png"
+      },
+      "gitUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "subPath": "plugins/claude-real-video/skills/claude-real-video",
+      "stars": 2383,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2383,
+        "forks": 212,
+        "lastCommitDaysAgo": 4,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "The user gives you a video (URL or file path) and asks what's in it, to summarize it, to analyze its structure, or to answer questions about it.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summarized, analyzed, or discussed — Claude can't ingest video directly, so this skill extracts scene-aware keyframes + transcript first, then reads those.",
+        "trigger": "The user gives you a video (URL or file path) and asks what's in it, to summarize it, to analyze its structure, or to answer questions about it.",
+        "steps": [
+          "Run the extractor (add --grid to cut image count 9x — recommended):",
+          "Read crv-out/MANIFEST.txt first — it summarizes the run (frame counts, frames dir) and includes the transcript. Frames are named in chronological order; transcript timings live in transcript.json when available.",
+          "Read the contact sheets in crv-out/grids/ (each is a 3×3 sequence of consecutive keyframes, in chronological order). Only read individual crv-out/frames/.jpg when you need a close-up of one moment.",
+          "Answer the user's question, citing transcript timings (from transcript.json) where available."
+        ],
+        "sourceUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/HEAD/plugins/claude-real-video/skills/claude-real-video/SKILL.md",
+        "sourceHash": "0ffedb6572d9625014f77bf7d722f8b9967f572291c89a2cb7716e55c0ba68cb",
+        "extractedAt": 1796754151864
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "huangchihhungleo-claude-real-video"
+    },
+    {
+      "id": "huangchihhungleo-claude-real-video-skills-claude-real-video",
+      "name": "claude-real-video",
+      "titleZh": "claude-real-video",
+      "description": "Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summarized, analyzed, or discussed — Claude can't ingest video directly, so this skill extracts scene-aware keyframes + transcript first, then reads those.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HUANGCHIHHUNGLeo",
+        "url": "https://github.com/HUANGCHIHHUNGLeo",
+        "verified": false,
+        "avatar": "https://github.com/HUANGCHIHHUNGLeo.png"
+      },
+      "gitUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "subPath": "skills/claude-real-video",
+      "stars": 2383,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2383,
+        "forks": 212,
+        "lastCommitDaysAgo": 4,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "The user gives you a video (URL or file path) and asks what's in it, to summarize it, to analyze its structure, or to answer questions about it.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Watch a video for the user. Use when the user shares a video URL (YouTube etc.) or local video file and wants it summarized, analyzed, or discussed — Claude can't ingest video directly, so this skill extracts scene-aware keyframes + transcript first, then reads those.",
+        "trigger": "The user gives you a video (URL or file path) and asks what's in it, to summarize it, to analyze its structure, or to answer questions about it.",
+        "steps": [
+          "Run the extractor (add --grid to cut image count 9x — recommended):",
+          "Read crv-out/MANIFEST.txt first — it summarizes the run (frame counts, frames dir) and includes the transcript. Frames are named in chronological order; transcript timings live in transcript.json when available.",
+          "Read the contact sheets in crv-out/grids/ (each is a 3×3 sequence of consecutive keyframes, in chronological order). Only read individual crv-out/frames/.jpg when you need a close-up of one moment.",
+          "Answer the user's question, citing transcript timings (from transcript.json) where available."
+        ],
+        "sourceUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/HEAD/skills/claude-real-video/SKILL.md",
+        "sourceHash": "0ffedb6572d9625014f77bf7d722f8b9967f572291c89a2cb7716e55c0ba68cb",
+        "extractedAt": 1796754151865
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "huangchihhungleo-claude-real-video"
+    },
+    {
+      "id": "huangchihhungleo-claude-real-video-skills-claude-real-video-for-agents",
+      "name": "claude-real-video-for-agents",
+      "titleZh": "claude-real-video-for-agents",
+      "description": "Install and use crv (claude-real-video) — a tool that lets any AI agent watch videos by extracting scene-aware keyframes, deduplicating them, and transcribing audio. Use when the user shares a video URL or file and wants it analyzed, summarized, or discussed.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HUANGCHIHHUNGLeo",
+        "url": "https://github.com/HUANGCHIHHUNGLeo",
+        "verified": false,
+        "avatar": "https://github.com/HUANGCHIHHUNGLeo.png"
+      },
+      "gitUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+      "subPath": "skills/claude-real-video-for-agents",
+      "stars": 2383,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2383,
+        "forks": 212,
+        "lastCommitDaysAgo": 4,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Install and use crv (claude-real-video) — a tool that lets any AI agent watch videos by extracting scene-aware keyframes, deduplicating them, and transcribing audio. Use when the user shares a video URL or file and wants it analyzed, summarized, or discussed.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Install and use crv (claude-real-video) — a tool that lets any AI agent watch videos by extracting scene-aware keyframes, deduplicating them, and transcribing audio. Use when the user shares a video URL or file and wants it analyzed, summarized, or discussed.",
+        "trigger": "Install and use crv (claude-real-video) — a tool that lets any AI agent watch videos by extracting scene-aware keyframes, deduplicating them, and transcribing audio. Use when the user shares a video URL or file and wants it analyzed, summarized, or discussed.",
+        "steps": [
+          "Run crv with --grid and --why:",
+          "Read MANIFEST.txt first — it summarizes the run (frame counts, frames dir) and includes the transcript. Frames are named in chronological order; per-segment transcript timings live in transcript.json when available…",
+          "Read contact sheets in crv-out/grids/ (each is a 3x3 sequence of consecutive keyframes, chronological). Only read individual crv-out/frames/.jpg when you need a close-up.",
+          "Answer the user's question, citing transcript timings (from transcript.json) where available."
+        ],
+        "sourceUrl": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video/blob/HEAD/skills/claude-real-video-for-agents/SKILL.md",
+        "sourceHash": "0f70312abf8fba7946498f00048fc80d55f940e5d26d007434afe4deeac23a14",
+        "extractedAt": 1796754151865
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "huangchihhungleo-claude-real-video"
     },
     {
       "id": "bionic-gpt-bionic-gpt-crates-bionic-gpt-content-architect-course-enterprise-evals-dashboard-builder-package",
@@ -244351,6 +244676,49 @@
       "sourceId": "huang-sir1-radiology-skills"
     },
     {
+      "id": "crazyykhllc-bit-cyberppt-root",
+      "name": "cyber-ppt",
+      "titleZh": "cyber-ppt",
+      "description": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "crazyykhllc-bit",
+        "url": "https://github.com/crazyykhllc-bit",
+        "verified": false,
+        "avatar": "https://github.com/crazyykhllc-bit.png"
+      },
+      "gitUrl": "https://github.com/crazyykhllc-bit/CyberPPT",
+      "stars": 1982,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 1982,
+        "forks": 193,
+        "lastCommitDaysAgo": 141,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
+        "trigger": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
+        "steps": [],
+        "sourceUrl": "https://github.com/crazyykhllc-bit/CyberPPT/blob/HEAD/SKILL.md",
+        "sourceHash": "170f9941d257f52dcb9b5a0731c656e0d8920e08dcaeb06ac5ceef7cb6c182ee",
+        "extractedAt": 1796754144584
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "crazyykhllc-bit-cyberppt"
+    },
+    {
       "id": "irihitech-semi-avalonia--claude-skills-semi-avalonia",
       "name": "semi-avalonia",
       "titleZh": "semi-avalonia",
@@ -245232,48 +245600,6 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "cbrock84-headcount"
-    },
-    {
-      "id": "feitangyuan-onetake-root",
-      "name": "onetake",
-      "titleZh": "onetake",
-      "description": "Make short product / skill motion videos (10–30 s, narrated feature demos up to ~60 s) the way high-end launch clips are made — kinetic type, real UI as the material, a hand that causes every reaction, beats that carry into each other instead of replacing each other, hard cuts only where they mean something — without HyperFrames or Remotion. A single HTML composition where every value is a pure function of time, built from a library of measured moves (springs, entrances, carries, contact, camera), rendered frame by frame with real shutter motion blur (1080p30 drafts, 4K60 final), with synthesised sound effects that share one room and an oracle that fails a slideshow before a human has to watch it. Use for 做个动效短片 / 产品宣传片 / 介绍视频 / 发布视频 / 15 秒 launch video / 给 skill 或 app 做个视频 / promo / teaser, for turning real pages or screen recordings into a cut, for product feature demos (产品功能演示 / 功能展示动效) where the UI is rebuilt in HTML from screenshots instead of screen-recorded (不录屏 / 复刻界面 / 截图还原 UI), for narrated cuts with voice-over and subtitles (配音 / 字幕 / 换配音) and for the same film in other languages (日语版 / 多语言 / 本地化), for adding motion vocabulary (动效库 / 转场 / 衔接), and for auditing why a motion video reads as a slideshow (像 PPT / 没节奏 / 一个一个展示 / 转场生硬).",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "feitangyuan",
-        "url": "https://github.com/feitangyuan",
-        "verified": false,
-        "avatar": "https://github.com/feitangyuan.png"
-      },
-      "gitUrl": "https://github.com/feitangyuan/onetake",
-      "stars": 1956,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 1956,
-        "forks": 124,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Make short product / skill motion videos (10–30 s, narrated feature demos up to 60 s) the way high-end launch clips are made — kinetic type, real UI as the material, a hand that causes every reaction, beats that carry into each other instead of replacing each other, hard cuts only where they mean something — without HyperFrames or Remotion. A single HTML composition where every value is a pure…",
-        "steps": [],
-        "sourceUrl": "https://github.com/feitangyuan/onetake/blob/HEAD/SKILL.md",
-        "sourceHash": "f79b9dfc97f4202a32f8fc833a7693ac7b4fac8b913b800745a7cb44754345e9",
-        "extractedAt": 1794117576991
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "feitangyuan-onetake"
     },
     {
       "id": "corpus-aws-agent-toolkit-for-aws-skills-specialized-skills-database-skills-amazon-dynam-2088157e",
@@ -248152,6 +248478,50 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "questflowai-investorskills"
+    },
+    {
+      "id": "andrew-babo-muse4ai-agent-kit-muse4ai",
+      "name": "muse4ai",
+      "titleZh": "muse4ai",
+      "description": "Create images, short videos and answers with Meta Muse through Muse4AI, a free app that runs on the user's own PC and Muse accounts, and give tasks to Muse employees (persistent identities with their own memory and skills). Use when the user asks to generate or edit an image or video, make B-roll, storyboards, product shots or lesson visuals, ask Muse a question, or hand work to a Muse employee by name, and a \"muse4ai\" MCP server (tools muse_status, muse_generate, muse_chat, muse_get_job, employee_list, task_create, task_wait) or the Muse4AI REST API is available.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "andrew-babo",
+        "url": "https://github.com/andrew-babo",
+        "verified": false,
+        "avatar": "https://github.com/andrew-babo.png"
+      },
+      "gitUrl": "https://github.com/andrew-babo/muse4ai",
+      "subPath": "agent-kit/muse4ai",
+      "stars": 1919,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1919,
+        "forks": 102,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Create images, short videos and answers with Meta Muse through Muse4AI, a free app that runs on the user's own PC and Muse accounts, and give tasks to Muse employees (persistent identities with their own memory and skills). Use when the user asks to generate or edit an image or video, make B-roll, storyboards, product shots or lesson visuals, ask Muse a question, or hand work to a Muse employee…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create images, short videos and answers with Meta Muse through Muse4AI, a free app that runs on the user's own PC and Muse accounts, and give tasks to Muse employees (persistent identities with their own memory and skills). Use when the user asks to generate or edit an image or video, make B-roll, storyboards, product shots or lesson visuals, ask Muse a question, or hand work to a Muse employee…",
+        "trigger": "Create images, short videos and answers with Meta Muse through Muse4AI, a free app that runs on the user's own PC and Muse accounts, and give tasks to Muse employees (persistent identities with their own memory and skills). Use when the user asks to generate or edit an image or video, make B-roll, storyboards, product shots or lesson visuals, ask Muse a question, or hand work to a Muse employee…",
+        "steps": [],
+        "sourceUrl": "https://github.com/andrew-babo/muse4ai/blob/HEAD/agent-kit/muse4ai/SKILL.md",
+        "sourceHash": "a32ebd961c17dcd4214575c8ea989df5230f3b3e11210a2b230f924243a83dff",
+        "extractedAt": 1796754152808
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "andrew-babo-muse4ai"
     },
     {
       "id": "nateherkai-ais-os--agents-skills-3d-brain",
@@ -253412,6 +253782,100 @@
       "sourceId": "spacezephyr-creator-buddy"
     },
     {
+      "id": "gronxb-hot-updater--agents-skills-hot-updater-agent",
+      "name": "hot-updater-agent",
+      "titleZh": "hot-updater-agent",
+      "description": "Use when an AI agent needs to run or inspect full HotUpdater E2E jobs, or prepare and lease a profile-scoped manual QA environment through the local `hot-updater-agent` CLI.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "gronxb",
+        "url": "https://github.com/gronxb",
+        "verified": false,
+        "avatar": "https://github.com/gronxb.png"
+      },
+      "gitUrl": "https://github.com/gronxb/hot-updater",
+      "subPath": ".agents/skills/hot-updater-agent",
+      "stars": 1867,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1867,
+        "forks": 197,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when an AI agent needs to run or inspect full HotUpdater E2E jobs, or prepare and lease a profile-scoped manual QA environment through the local hot-updater-agent CLI.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when an AI agent needs to run or inspect full HotUpdater E2E jobs, or prepare and lease a profile-scoped manual QA environment through the local hot-updater-agent CLI.",
+        "trigger": "Use when an AI agent needs to run or inspect full HotUpdater E2E jobs, or prepare and lease a profile-scoped manual QA environment through the local hot-updater-agent CLI.",
+        "steps": [
+          "Choose full E2E (verify) or prepared manual QA (manual start).",
+          "Check existing work: hot-updater-agent status -limit 5 and, for manual work, hot-updater-agent manual status -limit 5.",
+          "For provider diagnosis, read hot-updater-agent -json timeline -limit 10.",
+          "For a failed exact E2E job, read hot-updater-agent reason -tail 240.",
+          "For manual QA, consume only the returned handoff and always stop the lease.",
+          "Re-run the same path until it succeeds or the blocker is clearly outside repository code."
+        ],
+        "sourceUrl": "https://github.com/gronxb/hot-updater/blob/HEAD/.agents/skills/hot-updater-agent/SKILL.md",
+        "sourceHash": "adfd1278d80270d711e432544b3326459def3510ba589c2522b192fd5273fbca",
+        "extractedAt": 1796754146360
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "gronxb-hot-updater"
+    },
+    {
+      "id": "gronxb-hot-updater--agents-skills-manual-qa",
+      "name": "manual-qa",
+      "titleZh": "manual-qa",
+      "description": "Execute a caller's natural-language HotUpdater QA scenario on `examples/v0.85.0` with profile-scoped infrastructure prepared by `hot-updater-agent` and app interactions driven through `agent-device`. Use for AI-led manual OTA QA rather than the full E2E runner.",
+      "stage": "testing",
+      "category": "Community",
+      "author": {
+        "name": "gronxb",
+        "url": "https://github.com/gronxb",
+        "verified": false,
+        "avatar": "https://github.com/gronxb.png"
+      },
+      "gitUrl": "https://github.com/gronxb/hot-updater",
+      "subPath": ".agents/skills/manual-qa",
+      "stars": 1867,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1867,
+        "forks": 197,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Execute a caller's natural-language HotUpdater QA scenario on examples/v0.85.0 with profile-scoped infrastructure prepared by hot-updater-agent and app interactions driven through agent-device. Use for AI-led manual OTA QA rather than the full E2E runner.",
+        "steps": [],
+        "sourceUrl": "https://github.com/gronxb/hot-updater/blob/HEAD/.agents/skills/manual-qa/SKILL.md",
+        "sourceHash": "572dcdb85f2cf732b6fc210ebd7123645f066f216e5e33cdb72fe2bced77aac1",
+        "extractedAt": 1796754146361
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "gronxb-hot-updater"
+    },
+    {
       "id": "openosint-openosint-skills-exposure",
       "name": "exposure",
       "titleZh": "exposure",
@@ -256615,6 +257079,100 @@
       "sourceId": "tencentedgeone-edgeone-makers-tools"
     },
     {
+      "id": "learnprompt-ai-news-radar-skills-ai-news-radar",
+      "name": "ai-news-radar",
+      "titleZh": "ai-news-radar",
+      "description": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "LearnPrompt",
+        "url": "https://github.com/LearnPrompt",
+        "verified": false,
+        "avatar": "https://github.com/LearnPrompt.png"
+      },
+      "gitUrl": "https://github.com/LearnPrompt/ai-news-radar",
+      "subPath": "skills/ai-news-radar",
+      "stars": 1836,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1836,
+        "forks": 455,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
+        "trigger": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
+        "steps": [
+          "Context pass: read the current docs, source status, recent commits, and the smallest relevant code surface before proposing changes.",
+          "Product diagnostic: identify the user, current workaround, signal-density problem, narrowest useful default, and what must stay in the advanced layer.",
+          "Coverage pass: classify each requested source as official feed, OPML, public GitHub-generated feed, public archive, static page, X bridge, optional API adapter, or private inbox/bridge.",
+          "Alternatives pass: when the choice is not obvious, present 2-3 approaches: minimal viable, durable architecture, and optional creative/packaged variant.",
+          "Implementation pass: make small diffs, reuse existing fetcher/UI patterns, add tests for behavior changes, and run the fastest relevant validation."
+        ],
+        "sourceUrl": "https://github.com/LearnPrompt/ai-news-radar/blob/HEAD/skills/ai-news-radar/SKILL.md",
+        "sourceHash": "6c9efd6979fcc64ba297ab5a24bd358468e0ee5034b0051fcfbec459a5594422",
+        "extractedAt": 1796754147512
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "learnprompt-ai-news-radar"
+    },
+    {
+      "id": "learnprompt-ai-news-radar-skills-radar",
+      "name": "ai-radar",
+      "titleZh": "ai-radar",
+      "description": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。\n触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。\n即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。**不要undertrigger**——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。\n不要用于维护 AI News Radar 仓库本身（加信源、改抓取逻辑、部署 Pages——那用伯乐Skill / ai-news-radar）；不要用于非AI的通用新闻查询；不要用于需要登录态的私有信息源。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "LearnPrompt",
+        "url": "https://github.com/LearnPrompt",
+        "verified": false,
+        "avatar": "https://github.com/LearnPrompt.png"
+      },
+      "gitUrl": "https://github.com/LearnPrompt/ai-news-radar",
+      "subPath": "skills/radar",
+      "stars": 1836,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1836,
+        "forks": 455,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。 触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。 即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。不要undertrigger——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。 不要用于维护 AI…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。 触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。 即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。不要undertrigger——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。 不要用于维护 AI…",
+        "trigger": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。 触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。 即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。不要undertrigger——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。 不要用于维护 AI…",
+        "steps": [],
+        "sourceUrl": "https://github.com/LearnPrompt/ai-news-radar/blob/HEAD/skills/radar/SKILL.md",
+        "sourceHash": "944618857d57d9c677fd9c9d1c2678819cccfaef00fb7846f96237b85599c77f",
+        "extractedAt": 1796754147513
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "learnprompt-ai-news-radar"
+    },
+    {
       "id": "adamlyttleapps-claude-skill-aso-appstore-screenshots-root",
       "name": "aso-appstore-screenshots",
       "titleZh": "aso-appstore-screenshots",
@@ -259382,6 +259940,48 @@
       }
     },
     {
+      "id": "lyra81604-zhengxi-views-root",
+      "name": "zhengxi-views",
+      "titleZh": "zhengxi-views",
+      "description": "郑希观点库——基于易方达基金经理郑希 2012–2026 年全部公开观点原文语料，外加从语料蒸馏、有本人原话佐证的郑希投资方法的可溯源 research skill。能做： (1) 溯源问答——他怎么看 AI算力/光通信/新能源/半导体/ROE 等，引用其原话作答； (2) 讲解他的投资方法/框架/选股逻辑；(3) 前瞻应用——用他的方法分析当下任意主题/行业/个股，语料没谈过也能据框架推演； (4) 风格化点评——用他季报/手记的口吻写市场点评、季度展望； (5) 言行对照——用他全部基金真实数据（季度持仓/净值/业绩/规模/任职回报）核对\"说的\"与\"买的\"，或答他的业绩/重仓/规模； (6) 全市场查询对比——内置约 2.7 万只基金列表，按需抓任意基金真实数据做查询或与郑希对比； (7) 郑希框架评分——给一只基金按他的方法打分（多像郑希会买的）。 When the user mentions 郑希/易方达郑希/zhengxi, asks his view on a sector/stock/theme, his 投资方法/框架/选股/风格/持仓/业绩/净值/规模, wants to apply his approach, a commentary 用郑希口吻, to check words vs holdings, or to look up/compare/score ANY China mutual fund (任意基金/某基金经理/同类对比/给基金打分)——use this skill, even if they don't say \"skill\", even if the topic isn't in his corpus (fall back to his method). 引用忠于原文、不杜撰；推演与原话区分。研究学习辅助，非投资建议。",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "lyra81604",
+        "url": "https://github.com/lyra81604",
+        "verified": false,
+        "avatar": "https://github.com/lyra81604.png"
+      },
+      "gitUrl": "https://github.com/lyra81604/zhengxi-views",
+      "stars": 1789,
+      "halowakeScore": 92,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1789,
+        "forks": 195,
+        "lastCommitDaysAgo": 57,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "郑希观点库——基于易方达基金经理郑希 2012–2026 年全部公开观点原文语料，外加从语料蒸馏、有本人原话佐证的郑希投资方法的可溯源 research skill。能做： (1) 溯源问答——他怎么看 AI算力/光通信/新能源/半导体/ROE 等，引用其原话作答； (2) 讲解他的投资方法/框架/选股逻辑；(3) 前瞻应用——用他的方法分析当下任意主题/行业/个股，语料没谈过也能据框架推演； (4) 风格化点评——用他季报/手记的口吻写市场点评、季度展望； (5) 言行对照——用他全部基金真实数据（季度持仓/净值/业绩/规模/任职回报）核对\"说的\"与\"买的\"，或答他的业绩/重仓/规模； (6) 全市场查询对比——内置约 2.7 万只基金列表，按需抓任意基金真实数据做查询或与郑希对比； (7) 郑希框架评分——给一只基金按他的方法打分（多像郑希会买的）。 When the user…",
+        "steps": [],
+        "sourceUrl": "https://github.com/lyra81604/zhengxi-views/blob/HEAD/SKILL.md",
+        "sourceHash": "d277c4bafbc0bb09e98803c31553bb5cbcd81294b7dd539002888daa7febe178",
+        "extractedAt": 1796754148559
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "lyra81604-zhengxi-views"
+    },
+    {
       "id": "tanweai-wooyun-legacy-plugins-wooyun-legacy-skills-wooyun-legacy",
       "name": "wooyun-legacy",
       "titleZh": "wooyun-legacy",
@@ -259956,49 +260556,6 @@
       "sourceId": "niiiiikiiiiii-mclife-desk"
     },
     {
-      "id": "crazyykhllc-bit-cyberppt-root",
-      "name": "cyber-ppt",
-      "titleZh": "cyber-ppt",
-      "description": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "crazyykhllc-bit",
-        "url": "https://github.com/crazyykhllc-bit",
-        "verified": false,
-        "avatar": "https://github.com/crazyykhllc-bit.png"
-      },
-      "gitUrl": "https://github.com/crazyykhllc-bit/CyberPPT",
-      "stars": 1768,
-      "halowakeScore": 92,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 1768,
-        "forks": 177,
-        "lastCommitDaysAgo": 80,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
-        "trigger": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
-        "steps": [],
-        "sourceUrl": "https://github.com/crazyykhllc-bit/CyberPPT/blob/HEAD/SKILL.md",
-        "sourceHash": "170f9941d257f52dcb9b5a0731c656e0d8920e08dcaeb06ac5ceef7cb6c182ee",
-        "extractedAt": 1791501647672
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "crazyykhllc-bit-cyberppt"
-    },
-    {
       "id": "gronxb-hot-updater--agents-skills-agent-device",
       "name": "agent-device",
       "titleZh": "agent-device",
@@ -260282,57 +260839,6 @@
       "sourceId": "gronxb-hot-updater"
     },
     {
-      "id": "gronxb-hot-updater--agents-skills-hot-updater-agent",
-      "name": "hot-updater-agent",
-      "titleZh": "hot-updater-agent",
-      "description": "Use when an AI agent needs to run, monitor, diagnose, or iterate HotUpdater E2E jobs through the local `hot-updater-agent` dashboard CLI instead of running device flows directly.",
-      "stage": "testing",
-      "category": "Community",
-      "author": {
-        "name": "gronxb",
-        "url": "https://github.com/gronxb",
-        "verified": false,
-        "avatar": "https://github.com/gronxb.png"
-      },
-      "gitUrl": "https://github.com/gronxb/hot-updater",
-      "subPath": ".agents/skills/hot-updater-agent",
-      "stars": 1762,
-      "halowakeScore": 99,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 1762,
-        "forks": 179,
-        "lastCommitDaysAgo": 2,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when an AI agent needs to run, monitor, diagnose, or iterate HotUpdater E2E jobs through the local hot-updater-agent dashboard CLI instead of running device flows directly.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when an AI agent needs to run or inspect full HotUpdater E2E jobs, or prepare and lease a profile-scoped manual QA environment through the local hot-updater-agent CLI.",
-        "trigger": "Use when an AI agent needs to run or inspect full HotUpdater E2E jobs, or prepare and lease a profile-scoped manual QA environment through the local hot-updater-agent CLI.",
-        "steps": [
-          "Choose full E2E (verify) or prepared manual QA (manual start).",
-          "Check existing work: hot-updater-agent status -limit 5 and, for manual work, hot-updater-agent manual status -limit 5.",
-          "For provider diagnosis, read hot-updater-agent -json timeline -limit 10.",
-          "For a failed exact E2E job, read hot-updater-agent reason -tail 240.",
-          "For manual QA, consume only the returned handoff and always stop the lease.",
-          "Re-run the same path until it succeeds or the blocker is clearly outside repository code."
-        ],
-        "sourceUrl": "https://github.com/gronxb/hot-updater/blob/HEAD/.agents/skills/hot-updater-agent/SKILL.md",
-        "sourceHash": "01a242ffd3037ec5af892536ac01b7657740201bcfabd2b7986958e3432d6c29",
-        "extractedAt": 1794117576991
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "gronxb-hot-updater"
-    },
-    {
       "id": "gronxb-hot-updater--agents-skills-shadcn",
       "name": "shadcn",
       "titleZh": "shadcn",
@@ -260576,100 +261082,6 @@
       }
     },
     {
-      "id": "learnprompt-ai-news-radar-skills-ai-news-radar",
-      "name": "ai-news-radar",
-      "titleZh": "ai-news-radar",
-      "description": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "LearnPrompt",
-        "url": "https://github.com/LearnPrompt",
-        "verified": false,
-        "avatar": "https://github.com/LearnPrompt.png"
-      },
-      "gitUrl": "https://github.com/LearnPrompt/ai-news-radar",
-      "subPath": "skills/ai-news-radar",
-      "stars": 1757,
-      "halowakeScore": 99,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 1757,
-        "forks": 437,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
-        "trigger": "Use when working on AI News Radar, 24 小时 AI 更新雷达, AI 更新雷达, 伯乐Skill, or Scout Skill: finding high-signal AI/tech sources, adding RSS/OPML/GitHub feeds, checking source health, updating the web UI, GitHub Actions, or GitHub Pages deployment.",
-        "steps": [
-          "Context pass: read the current docs, source status, recent commits, and the smallest relevant code surface before proposing changes.",
-          "Product diagnostic: identify the user, current workaround, signal-density problem, narrowest useful default, and what must stay in the advanced layer.",
-          "Coverage pass: classify each requested source as official feed, OPML, public GitHub-generated feed, public archive, static page, X bridge, optional API adapter, or private inbox/bridge.",
-          "Alternatives pass: when the choice is not obvious, present 2-3 approaches: minimal viable, durable architecture, and optional creative/packaged variant.",
-          "Implementation pass: make small diffs, reuse existing fetcher/UI patterns, add tests for behavior changes, and run the fastest relevant validation."
-        ],
-        "sourceUrl": "https://github.com/LearnPrompt/ai-news-radar/blob/HEAD/skills/ai-news-radar/SKILL.md",
-        "sourceHash": "6c9efd6979fcc64ba297ab5a24bd358468e0ee5034b0051fcfbec459a5594422",
-        "extractedAt": 1791501653133
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "learnprompt-ai-news-radar"
-    },
-    {
-      "id": "learnprompt-ai-news-radar-skills-radar",
-      "name": "ai-radar",
-      "titleZh": "ai-radar",
-      "description": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。\n触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。\n即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。**不要undertrigger**——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。\n不要用于维护 AI News Radar 仓库本身（加信源、改抓取逻辑、部署 Pages——那用伯乐Skill / ai-news-radar）；不要用于非AI的通用新闻查询；不要用于需要登录态的私有信息源。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "LearnPrompt",
-        "url": "https://github.com/LearnPrompt",
-        "verified": false,
-        "avatar": "https://github.com/LearnPrompt.png"
-      },
-      "gitUrl": "https://github.com/LearnPrompt/ai-news-radar",
-      "subPath": "skills/radar",
-      "stars": 1757,
-      "halowakeScore": 99,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 1757,
-        "forks": 437,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。 触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。 即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。不要undertrigger——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。 不要用于维护 AI…",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。 触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。 即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。不要undertrigger——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。 不要用于维护 AI…",
-        "trigger": "雷达Skill（AI Radar）——零API、零Key、零服务器的中文AI资讯查询，读 AI News Radar 公开静态 JSON 出中文简报。 触发条件：用户想知道\"今天 AI 圈有什么\"、\"AI 日报\"、\"过去24小时AI新闻\"、\"最近有什么大模型发布\"、\"AI产品更新\"、\"Agent工具有什么新东西\"、\"OpenAI/Anthropic/Google最近发了什么\"、\"AI圈热点\"、\"看下AI雷达\"、\"哪些AI信源值得看\"、\"锐评一下今天的AI新闻\"、\"毒舌点评\"、\"换个口味点评\"等任何中文AI资讯查询。 即使用户只说\"AI圈\"、\"AI新闻\"、\"今天有什么新东西\"，只要上下文是 AI / 大模型 / Agent / 开发者工具领域，都应该触发。不要undertrigger——用户问AI资讯而你不调本Skill，就是把过时的训练数据当作今日新闻，对用户有害。 不要用于维护 AI…",
-        "steps": [],
-        "sourceUrl": "https://github.com/LearnPrompt/ai-news-radar/blob/HEAD/skills/radar/SKILL.md",
-        "sourceHash": "944618857d57d9c677fd9c9d1c2678819cccfaef00fb7846f96237b85599c77f",
-        "extractedAt": 1791501653133
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "learnprompt-ai-news-radar"
-    },
-    {
       "id": "corpus-generative-computing-mellea-agents-skills-audit-markers-d0595afe",
       "name": "audit-markers",
       "titleZh": "audit-markers",
@@ -260718,48 +261130,6 @@
         "sourceHash": "e3921dbf531eb43f57c956e21acc65685e613b7d29c2b91e935a5abaa28cc276",
         "extractedAt": 1790660640110
       }
-    },
-    {
-      "id": "lyra81604-zhengxi-views-root",
-      "name": "zhengxi-views",
-      "titleZh": "zhengxi-views",
-      "description": "郑希观点库——基于易方达基金经理郑希 2012–2026 年全部公开观点原文语料，外加从语料蒸馏、有本人原话佐证的郑希投资方法的可溯源 research skill。能做： (1) 溯源问答——他怎么看 AI算力/光通信/新能源/半导体/ROE 等，引用其原话作答； (2) 讲解他的投资方法/框架/选股逻辑；(3) 前瞻应用——用他的方法分析当下任意主题/行业/个股，语料没谈过也能据框架推演； (4) 风格化点评——用他季报/手记的口吻写市场点评、季度展望； (5) 言行对照——用他全部基金真实数据（季度持仓/净值/业绩/规模/任职回报）核对\"说的\"与\"买的\"，或答他的业绩/重仓/规模； (6) 全市场查询对比——内置约 2.7 万只基金列表，按需抓任意基金真实数据做查询或与郑希对比； (7) 郑希框架评分——给一只基金按他的方法打分（多像郑希会买的）。 When the user mentions 郑希/易方达郑希/zhengxi, asks his view on a sector/stock/theme, his 投资方法/框架/选股/风格/持仓/业绩/净值/规模, wants to apply his approach, a commentary 用郑希口吻, to check words vs holdings, or to look up/compare/score ANY China mutual fund (任意基金/某基金经理/同类对比/给基金打分)——use this skill, even if they don't say \"skill\", even if the topic isn't in his corpus (fall back to his method). 引用忠于原文、不杜撰；推演与原话区分。研究学习辅助，非投资建议。",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "lyra81604",
-        "url": "https://github.com/lyra81604",
-        "verified": false,
-        "avatar": "https://github.com/lyra81604.png"
-      },
-      "gitUrl": "https://github.com/lyra81604/zhengxi-views",
-      "stars": 1750,
-      "halowakeScore": 96,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 1750,
-        "forks": 188,
-        "lastCommitDaysAgo": 34,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "郑希观点库——基于易方达基金经理郑希 2012–2026 年全部公开观点原文语料，外加从语料蒸馏、有本人原话佐证的郑希投资方法的可溯源 research skill。能做： (1) 溯源问答——他怎么看 AI算力/光通信/新能源/半导体/ROE 等，引用其原话作答； (2) 讲解他的投资方法/框架/选股逻辑；(3) 前瞻应用——用他的方法分析当下任意主题/行业/个股，语料没谈过也能据框架推演； (4) 风格化点评——用他季报/手记的口吻写市场点评、季度展望； (5) 言行对照——用他全部基金真实数据（季度持仓/净值/业绩/规模/任职回报）核对\"说的\"与\"买的\"，或答他的业绩/重仓/规模； (6) 全市场查询对比——内置约 2.7 万只基金列表，按需抓任意基金真实数据做查询或与郑希对比； (7) 郑希框架评分——给一只基金按他的方法打分（多像郑希会买的）。 When the user…",
-        "steps": [],
-        "sourceUrl": "https://github.com/lyra81604/zhengxi-views/blob/HEAD/SKILL.md",
-        "sourceHash": "d277c4bafbc0bb09e98803c31553bb5cbcd81294b7dd539002888daa7febe178",
-        "extractedAt": 1791501653881
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "lyra81604-zhengxi-views"
     },
     {
       "id": "corpus-zakirkun-guardian-cli-root-9ab00b78",
@@ -372613,11 +372983,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Magazine Article (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Magazine Article (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/article-magazine/SKILL.md",
-        "sourceHash": "51c3f557e40d014ad4978ca5b330a0233ee2eb96c21dbc3394c7b8ca01bcfb30",
-        "extractedAt": 1794117558581
+        "sourceHash": "8da67372544663058b1c0e08ff2cbcb739195f98cfdd0ab4ce12c99b00e8d455",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372656,11 +373026,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Twitter Share Card (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Twitter Share Card (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/card-twitter/SKILL.md",
-        "sourceHash": "95c8a490ce29df7c0b3c5440e872290a6154657539e9a6ca48e721e18bd909f3",
-        "extractedAt": 1794117558581
+        "sourceHash": "ec1db4ebbf9bbad8634f7db860ba5a042f067fd49c75db09997a0ac5592b91de",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372699,11 +373069,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Xiaohongshu Card (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Xiaohongshu Card (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/card-xiaohongshu/SKILL.md",
-        "sourceHash": "019594b144183f9b031811cce1f8bb8dc2a12f4cfacaa8e4df6c72dcf75cf56b",
-        "extractedAt": 1794117558581
+        "sourceHash": "b7d25c073b66e4fc3a65f602271c0a68f4fc304a4681678d8c425d3921e762cf",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372742,11 +373112,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Data Visualization Report (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Data Visualization Report (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/data-report/SKILL.md",
-        "sourceHash": "1996063b6479f9a6e5f4a74a2bcd9f1666b0eba5793c016c65de70ebd8c8964c",
-        "extractedAt": 1794117558581
+        "sourceHash": "a152d69ab50634fa5ef9307f3b240e91c074216466b6d0f2480d7343fc00c6bb",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372785,11 +373155,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Guizang Editorial E-Ink Deck (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Guizang Editorial E-Ink Deck (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/deck-guizang-editorial/SKILL.md",
-        "sourceHash": "ef49d1a31999e922e002277e357b82a3360500fba4ca2f26721998f1bbb0c0e2",
-        "extractedAt": 1794117558582
+        "sourceHash": "58fce3601b03f43487ad8771a2b23afa4fe9778c60a98889ec64d18955712be1",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372828,11 +373198,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Open-Slide 1920 Canvas Deck (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Open-Slide 1920 Canvas Deck (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/deck-open-slide-canvas/SKILL.md",
-        "sourceHash": "7b3ad1653c4f61f710107f380294205f75cb43505586f5a285d500b84ba58a50",
-        "extractedAt": 1794117558582
+        "sourceHash": "c9a62fb138219259b8bbed5459383d27fcedc118ea8070054e2a839e64ca4e2e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372871,11 +373241,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Swiss International Deck (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Swiss International Deck (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/deck-swiss-international/SKILL.md",
-        "sourceHash": "c3b9366e55a8a3128b39c95e2da446c7f72db19cf7f73177df363fad3ae2fb48",
-        "extractedAt": 1794117558582
+        "sourceHash": "3a1b133fd654c0ab38bdcfc85d506cb1b1e0bf2ab09196f0e4df6697daae98de",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372914,11 +373284,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Kami Parchment Document (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Kami Parchment Document (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/doc-kami-parchment/SKILL.md",
-        "sourceHash": "8723249daf7f53dccbf22437e1d4cf0a28deeb4b390bada2a4f2926ada5a3a14",
-        "extractedAt": 1794117558582
+        "sourceHash": "806699b94185cd894c571b93917bae7eecd9eb834d9724146d9aaccfb2ff6920",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -372957,11 +373327,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "NYT-Style Data Chart Frame (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "NYT-Style Data Chart Frame (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-data-chart-nyt/SKILL.md",
-        "sourceHash": "80d6893584c8b5437a1261372ec6cbe497b02acb1e5441a4b90477ab2f65c842",
-        "extractedAt": 1794117558583
+        "sourceHash": "0a064a31d1acd81d86e01308792b8402ab3d3b2821f56c67f1a7d604695d9a64",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -373000,11 +373370,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Sticky Flowchart Frame (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Sticky Flowchart Frame (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-flowchart-sticky/SKILL.md",
-        "sourceHash": "1044e5f2584653ffc7c648bfc42cb8b6f8447e538c93e60228c945e0f80e56c6",
-        "extractedAt": 1794117558583
+        "sourceHash": "23bb4aed4d11fdc0034b601c1057a6693a49b7a0a93ce6be312323807a157c67",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -373043,11 +373413,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Glitch Title Frame (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Glitch Title Frame (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-glitch-title/SKILL.md",
-        "sourceHash": "be575eb7f45fede6a555b96c59cc7e7fe55ed0b708ea699ec156db88a984870f",
-        "extractedAt": 1794117558583
+        "sourceHash": "6f2ef0d97ed26bbe9e26681b6b36272bfc62ef85b107f898c49bd45d847f8c34",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -373086,11 +373456,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Light-Leak Cinematic Frame (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Light-Leak Cinematic Frame (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-light-leak-cinema/SKILL.md",
-        "sourceHash": "e5416865127ac38f973fc3d829973401d3ee0f21757c256f18c44238f440698e",
-        "extractedAt": 1794117558583
+        "sourceHash": "cd99efdd291bae0215dae043ca72cc4cf8cfd44f2905d6af683c602a7f9f9028",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -373129,11 +373499,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Liquid Background Hero (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Liquid Background Hero (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-liquid-bg-hero/SKILL.md",
-        "sourceHash": "fb29cf9e02a8427b62660abaf0f848cecbaae6ee23b8e37e07df5ce954e92dc4",
-        "extractedAt": 1794117558583
+        "sourceHash": "da0fd408574e77d0da36e8121204aae0f60ce129d0c375f05b1a3d1a45bfa913",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -373172,11 +373542,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Logo Outro Frame (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "Logo Outro Frame (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-logo-outro/SKILL.md",
-        "sourceHash": "f922a84d383605f8deea0701b9d5bdaaaab9868a8e335b2e25f0bbb13e45ba65",
-        "extractedAt": 1794117558584
+        "sourceHash": "9c9c58974f03a3a96386b8466d8cab35b49f2b19e1231436a93ffbf8c73b74e8",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -373215,11 +373585,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "macOS Notification Banner (Open Design) — use only when explicitly invoked, not for general design requests",
+        "summary": "macOS Notification Banner (Feima Design) — use only when explicitly invoked, not for general design requests",
         "steps": [],
         "sourceUrl": "https://github.com/feimacode/open-design-agent-kit/blob/HEAD/.agents/skills/frame-macos-notification/SKILL.md",
-        "sourceHash": "94c4e7f87d56be315fbad49abef7ffd24c48ef3786ab23b60e5330eed5475c0a",
-        "extractedAt": 1794117558584
+        "sourceHash": "f91666e82ca9f0c698fe3bcc9edef2e4211d7920f3db4610db0a8a71f65b877e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -383448,8 +383818,8 @@
         "summary": "Install, open or connect ChatCut Desktop in Antigravity (安装 ChatCut), or start editing or recreating a video with it: edit or cut a video, add captions or subtitles, clean up a talking-head recording, add B-roll, music or motion graphics, or recreate a viral or reference video with the user's own footage (剪视频、加字幕、剪口播、复刻爆款、复刻视频、做同款). Reuses an existing chatcutdesktop connection and Desktop's own…",
         "steps": [],
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity-desktop/skills/connect-chatcut-desktop/SKILL.md",
-        "sourceHash": "746990ee33113ac0f7cd8859016e7d8e57401da6b4ba430ad792e93b63d9a0f7",
-        "extractedAt": 1794117559900
+        "sourceHash": "8bb0e10e4c1148b3045f8672ab3ac87117dd0fcf332afa97d4b7ca3159ad8462",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -383534,8 +383904,8 @@
         "summary": "Use for installing ChatCut (安装 ChatCut), recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款), and MANDATORY before hosted ChatCut video editing in Antigravity. Also use whenever video editing should stay editable in ChatCut, even if the user does not mention ChatCut: edit or cut a video (剪视频、剪辑), add captions or subtitles (加字幕), clean up a…",
         "steps": [],
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/chatcut-plugin-basics/SKILL.md",
-        "sourceHash": "17acfca0b71bd68ae874df6a3b698abd489208833c5989a38fd44b028e709223",
-        "extractedAt": 1794117559901
+        "sourceHash": "4b28809063ed8d2603a849298530b695b081d916f30e096adfe2a457b92ded30",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -383618,19 +383988,11 @@
       "howToUse": "Use this skill when the user wants to:；Make an official or saved AI avatar, talking avatar, or virtual presenter speak.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Create and manage script- or audio-driven AI avatar videos from an official or saved presenter, an imported portrait, or a representative still prepared from video. Use for 数字人、数字分身、虚拟人、照片开口说话、人像口播、改稿不重拍, AI avatar, AI avatar video, avatar video, talking avatar, talking photo, photo avatar, video avatar, AI presenter, virtual presenter, virtual spokesperson, digital human, or a person's digital…",
-        "trigger": "Use this skill when the user wants to:；Make an official or saved AI avatar, talking avatar, or virtual presenter speak.",
-        "steps": [
-          "Extract all facts already supplied by the user, attachments, active project, selected media, saved avatar state, and prior answers in this request.",
-          "Resolve deictic phrases such as \"this\", 这个, 这个形象, and 这个人 against the attached or selected media and the user's action words before inferring a generic media workflow.",
-          "Infer the user's immediate requested action: explore, choose, create, revise, generate, inspect progress, retry, reorder, remove, accept, place, or export.",
-          "Compute only the blockers for that action. Defaults and live saved bindings count as resolved unless they conflict with an explicit request.",
-          "If nothing blocks the action, execute it immediately.",
-          "Otherwise ask about the single most important missing or ambiguous constraint, preferably with structured choices, then recompute from the new state."
-        ],
+        "summary": "Create script- or audio-driven talking-head videos with a user's saved character, portrait, or a representative still from video. Use for 数字人、角色口播、数字分身、 照片开口说话、人像口播, AI avatar, talking photo, AI presenter, or digital twin. Choose between direct-to-camera speech and short character performances by the requested shot. Do not use for static avatars, game or 3D characters, video translation, existing…",
+        "steps": [],
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/digital-human/SKILL.md",
-        "sourceHash": "845e49af85d5f9d92a8670e52e1e612482de68c3c757a3e1b24cdc1c6a6a177a",
-        "extractedAt": 1794117559902
+        "sourceHash": "2be946180ec01f749b821b04bf763e14d0d6b61d9f0c69d24c5734ba06a460c2",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -383755,11 +384117,19 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "../../../codex/skills/multicam-sync/SKILL.md",
-        "steps": [],
+        "summary": "Synchronize footage from a multi-camera / multi-recorder shoot — several cameras plus separate audio recorders covering one session, imported as loose clips — and make a speaker-follow draft by default unless the user explicitly asks for sync only. Use when a user drops in multiple clips from the same recording and wants them aligned, asks for multicam / 多机位 / multi-angle sync, wants a \"cut to…",
+        "trigger": "Synchronize footage from a multi-camera / multi-recorder shoot — several cameras plus separate audio recorders covering one session, imported as loose clips — and make a speaker-follow draft by default unless the user explicitly asks for sync only. Use when a user drops in multiple clips from the same recording and wants them aligned, asks for multicam / 多机位 / multi-angle sync, wants a \"cut to…",
+        "steps": [
+          "Read every asset's transcript, build a pairwise overlap matrix — how much text each pair shares, and where — and split by the rules above.",
+          "Video assets are angles; audio-only assets are recorders.",
+          "Corroborate with filenames, folder structure, camera-model metadata, durations — tie-breakers only, never over transcript evidence. Real shoots ship three cameras all named C0001.MP4.",
+          "Reference: the source that covers the whole session with the richest transcript — usually a dedicated audio recorder, not a camera.",
+          "Use the renderer when available: on the separate master timeline, put the untrimmed clips on ordinary source tracks, then call multicamsync with the same-take items and the reference. This is the preferred Web/Desktop…",
+          "Transcript fallback: run scripts/transcript-offset.mjs from this skill. Do not improvise the math. It first lets shared phrases vote on a coarse offset, then takes the median of near-identical utterance-pair deltas. It…"
+        ],
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/multicam-sync/SKILL.md",
-        "sourceHash": "4e7dabceb23f3a22cd53cd8156dcaa9a1b8c71098d6695b37d64681d51580c9f",
-        "extractedAt": 1794117559903
+        "sourceHash": "37878a3cf6831e37ff42609167029316df44eb96959a74a4ff2733f013aa1caf",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -383798,11 +384168,19 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "../../../codex/skills/music/SKILL.md",
-        "steps": [],
+        "summary": "Shared ChatCut entry point for newly generated music, soundtrack, theme music, 配乐, background music, an intro theme, a music bed, BGM, or vocal songs. If vocals are unspecified, ask whether the user wants a vocal song or instrumental music before choosing a generator. Use submitmusic for either branch, with generationType selecting instrumental or song mode.",
+        "steps": [
+          "Treat the vocal choice as a required gate before asking about style, mood, duration, instruments, or any other creative detail. Words such as music, soundtrack, theme music, 配乐, \"for this video\", or \"for an MV\" do not…",
+          "For explicit instrumental, BGM, music-bed, or no-vocals requests, write a concise prompt describing style, energy, instrumentation, mood, tempo, and edit role, then call submitmusic with generationType:\"instrumental\".",
+          "For explicit singing, lyrics-to-song, or vocal-MV requests, read references/song.md, resolve lyrics and creative direction there, then call submitmusic with generationType:\"song\".",
+          "Provide a short descriptive name when useful.",
+          "Use trackprogress if the next edit needs the completed asset.",
+          "Place, trim, loop, or duck the audio with timeline tools after the asset exists."
+        ],
+        "example": "For instrumental music, combine:",
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/music/SKILL.md",
-        "sourceHash": "9b5e4855be197ec286e017835de7ef13f805351d30d2ee9cf725d4951b19565c",
-        "extractedAt": 1794117559903
+        "sourceHash": "319a107a4811b8aaa4217efae2a591c8653d56a2bdbe8020887bbea9e4e6e19c",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -383973,11 +384351,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "../../../codex/skills/transcription/SKILL.md",
+        "summary": "Hosted ChatCut plugin sessions only (the chatcut MCP server). If the conversation is driving ChatCut Desktop (a chatcutdesktop MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Use when the user wants to add captions or subtitles to a video (加字幕、字幕), transcribe speech, or clean filler…",
+        "trigger": "Hosted ChatCut plugin sessions only (the chatcut MCP server). If the conversation is driving ChatCut Desktop (a chatcutdesktop MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Use when the user wants to add captions or subtitles to a video (加字幕、字幕), transcribe speech, or clean filler…",
         "steps": [],
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/transcription/SKILL.md",
-        "sourceHash": "c64c9a6feb73158325bffb29c354b19ff5c06f61f28aed4adde41bc8f4df3d1d",
-        "extractedAt": 1794117559905
+        "sourceHash": "5072720df4bbeed80ee001c589c0ad5432eeea0e1074e225fba606e2a33c05d2",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -384016,11 +384395,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "../../../codex/skills/verification/SKILL.md",
+        "summary": "Hosted ChatCut plugin sessions only (the chatcut MCP server). If the conversation is driving ChatCut Desktop (a chatcutdesktop MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Verify that ChatCut plugin edits are reflected in project structure and visible timeline output before reporting…",
         "steps": [],
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/verification/SKILL.md",
-        "sourceHash": "c2a04ee005854fe5394d168145af2cb9bdbbf8a732799f50d2f00470ad60bf99",
-        "extractedAt": 1794117559906
+        "sourceHash": "1830304f0888c5182b90e673e1499a675b2f1c74570c5519e3007b81f48cdc65",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -384059,11 +384438,20 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "../../../codex/skills/video-gen/SKILL.md",
-        "steps": [],
+        "summary": "AI video generation via Seedance, Kling, Gemini Omni, MiniMax H3, and MiniMax H3 Max. Use when the user wants to generate a video clip — text-to-video, image-to-video, first/last-frame transitions, reference-guided generation — or wants to modify / edit / extend an existing generated clip.",
+        "trigger": "Any time the user wants to generate a video clip — text-to-video, image-to-video, first-last-frame transition, reference-based generation, or generatively editing / extending an existing video (producing new generated footage based on a source clip; not timeline trimming).；For remaking or cloning a source video while preserving its motion, camera, and timing — swapping people, products, clothing,…",
+        "steps": [
+          "Duration & segments — total length, how many shots, and whether they live in one clip or several.",
+          "Multi-shot within one clip (see model ref) — single inference, subject / lighting / style physically consistent across sub-shots; fits a coherent narrative within the per-clip duration cap.",
+          "Multiple clips — each clip is independently controllable and re-rollable, but identity and style continuity have to be carried by anchors; fits durations beyond the cap or hard scene breaks.",
+          "Content — what each clip depicts. Summarize back what you understood, segment by segment. When content is vague (e.g. \"generate a video of a girl dancing\"), the user typically hasn't specified one or more of:",
+          "Subject: who / what is the main subject (appearance, outfit, defining features)?",
+          "Action: what are they doing? (For talking / emotional shots, what micro-expression?)"
+        ],
+        "example": "See the chosen model's reference for prompt structure and param combinations (e.g., Seedance's 8-element structure and modes; Kling's prompt tips). Before submitting, check:",
         "sourceUrl": "https://github.com/ChatCut-Inc/agent-plugin/blob/HEAD/antigravity/skills/video-gen/SKILL.md",
-        "sourceHash": "dd7b32b87e9a3250ba3817236f4b6601b164658acd9c14f79b4da7ce624bda0c",
-        "extractedAt": 1794117559906
+        "sourceHash": "3da40044d1be74f487d1ea2fdf8d2ae6ab8af30edca9c2c1eea7ab900dcdf45e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -468361,6 +468749,50 @@
         "sourceHash": "b567583295682e40f3cc33cdd4ba39f0a128cb6f9caa96a4a82baa1944e07d52",
         "extractedAt": 1790746339949
       }
+    },
+    {
+      "id": "sidharthrajaram-walle-skills-walle",
+      "name": "walle",
+      "titleZh": "walle",
+      "description": "Disk space and agent-exhaust cleanup on macOS with the `walle` CLI. Use when the user says the disk/storage is full or low, asks \"how are we on storage\", \"what's eating my disk\", \"free up space\", \"clean up\", hits ENOSPC / \"No space left on device\", or mentions walle. Finds only what coding agents (Claude Code, Codex) left behind, proves it's safe, and cleans it up.\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "sidharthrajaram",
+        "url": "https://github.com/sidharthrajaram",
+        "verified": false,
+        "avatar": "https://github.com/sidharthrajaram.png"
+      },
+      "gitUrl": "https://github.com/sidharthrajaram/walle",
+      "subPath": "skills/walle",
+      "stars": 576,
+      "halowakeScore": 96,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 576,
+        "forks": 54,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Disk space and agent-exhaust cleanup on macOS with the walle CLI. Use when the user says the disk/storage is full or low, asks \"how are we on storage\", \"what's eating my disk\", \"free up space\", \"clean up\", hits ENOSPC / \"No space left on device\", or mentions walle. Finds only what coding agents (Claude Code, Codex) left behind, proves it's safe, and cleans it up.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Disk space and agent-exhaust cleanup on macOS with the walle CLI. Use when the user says the disk/storage is full or low, asks \"how are we on storage\", \"what's eating my disk\", \"free up space\", \"clean up\", hits ENOSPC / \"No space left on device\", or mentions walle. Finds only what coding agents (Claude Code, Codex) left behind, proves it's safe, and cleans it up.",
+        "trigger": "Disk space and agent-exhaust cleanup on macOS with the walle CLI. Use when the user says the disk/storage is full or low, asks \"how are we on storage\", \"what's eating my disk\", \"free up space\", \"clean up\", hits ENOSPC / \"No space left on device\", or mentions walle. Finds only what coding agents (Claude Code, Codex) left behind, proves it's safe, and cleans it up.",
+        "steps": [],
+        "sourceUrl": "https://github.com/sidharthrajaram/walle/blob/HEAD/skills/walle/SKILL.md",
+        "sourceHash": "278c043224e8484bfa224d1ab8a88be6c14fae3ab82f9996852b683117f185e8",
+        "extractedAt": 1796754153829
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "sidharthrajaram-walle"
     },
     {
       "id": "corpus-popup-studio-ai-bkit-claude-code-skills-pdca-5f93149f",
@@ -670104,8 +670536,8 @@
           "aliexpresscard(itemid) — confirm the price and grab the order count."
         ],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/aliexpress-connector/SKILL.md",
-        "sourceHash": "53fa8c2988fd62f2294c755825556e444e8c506528c961feda97cbbedaf34e55",
-        "extractedAt": 1794117564681
+        "sourceHash": "5849378df9104560566cb0ca894d60e440639c5414113d1e0e66b7a119b20fc6",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670148,8 +670580,8 @@
         "trigger": "Search classifieds by text, with optional category/location filters；One listing's price, description, views",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/avito-connector/SKILL.md",
-        "sourceHash": "4a33c0f0517d791edf167dc36a6c2bf8e7156e5947f771237d2058de9f108e39",
-        "extractedAt": 1794117564682
+        "sourceHash": "e41c73986ad9ac2f7dcc2737afb91d80cd4a70edbe978c650aeda1d5398bfea1",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670192,8 +670624,8 @@
         "trigger": "Find offers by filters: deal (sale / long-term rent / daily rent), property type, region, rooms, price range, total area；One offer's price, its price history, layout, building, address, metro, description and publisher",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/cian-connector/SKILL.md",
-        "sourceHash": "24bbb2fed61a1165a0fe19c37f7a982a8293509f9d19337f23eacb1b110292f5",
-        "extractedAt": 1794117564682
+        "sourceHash": "377e41e47a56973bb2447351c44dc4549357e8d86307bc8ef921a6e714f8dbec",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670236,8 +670668,8 @@
         "trigger": "Search Citilink by text；One product's price, old price, availability",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/citilink-connector/SKILL.md",
-        "sourceHash": "42d613e6b003edc35e7de8486b0ad5b1577ae60807931f6c36cd3af3d8250c2f",
-        "extractedAt": 1794117564683
+        "sourceHash": "b235295c6756cb30605f51f6ec81e2d906c4f3afe67998be32020f98de120ba2",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670276,7 +670708,7 @@
       "howToUse": "\"Где дешевле купить X?\" — the canonical case；Deciding between marketplaces before a purchase",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use this skill when the operator asks where something is cheapest across marketplaces. Fans out to ten searchable sources — Wildberries, Ozon, Yandex Market, Avito, Taobao, Megamarket, Lamoda, DNS, Citilink and AliExpress (Detsky Mir is excluded — no text search; Taobao prices are reported in yuan, not ranked). Trigger on \"где дешевле\", \"сравни цены\", \"сколько стоит X на маркетплейсах\", \"найди…",
+        "summary": "Use this skill when the operator asks where something is cheapest across Russian and Chinese stores. Fans out across 49 text-searchable stores out of 51 shipped connectors (general marketplaces, PC hardware & electronics, 12 grocery & express chains, 6 DIY chains, 4 pharmacies, 5 digital/gaming stores, books, beauty, fashion, cross-border & classifieds; Detsky Mir is card/category-only and Cian…",
         "trigger": "\"Где дешевле купить X?\" — the canonical case；Deciding between marketplaces before a purchase",
         "steps": [
           "compareprices(query=\"стиральная машина узкая\")",
@@ -670287,8 +670719,8 @@
           "Read sourceoutcomes: errorcode, retryable, requiresuseraction, and challengetype are machine-readable. detail is redacted and truncated; do not parse it for recovery instructions. Older connectors may omit a code."
         ],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/compare-prices/SKILL.md",
-        "sourceHash": "787a94958be598a0b42898877b10090c77cdd68c3bc07520dc24f70f517e3fa0",
-        "extractedAt": 1794117564683
+        "sourceHash": "02af4dd2fda3b7e66c412a15512cad324636ad8e0f53cf8642985dad8d9d515e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670338,8 +670770,8 @@
           "ismarketplace tells you whether Detsky Mir or a third-party seller ships it"
         ],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/detmir-connector/SKILL.md",
-        "sourceHash": "331e3a85d869bef53ef99fbfbe093623cbdd8ae962661e041489b121ce403329",
-        "extractedAt": 1794117564684
+        "sourceHash": "77e3155efb18fddfc44f8d6a5094cd377b87442ef4dcddf9c42743ccc93dc393",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670382,8 +670814,8 @@
         "trigger": "Search DNS electronics catalog by text；One product's price, old price, availability",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/dns-connector/SKILL.md",
-        "sourceHash": "a17b1a5478e2ce2b71954be6c34e8bff232140f90b019e70227a29baf9797e24",
-        "extractedAt": 1794117564687
+        "sourceHash": "4ff041ac3613906e387df4ae1870780ab112ded7a60b2b3cd65d0336074b2400",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670426,8 +670858,8 @@
         "trigger": "Search Lamoda by text (CDP tier)；One product's price, old price, per-size availability (GraphQL: anonymous first, Chrome on refusal)",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/lamoda-connector/SKILL.md",
-        "sourceHash": "443234d3b0639ece5d2ef1a5974f0065f728f8a8383abc213602cdd216f177eb",
-        "extractedAt": 1794117564687
+        "sourceHash": "102e5306d2cb9ee9454225f05c49e604901ba2c5b55001e0738a9813539f85bc",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670467,11 +670899,11 @@
       "usageGuide": {
         "extractorVersion": 3,
         "summary": "Use this skill when the operator wants the full marketplace mount, routing metadata, or client setup. Trigger on \"один MCP\", \"все источники\", \"marketplacesources\", \"настроить marketplace\", or \"full marketplace\". Route price questions such as \"где дешевле\" and \"compare prices\" to compare-prices; skip single-source tasks.",
-        "trigger": "\"Where is X cheapest\" — compareprices fans out across all searchable sources；Client setup: one config entry, not fourteen",
+        "trigger": "\"Where is X cheapest\" — compareprices fans out across all 49 searchable stores (or @category presets)；Client setup: one config entry, not fifty-three",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/marketplace/SKILL.md",
-        "sourceHash": "34106d3ed9a5d606da2254905b90beb9816199763d5d3611a016e54f841ab5c3",
-        "extractedAt": 1794117564687
+        "sourceHash": "dd582391d70d3ad51b4a3964cc174cbfca12ddef7a41ee7c84d150b5982a2a27",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670514,8 +670946,8 @@
         "trigger": "Search the Megamarket catalog by text；One product's price, old price, availability, rating",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/megamarket-connector/SKILL.md",
-        "sourceHash": "2838cfd38ca838abc0ae302aed370282448b77ccbc3fe5871b0c750231aabaed",
-        "extractedAt": 1794117564687
+        "sourceHash": "8e48aa650a242003f0893c23620ee131eb7ba3e7f503878d8fa4256059457759",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670612,8 +671044,8 @@
           "If a call comes back blocked, the tier-1 request was challenged — start Chrome for the fallback (uvx ru-marketplace-mcp browser start or scripts/startchromecdp.ps1), log into ozon.ru or pass the check (uvx…"
         ],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/ozon-connector/SKILL.md",
-        "sourceHash": "0e02c44fc6dc4b9bc8d9892cd004cf3107ca74059480e4fb391950486abb78f0",
-        "extractedAt": 1794117564688
+        "sourceHash": "808275800c994de592d98665fcf10b3efaadbcee7ab3d146a6ab4d73c1c0b0f0",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670656,8 +671088,8 @@
         "trigger": "Search Taobao by Chinese or English text；One item's price, shop, sales label, description images",
         "steps": [],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/taobao-connector/SKILL.md",
-        "sourceHash": "05bc406a8033c9b39c288a569af008dda059bd0cc0ab82a011174ef373d15a72",
-        "extractedAt": 1794117564689
+        "sourceHash": "a5c30d4cfdb9be19edd4c3cae1d2adcb72d626ac80e5c0994693be239d6b1c03",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670707,8 +671139,8 @@
           "wbcard([nmId]) → supplierid"
         ],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/wb-connector/SKILL.md",
-        "sourceHash": "a2e8f4b5cd290424b34541bb0cf052ae447dc9a1286c3f796f2ddaf66e4a434c",
-        "extractedAt": 1794117564689
+        "sourceHash": "1cf2c467099f4ce55da27a8b21c0b0c40f2c71edd5c3d02a679bdef90338845e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -670758,8 +671190,8 @@
           "Read ratingstars — {1: 10, 2: 3, 3: 10, 4: 19, 5: 502} means 4.8 is genuinely earned; a fat 1-star bucket means the average is hiding something."
         ],
         "sourceUrl": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/HEAD/dsh/skills/yandex-connector/SKILL.md",
-        "sourceHash": "a74737c679a52ffbaea459ebd7755210a9c2f3a77663804b75f4d3a84ae3ac46",
-        "extractedAt": 1794117564689
+        "sourceHash": "3bb2e891220cd7935670be2136c77838d203333c8ede33aa2da21f88015f43d1",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710685,8 +711117,8 @@
         "trigger": "Writing a short punchy Page post or a longer story post -> use fb-post-writer；Removing AI tells from a draft, or auditing it before posting -> use fb-humanizer (rewrite plus --mode audit pre-publish review, which folds in the post-audit sub-tool)",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/SKILL.md",
-        "sourceHash": "2ece9bff223de6ead90a0be1f12d4508652821fffad8f34e31ea27a1e37c8099",
-        "extractedAt": 1794144193239
+        "sourceHash": "12a6d7a28afd0bbfa309937f0d433e152a88496212378fc9e94b800739929199",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710736,8 +711168,8 @@
           "Deliver the report in the Output shape, with the raw Page stats and ranked comments attached."
         ],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-audience-insights/SKILL.md",
-        "sourceHash": "8bc480de181b134b5e3b8e202549ccb721eca0f5241caf1557c35aa696041121",
-        "extractedAt": 1794144193240
+        "sourceHash": "b6c7928a16243d5f0a3001d30bf819e641d5570f5370902e761df4210d3ed59c",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710788,8 +711220,8 @@
         ],
         "example": "See references/example-week.md for a filled-in 7-day plan.",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-content-planner/SKILL.md",
-        "sourceHash": "5878cd084b75c480f23ede30cbbacb561a794e85476baacf089392eaf0412a69",
-        "extractedAt": 1794144193240
+        "sourceHash": "588d8eb445324657603f4ab2a1de13f235802e3adf510d866742b2ea78b7df5d",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710840,8 +711272,8 @@
         ],
         "example": "User: \"Reply to these comments on my post: > https://www.facebook.com/MyBakery/posts/123. Comments: 'Are you open Sunday?' > and 'Best sourdough in town!'\" > > Skill: parses -> page MyBakery, post 123. Drafts a C1 Answer-the-Question reply > to the first (\"We are, 8 to 2 on Sundays. Come hungry.\") and a C4 >…",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-engagement-drafter/SKILL.md",
-        "sourceHash": "756d7f91a53934cc6321066904f39650bf73142a50f38a678870268d373d4d6c",
-        "extractedAt": 1794144193241
+        "sourceHash": "88c35c2f285678be43edf4b87e5728bb10fcfa0843cbb9f5832f165b249e1d3e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710892,8 +711324,8 @@
         ],
         "example": "See references/examples.md for worked teardowns.",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-hook-extractor/SKILL.md",
-        "sourceHash": "b2f1e7ac55b978eea463905d15f90332c0bfc4489a14284822801fa3c06380f2",
-        "extractedAt": 1794144193242
+        "sourceHash": "9f0e76c7c4b080b0d8de4e0e1e511863fac518b44883666ef766c5c714756df3",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710932,13 +711364,13 @@
       "howToUse": "Before publishing any AI-drafted Page post (rewrite mode)；Pre-publish review of a finished draft (audit mode, see sub-skills/post-audit.md)",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Remove the AI tells readers react to in a Facebook Page post: 2026 vocabulary by density, reveal bridges, staccato stacks, stacked triads, announcement auto-pilot. Also --mode audit (under-80 sweet spot, hook, engagement bait), --mode profile (learns how you write) and --mode interview (fills your Story Bank: the stories, scars and numbers posts are made of). Not for writing from scratch (use…",
+        "summary": "Remove the AI tells readers react to in a Facebook Page post: 2026 vocabulary by density, reveal bridges, staccato stacks, stacked triads, announcement auto-pilot. Modes: audit (under-80 sweet spot, hook, bait), profile (your voice), interview (your Story Bank), rubric-setup (your rules), judge (clean-context check), learn (rules from your edits). Not for writing from scratch (use…",
         "trigger": "Before publishing any AI-drafted Page post (rewrite mode)；Pre-publish review of a finished draft (audit mode, see sub-skills/post-audit.md)",
         "steps": [],
         "example": "See references/examples.md for worked before/after rewrites.",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-humanizer/SKILL.md",
-        "sourceHash": "cd9a7de3b8f4ca766138f40e789dfec24677834b32033f72fbe1210c59ad24b0",
-        "extractedAt": 1794144193243
+        "sourceHash": "df44e159e47dd9704be85a0a072e47c935a00260992e4259f8a7e9698a26ec25",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -710988,8 +711420,8 @@
           "Fix the Page name. Clear brand name + optionally a searchable keyword people type (e.g. \"Rivera Bakery - Fresh Sourdough\"). Keep it stable; frequent renames trip Facebook's name-change review."
         ],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-page-optimizer/SKILL.md",
-        "sourceHash": "294e6fbfaa596fcbfddfb01b96fa9188a78a2bfa5185eb373529335319695631",
-        "extractedAt": 1794144193243
+        "sourceHash": "9dfd9b2782fc38c9e67c9921064feea037ec5014d19d7b762bf94935e8be75c2",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711039,8 +711471,8 @@
           "First line carries the post (Facebook folds longer posts behind \"See more\")."
         ],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-post-writer/SKILL.md",
-        "sourceHash": "99fbb7776a3cee7de99bae07eae7726160b209e74b1ef16635819ed630b21de5",
-        "extractedAt": 1794144193244
+        "sourceHash": "469fe05221de9c7d79b41066c4a36518b00cde3ca8c295a9fca366ec29dcc720",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711083,8 +711515,8 @@
         "trigger": "\"Turn this LinkedIn post into a Facebook Page post\"；\"Repurpose my blog post / newsletter / X thread for our Page\"",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/.codex-marketplace/facebook-skills/skills/fb-repurposer/SKILL.md",
-        "sourceHash": "834db95a23880d3691d850189986c512bbe1fcd35d082bd9d67ff4ddfd39be3b",
-        "extractedAt": 1794144193245
+        "sourceHash": "94563b7ecb036342548e06bd55de8ae707802555a741e4f972eb45b2bb607a53",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711126,8 +711558,8 @@
         "trigger": "Writing a short punchy Page post or a longer story post -> use fb-post-writer；Removing AI tells from a draft, or auditing it before posting -> use fb-humanizer (rewrite plus --mode audit pre-publish review, which folds in the post-audit sub-tool)",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/SKILL.md",
-        "sourceHash": "2ece9bff223de6ead90a0be1f12d4508652821fffad8f34e31ea27a1e37c8099",
-        "extractedAt": 1794144193245
+        "sourceHash": "12a6d7a28afd0bbfa309937f0d433e152a88496212378fc9e94b800739929199",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711177,8 +711609,8 @@
           "Deliver the report in the Output shape, with the raw Page stats and ranked comments attached."
         ],
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/skills/fb-audience-insights/SKILL.md",
-        "sourceHash": "8bc480de181b134b5e3b8e202549ccb721eca0f5241caf1557c35aa696041121",
-        "extractedAt": 1794144193246
+        "sourceHash": "b6c7928a16243d5f0a3001d30bf819e641d5570f5370902e761df4210d3ed59c",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711229,8 +711661,8 @@
         ],
         "example": "See references/example-week.md for a filled-in 7-day plan.",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/skills/fb-content-planner/SKILL.md",
-        "sourceHash": "5878cd084b75c480f23ede30cbbacb561a794e85476baacf089392eaf0412a69",
-        "extractedAt": 1794144193246
+        "sourceHash": "588d8eb445324657603f4ab2a1de13f235802e3adf510d866742b2ea78b7df5d",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711281,8 +711713,8 @@
         ],
         "example": "User: \"Reply to these comments on my post: > https://www.facebook.com/MyBakery/posts/123. Comments: 'Are you open Sunday?' > and 'Best sourdough in town!'\" > > Skill: parses -> page MyBakery, post 123. Drafts a C1 Answer-the-Question reply > to the first (\"We are, 8 to 2 on Sundays. Come hungry.\") and a C4 >…",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/skills/fb-engagement-drafter/SKILL.md",
-        "sourceHash": "756d7f91a53934cc6321066904f39650bf73142a50f38a678870268d373d4d6c",
-        "extractedAt": 1794144193248
+        "sourceHash": "88c35c2f285678be43edf4b87e5728bb10fcfa0843cbb9f5832f165b249e1d3e",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711333,8 +711765,8 @@
         ],
         "example": "See references/examples.md for worked teardowns.",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/skills/fb-hook-extractor/SKILL.md",
-        "sourceHash": "b2f1e7ac55b978eea463905d15f90332c0bfc4489a14284822801fa3c06380f2",
-        "extractedAt": 1794144193249
+        "sourceHash": "9f0e76c7c4b080b0d8de4e0e1e511863fac518b44883666ef766c5c714756df3",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -711373,13 +711805,13 @@
       "howToUse": "Before publishing any AI-drafted Page post (rewrite mode)；Pre-publish review of a finished draft (audit mode, see sub-skills/post-audit.md)",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Remove the AI tells readers react to in a Facebook Page post: 2026 vocabulary by density, reveal bridges, staccato stacks, stacked triads, announcement auto-pilot. Also --mode audit (under-80 sweet spot, hook, engagement bait), --mode profile (learns how you write) and --mode interview (fills your Story Bank: the stories, scars and numbers posts are made of). Not for writing from scratch (use…",
+        "summary": "Remove the AI tells readers react to in a Facebook Page post: 2026 vocabulary by density, reveal bridges, staccato stacks, stacked triads, announcement auto-pilot. Modes: audit (under-80 sweet spot, hook, bait), profile (your voice), interview (your Story Bank), rubric-setup (your rules), judge (clean-context check), learn (rules from your edits). Not for writing from scratch (use…",
         "trigger": "Before publishing any AI-drafted Page post (rewrite mode)；Pre-publish review of a finished draft (audit mode, see sub-skills/post-audit.md)",
         "steps": [],
         "example": "See references/examples.md for worked before/after rewrites.",
         "sourceUrl": "https://github.com/sergebulaev/facebook-skills/blob/HEAD/skills/fb-humanizer/SKILL.md",
-        "sourceHash": "cd9a7de3b8f4ca766138f40e789dfec24677834b32033f72fbe1210c59ad24b0",
-        "extractedAt": 1794144193249
+        "sourceHash": "df44e159e47dd9704be85a0a072e47c935a00260992e4259f8a7e9698a26ec25",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -736904,8 +737336,8 @@
         "summary": "统一的 SEO / GEO 工作台(在网站仓库里改页面 title、meta 描述、robots.txt、canonical、重定向、sitemap 这类搜索引擎看得到的东西时也要先读它:改动要上分支、开草稿 PR):关键词研究、搜索意图与 SERP 分析、内容缺口、竞品与替代方案页规划、内容与标题描述优化、AI 搜索可见度(GEO)、技术审计(检查抓取、收录、跳转、死链、站内链接)、Schema、内链与架构、实体信号、Programmatic SEO、Core Web Vitals、归因埋点、排名监控、外链分析、报告。先统一 intake,再按 overview/research/content/technical/monitoring 路由;每个任务先定市场(18 个语言市场)。Use for SEO, GEO / AI search visibility, keyword…",
         "steps": [],
         "sourceUrl": "https://github.com/everyinfra/seo-skills/blob/HEAD/skills/seo-suite/SKILL.md",
-        "sourceHash": "c963357daa9c1f84e4ca8da400fa07c6dbc0cc015a55fa8947e8807ce80da3be",
-        "extractedAt": 1794144196772
+        "sourceHash": "0f47ae3ed6d7d4dbedb274b985c0de5d71931a7f9c9881085be047fb35c94b51",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841367,8 +841799,8 @@
         "steps": [],
         "example": "{ \"provider\": \"vapi\", \"numberDesiredAreaCode\": \"\", \"assistantId\": \"\", \"name\": \"Main Support Line\" }",
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/create-phone-number/SKILL.md",
-        "sourceHash": "9517bac2dcb023db58b6217c90cb0f8abce1ca0e267b8e278211e130ed2bd26b",
-        "extractedAt": 1793103043445
+        "sourceHash": "c5056c85ec0c745ad9de24a1067c700e054376d60a921003f48aba4015fff902",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841542,8 +841974,8 @@
         "steps": [],
         "example": "Read Assistant API Examples when the user requests implementation code. Use the official TypeScript or Python Server SDK for a backend project in those languages; use cURL for a direct REST example or shell-based verification. After a successful create, return the saved assistant ID, summarize the verified…",
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-assistant/SKILL.md",
-        "sourceHash": "1b8167d2c167ca8372e5a8077e65ccf1dfbd003436244e662ae1153d08e7b9bc",
-        "extractedAt": 1793103043448
+        "sourceHash": "60d162f93810f5c91efc133142d7a44fd0a174ded0a6e3ac1003c83f881bd507",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841586,8 +842018,8 @@
         "trigger": "Create one-off outbound phone calls, web calls, scheduled calls, and simple batch calls using the Vapi API. Use when making or testing individual calls or initiating a bounded /call request programmatically. Use create-campaign for a persistent multi-contact Campaign with lifecycle, reporting, cancellation, duplication, or campaign webhooks.",
         "steps": [],
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-call/SKILL.md",
-        "sourceHash": "5b557e427b25936c3f9efb8c8c29146fa017df542177bc100fc0d8d9e7ba90bc",
-        "extractedAt": 1793103043448
+        "sourceHash": "a1ea2812765a65bfed204e1bc7fc0efc7db6081f34c297ce6f4b6adef894179a",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841629,8 +842061,8 @@
         "summary": "Create, schedule, duplicate, inspect, cancel, archive, and troubleshoot Vapi outbound Campaigns. Use for persistent multi-contact calling, CSV or API contact personalization, campaign concurrency, campaign webhooks, pre-dial eligibility, contact outcomes, or rerunning an audience. Do not use for a single call or a simple one-off /call batch.",
         "steps": [],
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-campaign/SKILL.md",
-        "sourceHash": "5dfcb3f8e8da561b0849da2728822870780ec7e5a2c49dd4d3db3a56836ebb83",
-        "extractedAt": 1793103043449
+        "sourceHash": "09efb87ad6f803f351b732328effec004208d8a3e64d3adc4107b4952e709a7b",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841673,8 +842105,8 @@
         "steps": [],
         "example": "{ \"provider\": \"vapi\", \"numberDesiredAreaCode\": \"\", \"assistantId\": \"\", \"name\": \"Main Support Line\" }",
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-phone-number/SKILL.md",
-        "sourceHash": "5c6f6d9eef1026e100f2ab34359f48e7b7ed06eadb5066b9cbd318a6d9679056",
-        "extractedAt": 1793103043449
+        "sourceHash": "9bb487feb3c9c8dc3b87631e4843daf6c1bc48fd61eea078d1d7d33b65d1ab4a",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841716,8 +842148,8 @@
         "summary": "Design, create, update, and verify Vapi Squads and documented handoff tools through the public API. Use for choosing a single assistant versus a multi-assistant Squad, persistent or transient members, entry-member ordering, specialization boundaries, context engineering, variable extraction, model-specific handoff patterns, assistant-version pins, and safe Squad updates.",
         "steps": [],
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-squad/SKILL.md",
-        "sourceHash": "0fca77c4b8d110a94d8c96edad7b1c96c69b8ebb16e3933ac30e68b7e0e264b6",
-        "extractedAt": 1793103043450
+        "sourceHash": "ad0bf8d10ecbc5de8376a658961c118810b07a37dbc766751f0c1bd05ec4c8d2",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841760,8 +842192,8 @@
         "steps": [],
         "example": "Read API Examples when implementation code is needed. Use the official TypeScript or Python Server SDK only after confirming the generated method in its current official reference; use direct REST when SDK syntax is unavailable or unstable.",
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-structured-output/SKILL.md",
-        "sourceHash": "6104e6212e5d93980fd7d4b23170bc29adcd99909f2a437561467ef7ff3df38f",
-        "extractedAt": 1793103043450
+        "sourceHash": "075017c5b949de1f3eafa1a1f58bc6e3006d490125309ae1f16f4437a22e2e70",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841804,8 +842236,8 @@
         "steps": [],
         "example": "Read Tool API Examples when the user requests TypeScript, Python, or cURL implementation code. Read current tool and assistant state before update or attachment changes. Placeholders are acceptable in draft artifacts, never in live requests.",
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/create-tool/SKILL.md",
-        "sourceHash": "8eec995fbcf3179c8826c7c772cbaccc93438909fe7e8691c124fca8ef3d2b0c",
-        "extractedAt": 1793103043450
+        "sourceHash": "01b02389f138c7f338c1015bf46d741887ea674626a60e7a9c2a8f50684c64f1",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -841855,8 +842287,8 @@
           "Remind them of the URL: https://dashboard.vapi.ai/org/api-keys"
         ],
         "sourceUrl": "https://github.com/VapiAI/skills/blob/HEAD/plugins/vapi-voice-ai/skills/setup-api-key/SKILL.md",
-        "sourceHash": "3b2f4127279631e315739e2cccaab3b3f6495e01ad20466eb6cee83e12b3da6f",
-        "extractedAt": 1793103043451
+        "sourceHash": "049b3c899004edd70c85cb3c889a280291281f3f0f5c708aeb4328408f9b5b52",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -844704,8 +845136,8 @@
         "steps": [],
         "example": "High-performance semantic search, code indexing, and AI-powered prompt enhancement. Standalone CLI (no MCP dependency).",
         "sourceUrl": "https://github.com/Dianel555/DSkills/blob/HEAD/skills/ace-tool/SKILL.md",
-        "sourceHash": "aca12b18390c843ba463af1f0d51fb38229f753ac769ea6503904c36f625579c",
-        "extractedAt": 1793103046840
+        "sourceHash": "2c4c55cd45593901deb0e2dc7676e68b297f659c44037b1c1bc23e1cdb00e768",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -846559,18 +846991,19 @@
       "howToUse": "Just start talking — tell me about your situation, upload documents, I ask follow-ups",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Your Personal Finance Manager for Canadians — an AI financial planning partner that conducts thorough financial interviews, builds complete plans, generates interactive dashboards, and provides ongoing coaching. Use this skill whenever someone asks about budgeting, saving, investing, debt strategy, retirement planning, tax optimization, government benefits, insurance, RRSPs, TFSAs, RESPs, CPP,…",
+        "summary": "Personal finance planning partner for Canadian residents. Conducts a guided financial interview, builds a budget and a phased plan, generates an offline dashboard and shareable PDF and spreadsheet files, and runs monthly check-ins, all using Canadian tax rules, registered accounts (RRSP, TFSA, RESP, FHSA, RDSP), government benefits (CCB, CGEB, CPP, OAS, GIS) and provincial differences. Use when…",
+        "trigger": "Personal finance planning partner for Canadian residents. Conducts a guided financial interview, builds a budget and a phased plan, generates an offline dashboard and shareable PDF and spreadsheet files, and runs monthly check-ins, all using Canadian tax rules, registered accounts (RRSP, TFSA, RESP, FHSA, RDSP), government benefits (CCB, CGEB, CPP, OAS, GIS) and provincial differences. Use when…",
         "steps": [
-          "Just start talking — tell me about your situation, upload documents, I ask follow-ups",
-          "Answer my questions — I walk you through it step by step, a few at a time",
-          "Round numbers only — ballpark figures if you're not comfortable sharing exact details",
-          "Ask 2-3 questions at a time, NEVER a wall of questions",
-          "Acknowledge each answer warmly before moving on",
-          "Explain why you're asking when it's not obvious"
+          "Complete profile: read only the plan files they choose to open and ask what they want to do (check-in, purchase decision, life change or a question).",
+          "Incomplete profile: resume where the interview stopped and say roughly how long is left.",
+          "No profile: go to Step 2, unless one of the cases below applies.",
+          "Fictional or example household (the person says the figures are made up): use the data as given, state your assumptions and the as-of date, and deliver the requested analysis in chat right away. Skip the residency and…",
+          "Real figures already supplied, with a request for analysis in chat: if they describe living in Canada, take that as the Canada check. Give a one-sentence privacy note (Step 3, points 2 and 3), use the figures they gave…",
+          "Before collecting more sensitive details, saving files, creating shareable outputs or running web searches that would use their inputs, get a clear yes (Step 3)."
         ],
         "sourceUrl": "https://github.com/cjpatten/canadian-finance-planner-skill/blob/HEAD/SKILL.md",
-        "sourceHash": "54009bb2a011211020797d18b5a345a9683e402997126b208af3ae2caac91e95",
-        "extractedAt": 1793226890210
+        "sourceHash": "b47663cb7fd88ac8d5d99f93ea73464449ef3c9a89daeb1e98473b7079abfad7",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -847225,12 +847658,11 @@
       "howToUse": "Use this skill when performing authorized web application penetration testing. It provides:；A structured engagement workflow: scope definition, reconnaissance, vulnerability hunting, finding validation, and report generation",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Structured web application penetration testing with OWASP methodology, curated payload references, 6-gate validation, and professional report generation",
-        "trigger": "Use this skill when performing authorized web application penetration testing. It provides:；A structured engagement workflow: scope definition, reconnaissance, vulnerability hunting, finding validation, and report generation",
+        "summary": "skills/pentest/SKILL.md",
         "steps": [],
         "sourceUrl": "https://github.com/frendysanusi/claude-pentest-skills/blob/HEAD/SKILL.md",
-        "sourceHash": "d7e882cbcee55291c7bc4be5fbd91a512c13c08b364822fae2a71eebd03a512e",
-        "extractedAt": 1793226889363
+        "sourceHash": "f3a8162028fe00d596b28cadb71b4d0f86f71bc52a7d178062b7836f6e62e8e3",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848213,8 +848645,8 @@
         "summary": "Drive one msp-skills connector (skills/, any of the 84) the way a user does and prove it with evidence: install.sh, the -cli CLI, and the -mcp server over stdio and over HTTP, in an isolated HOME against a local fake vendor. Use to check a connector's user path before or after a reprint, to compare press versions across the fleet, or when a connector 'builds green' but nobody has watched it run.",
         "steps": [],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/.claude/skills/verify-msp-skills/SKILL.md",
-        "sourceHash": "785a8a14cf0475b18fca0674e14e723ca9aca3ea97383cb66288e8b7f5e186bd",
-        "extractedAt": 1793226888471
+        "sourceHash": "781deee1f7306dd98c551f4b215e3a869f6259b05870529cf54eced8d92afa93",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848258,8 +848690,8 @@
         "steps": [],
         "example": "This is the moment this skill exists for. When the user says something like:",
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/_meta/SKILL.md",
-        "sourceHash": "60d6a7937eedd71dee76e18122efd8bfbae8edab35779e26da865137c188f895",
-        "extractedAt": 1793226888472
+        "sourceHash": "3f4a442d05397a2fd7025eb6c5ae04a6def5f802f87dd202df2e2f3e8e2223eb",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848300,10 +848732,17 @@
         "extractorVersion": 3,
         "summary": "The full Abnormal Security REST API as an agent-ready CLI - with a local threat store, ranked SOC triage, and one-shot reporting no SOAR pack offers. Trigger phrases: triage abnormal threats, remediate a phishing campaign in abnormal, abnormal email threat report, check account takeover risk for an employee, vendor email compromise check, use abnormal security, run abnormal-cli.",
         "trigger": "Use this CLI for SOC work against an Abnormal Security tenant: triaging the email threat feed, confirming remediations, investigating account-takeover cases and vendor email compromise, pulling employee identity and login context, and producing security reports from the dashboard aggregations. It is the right choice…",
-        "steps": [],
+        "steps": [
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource.",
+          "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
+        ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/abnormal/SKILL.md",
-        "sourceHash": "5b770759ee4d8f6c8194597ff6b06b7fdd950c098702b76a3f49b392fbc59e5b",
-        "extractedAt": 1793226888472
+        "sourceHash": "84e095d9e6a238706f34f273754e972899d46e7688d64f535893cd20780c55b5",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848353,8 +848792,8 @@
           "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
         ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/acronis/SKILL.md",
-        "sourceHash": "6a8d2ebabdde840a57e26de18a2b422952c6bc8ae6e98edf1c888996b51be903",
-        "extractedAt": 1793226888474
+        "sourceHash": "2b34892d8a0373956aad7239c1e7674026994e8e2c788020f5649474d0b41411",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848395,10 +848834,17 @@
         "extractorVersion": 3,
         "summary": "Every Action1 endpoint, plus the fleet-wide patch and vulnerability views the org-siloed API cannot give you. Trigger phrases: action1 patch posture, which endpoints are missing patches, triage action1 vulnerabilities, find stale action1 agents, action1 fleet view across organizations, use action1, run action1-cli.",
         "trigger": "Use this CLI when an agent or technician needs to query Action1 patch, vulnerability, endpoint, software, automation, or report data - especially across multiple client organizations at once, offline, or over time. It is the right tool for fleet-wide patch posture, exploit-aware CVE triage, dark-agent detection, and…",
-        "steps": [],
+        "steps": [
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource.",
+          "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
+        ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/action1/SKILL.md",
-        "sourceHash": "78f554bf8e5952d64cc7468f74fc84263412eccc7ef9811b56b6afd134a33f79",
-        "extractedAt": 1793226888475
+        "sourceHash": "a0298553a2f8698653bd3b5ba02beb19397b78df9bb7a0291b712bd24d8ecc3c",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848440,11 +848886,16 @@
         "summary": "The first CLI for Afi SaaS backup - full public-API coverage plus the fleet-wide coverage, staleness, and offboarding answers the rate-limited API can't serve live. Trigger phrases: check afi backup coverage, which mailboxes aren't backed up in afi, afi fleet health, offboard a user from afi backup, afi backup stale check, use afi, run afi-cli.",
         "trigger": "Use this CLI for any programmatic question about Afi SaaS backup fleets: backup coverage, nightly task health, quota breaches, archive staleness, license reconciliation, and the guarded archive-and-offboard sequence for departing employees. It is the right choice for MSP-scale questions across many tenants, where the…",
         "steps": [
-          "offboard - Safely back up a departing user's resource, verify the archive landed, then release the protection - refusing the irreversible step until the backup is confirmed."
+          "offboard - Safely back up a departing user's resource, verify the archive landed, then release the protection - refusing the irreversible step until the backup is confirmed.",
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource."
         ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/afi/SKILL.md",
-        "sourceHash": "16f64b992e380a239e533385aa9917911f8899e7b9cbfe35add69e188b9033cb",
-        "extractedAt": 1793226888476
+        "sourceHash": "bb003169297088eb399c5e6d0b32164055442477660272d64432437d0074c617",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848485,10 +848936,17 @@
         "extractorVersion": 3,
         "summary": "Every documented AppDirect marketplace operation in one binary, plus offline sync and billing-reconciliation joins. Trigger phrases: reconcile appdirect billing, which appdirect payments failed this week, what changed in appdirect subscriptions, show my appdirect pipeline, appdirect company 360, use appdirect, run appdirect-cli.",
         "trigger": "Use this CLI for AppDirect marketplace operations: listing and managing subscriptions, companies, users, and memberships; pulling invoices and payments; reconciling billing; and working assisted-sales pipelines. It shines on cross-entity questions (billing mismatches, churn, stale deals) because everything syncs to a…",
-        "steps": [],
+        "steps": [
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource.",
+          "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
+        ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/appdirect/SKILL.md",
-        "sourceHash": "c7cf452982fa6da85a72f066534cdacb361967355cff0e3c4cf45773c48c1935",
-        "extractedAt": 1793226888477
+        "sourceHash": "77282a485727b335315ec1e64d357955de70c7eff88f0d410a9b1dcf9f52a2cc",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848531,8 +848989,8 @@
         "trigger": "Reach for this CLI for any Atera RMM/PSA task an agent runs from the terminal: pulling or mutating agents, tickets, customers, contracts, alerts, devices, rates, and custom fields. It is the right choice when the question spans more than one entity or a time window - dark-agent sweeps, SLA-breach triage, technician…",
         "steps": [],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/atera/SKILL.md",
-        "sourceHash": "017c58b5050a5097e056ecbe2b8e2d5dc9b9f2518b0c6bb8a7c7ddff084d76de",
-        "extractedAt": 1793226888478
+        "sourceHash": "6071911185657b07d2897cce3663a12b67de7e26a17d07ffab9636d2d52a8428",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848573,10 +849031,17 @@
         "extractorVersion": 3,
         "summary": "Every Autotask entity at the command line, plus a local SQLite mirror that answers ticket-aging, workload, unbilled-time, and account-360 questions no other Autotask tool can. Trigger phrases: list autotask tickets, autotask company 360, who is overloaded in autotask, unbilled time in autotask, autotask ticket aging, use autotask, run autotask-cli.",
         "trigger": "Use this CLI when an agent or technician needs to read, search, or report on an Autotask PSA tenant from the terminal - service-desk triage, time/billing reconciliation, contract burn, account 360, or any analytics that requires joining across tickets, companies, contracts, and time. Prefer it over raw API calls…",
-        "steps": [],
+        "steps": [
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource.",
+          "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
+        ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/autotask/SKILL.md",
-        "sourceHash": "ab556f8770af8630eb6d98c7ef4465b05402482bee27030ed9336a64d66c1558",
-        "extractedAt": 1793226888479
+        "sourceHash": "dd62684202043e8f70a845c0d4dc4d9d029641980842268f6c120370a3b4a4f6",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848626,8 +849091,8 @@
           "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
         ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/auvik/SKILL.md",
-        "sourceHash": "6cd75461f4992ff735fa21d8ec1c9eb9a5e477e7c3d3d83c619c5d10106bcffb",
-        "extractedAt": 1793226888481
+        "sourceHash": "79fe39140b6ef7d3487aef1534b34272a04887da0375dc02449d3d6e274e16fe",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848666,7 +849131,7 @@
       "howToUse": "Use this CLI for Avanan / Check Point Harmony Email & Collaboration work: investigating phishing and malware detections, searching mail and SaaS entities, quarantining or restoring messages, managing allow and block exceptions across all seven policy engines, and running MSP tenant, license, and usage operations. Run…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Every Avanan (Check Point Harmony Email and Collaboration) API operation as one CLI and MCP server, plus shift-start triage, phishing campaign clustering, single-message lifecycle timelines, one exception lookup across all seven security engines, exception conflict auditing, and cross-tenant MSP fleet rollups that a stateless API mirror cannot answer in a single call. Trigger phrases: check…",
+        "summary": "Every Avanan email security API call, plus an offline mirror for cross-tenant questions. Trigger phrases: check avanan for phishing, what did harmony email catch today, quarantine this email, restore that quarantined message, is this domain allowlisted in avanan, show me our avanan tenants, which avanan tenant is over its seat count, use avanan, run avanan.",
         "trigger": "Use this CLI for Avanan / Check Point Harmony Email & Collaboration work: investigating phishing and malware detections, searching mail and SaaS entities, quarantining or restoring messages, managing allow and block exceptions across all seven policy engines, and running MSP tenant, license, and usage operations. Run…",
         "steps": [
           "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
@@ -848677,8 +849142,8 @@
           "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
         ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/avanan/SKILL.md",
-        "sourceHash": "d3f5b50da6ddb3d478a0afeee3bc23038e284170e5016d7f5b83a589e5456484",
-        "extractedAt": 1793226888482
+        "sourceHash": "74122796aa3fe0b4edec5ef8f1d8e649be5beb61b9ff1b82335976073342f840",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848717,12 +849182,19 @@
       "howToUse": "Reach for this CLI when someone asks what an AWS bill means, why it changed month-over-month, which linked account is driving spend, or where money is being wasted on idle/orphaned resources. It is the right tool for recurring bill reviews, pre-bill cleanup sweeps, and onboarding a non-expert to read their own AWS…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Get a non-expert from zero to a plain-English, waste-flagged AWS bill breakdown - per-account, month-over-month, with dollar-ranked waste - and cache it locally so you don't pay per Cost Explorer call. Trigger phrases: what's my aws bill, break down my aws costs, why did my aws bill go up, find aws waste, which account is driving my aws spend, post my aws bill to slack, set up aws billing access,…",
+        "summary": "Get a non-expert from zero to a Slack-delivered, plain-English, waste-flagged AWS bill breakdown, and cache it so you don't pay per Cost Explorer call. Trigger phrases: what's my aws bill, break down my aws costs, why did my aws bill go up, find aws waste, which account is driving my aws spend, post my aws bill to slack, set up aws billing access, use aws-billing, run aws-billing-cli.",
         "trigger": "Reach for this CLI when someone asks what an AWS bill means, why it changed month-over-month, which linked account is driving spend, or where money is being wasted on idle/orphaned resources. It is the right tool for recurring bill reviews, pre-bill cleanup sweeps, and onboarding a non-expert to read their own AWS…",
-        "steps": [],
+        "steps": [
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource.",
+          "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
+        ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/aws-billing/SKILL.md",
-        "sourceHash": "b45b415c025c1f2be3f736b7ed6841bb8e812f0baee415f934bf92e72f82b8e0",
-        "extractedAt": 1793226888483
+        "sourceHash": "7264be528e58b49b1a5236b3b2187649a375b3598319973ff718b374b05c170c",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848765,8 +849237,8 @@
         "trigger": "Reach for this CLI when an MSP task involves Axcient x360Recover backup monitoring: morning backup-health sweeps, restore-point/RPO checks, AutoVerify boot-verification evidence, per-client usage reconciliation, vault or appliance inventory, and D2C agent token minting. It is the right tool for fleet-wide questions…",
         "steps": [],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/axcient/SKILL.md",
-        "sourceHash": "71f3d5d5d1579597bd6ee254a6173abb27beaaa6f39a5d643b5ada9c31aff67f",
-        "extractedAt": 1793226888484
+        "sourceHash": "9e02ba4929d9efd7da755b1a357ee3b9f416c16ddce40be1f67d4a6b470b1101",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848816,8 +849288,8 @@
           "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
         ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/backup-radar/SKILL.md",
-        "sourceHash": "019d52842e0d2f2f344b152965005ae4eb45d3047dd4b53fc63bbfbbb170722a",
-        "extractedAt": 1793226888486
+        "sourceHash": "2c83f1da7ff49a9520e457637be874a77ee458b7175306c3641dad11c16ee7db",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -848858,10 +849330,17 @@
         "extractorVersion": 3,
         "summary": "Every Better Stack Uptime feature, plus an offline SQLite mirror and cross-resource fleet analytics - what's down and who's paged, coverage gaps, MTTA/MTTR, flapping, on-call gaps, and status-page drift - that the API alone can't answer. Trigger phrases: which monitors are down, find unprotected monitors, incident MTTR report, who is on call, noisy monitors, use betterstack, run betterstack-cli.",
         "trigger": "Use this CLI when an agent or operator needs to query, audit, or provision a Better Stack Uptime account from the terminal - especially for cross-resource questions (which monitors are unprotected, how fast incidents resolve, which monitors flap, who is on call) that the one-resource-at-a-time API can't answer…",
-        "steps": [],
+        "steps": [
+          "lowconfidence: row exists at confidence<2. Treat as a hint, not a skip-discovery hit.",
+          "resourcenotinstore: the local store doesn't have the resource the learning points at. The match validator couldn't classify entities - direct-fetch and re-evaluate.",
+          "crossaliasmatch (per-result): the row was taught under a different alias and matched the live query's canonical via entitylookups (e.g., a \"USA\" teach satisfying a \"United States\" recall). Trust the resourceid.",
+          "similarshapedifferententity: (top-level): a structurally matching row exists but its canonical entity differs from the live query's. Treated as cold start; the warning carries the conflicting canonical as a hint, but…",
+          "ambiguousalias (top-level): a single query entity resolved to multiple canonicals (e.g., \"Cards\" → Arizona Cardinals + St. Louis Cardinals). Surface the ambiguity from context before committing to a resource.",
+          "candidatespresent (top-level): the envelope carries a candidates section. Handle it via the candidates branch in Step 2 before anything else."
+        ],
         "sourceUrl": "https://github.com/Servosity/msp-skills/blob/HEAD/skills/betterstack/SKILL.md",
-        "sourceHash": "0321d219126f29ee2c460564c02e10e4c11636e12c05392d6441bd97936e15ca",
-        "extractedAt": 1793226888488
+        "sourceHash": "a01e757ff974f328b22c9b531666212514a00e34293698a0d92bdb50a2e615e3",
+        "extractedAt": 1796754154209
       },
       "compatibleAgents": [],
       "isBundle": false,
