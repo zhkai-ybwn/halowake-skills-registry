@@ -242693,8 +242693,8 @@
         "summary": "Operate the person's real iPhone or Android phone through Pinky's phone MCP tools, with the person watching, approving risky steps and able to take over. Use it for any task on their phone.",
         "steps": [],
         "sourceUrl": "https://github.com/DIYgod/pinky/blob/HEAD/docs/SKILL.md",
-        "sourceHash": "48c74fc6289170c26754bf8ad460607b686a8c304c27555bb333df6a7bbbf144",
-        "extractedAt": 1794552196767
+        "sourceHash": "b42908928bc118337a8d0898b5e067e38a520e49f18026a6aa45c35aa7122b13",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -247750,8 +247750,8 @@
           "Customize. Override Semi resource keys (app-wide in App.xaml, per-subtree in a control's Resources). Keys are string literals, so copy them exactly — a mistyped key fails silently. All keys with values:…"
         ],
         "sourceUrl": "https://github.com/irihitech/Semi.Avalonia/blob/HEAD/.claude/skills/semi-avalonia/SKILL.md",
-        "sourceHash": "8ac99952c408239a92366f331e3244a65c372df623f552883fea1f72fe0fe651",
-        "extractedAt": 1794598849446
+        "sourceHash": "0b81d27afc28fd9f1d6bdcabc1524c96596e0446ba36c4c9709df9b045eef86f",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -558022,8 +558022,8 @@
         "trigger": "Proves a change works before it is called done, and reports the evidence on a ladder from \"said\" to \"ran\". Use when you are about to say \"done\", \"fixed\", \"works\" or \"ready\", when asked to check or test a change, or before opening a pull request.",
         "steps": [],
         "sourceUrl": "https://github.com/todoist/todoist-cli/blob/HEAD/.agents/skills/verify/SKILL.md",
-        "sourceHash": "11007432461afa92d9594e5daf45316705ce2fbd437aab037ddb262c0871349a",
-        "extractedAt": 1794598852577
+        "sourceHash": "c7580f454be7a410b683c3ca589d81d054a0ca520910a90d5a9e76cfcea6e564",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -558066,8 +558066,8 @@
         "trigger": "Writes or changes tests in this repository to its quality bar, with the right helpers and layer. Use when adding, fixing or reviewing tests, when a change \"needs a test\", or when deciding whether a test may change.",
         "steps": [],
         "sourceUrl": "https://github.com/todoist/todoist-cli/blob/HEAD/.agents/skills/write-tests/SKILL.md",
-        "sourceHash": "e06dc7fbd5f81d72f35293a1b9ffa2bdf63226ad0456733bc0c903ee7a068fe9",
-        "extractedAt": 1794598852578
+        "sourceHash": "cf7e808f9c31d21fd8b35221a2a8dff747e098818b6ef09df61f488d2c679f8c",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -558110,8 +558110,8 @@
         "trigger": "Manage Todoist tasks, projects, labels, filters, sections, comments, reminders, and workspaces via the td CLI. Use when the user wants to view, create, update, complete, or organize Todoist items, or mentions tasks, inbox, today, upcoming, projects, labels, or filters.",
         "steps": [],
         "sourceUrl": "https://github.com/todoist/todoist-cli/blob/HEAD/skills/todoist-cli/SKILL.md",
-        "sourceHash": "54ad6da56459f99e2d9bb7ce8e9d1096f9b00caeed612ea6884dcd225f6c26fd",
-        "extractedAt": 1794598852578
+        "sourceHash": "b8a306acdfc42aec02ee75cf7b38948ca781e41b93fdfafb5733d26fa34d92ba",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -792202,12 +792202,11 @@
       "howToUse": "Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO), covering technical health, E-E-A-T content scoring, domain authority, structured data, rich results, and entity signals. Use when running SEO audits, diagnosing traffic drops or ranking losses, generating Schema.org JSON-LD, checking Core Web Vitals, crawlability, robots.txt, sitemaps, hreflang,…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO), covering technical health, E-E-A-T content scoring, domain authority, structured data, rich results, and entity signals. Use when running SEO audits, diagnosing traffic drops or ranking losses, generating Schema.org JSON-LD, checking Core Web Vitals, crawlability, robots.txt, sitemaps, hreflang,…",
-        "trigger": "Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO), covering technical health, E-E-A-T content scoring, domain authority, structured data, rich results, and entity signals. Use when running SEO audits, diagnosing traffic drops or ranking losses, generating Schema.org JSON-LD, checking Core Web Vitals, crawlability, robots.txt, sitemaps, hreflang,…",
+        "summary": "name: ultimate-seo-geo description: Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO, also called AEO or answer engine optimization), covering technical",
         "steps": [],
         "sourceUrl": "https://github.com/mykpono/ultimate-seo-geo/blob/HEAD/plugins/ultimate-seo-geo/skills/ultimate-seo-geo/SKILL.md",
-        "sourceHash": "2d93c382c4864589b859ffdcd8bd45fa6f5f1b19b576d9fe821b4fe0cdbf5e6b",
-        "extractedAt": 1794552198972
+        "sourceHash": "e250fcefbad6b9d91d7f2977789a1c715f75dcd3d6c966eb4eed1d5a7db66f29",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -792245,12 +792244,11 @@
       "howToUse": "Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO), covering technical health, E-E-A-T content scoring, domain authority, structured data, rich results, and entity signals. Use when running SEO audits, diagnosing traffic drops or ranking losses, generating Schema.org JSON-LD, checking Core Web Vitals, crawlability, robots.txt, sitemaps, hreflang,…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO), covering technical health, E-E-A-T content scoring, domain authority, structured data, rich results, and entity signals. Use when running SEO audits, diagnosing traffic drops or ranking losses, generating Schema.org JSON-LD, checking Core Web Vitals, crawlability, robots.txt, sitemaps, hreflang,…",
-        "trigger": "Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO), covering technical health, E-E-A-T content scoring, domain authority, structured data, rich results, and entity signals. Use when running SEO audits, diagnosing traffic drops or ranking losses, generating Schema.org JSON-LD, checking Core Web Vitals, crawlability, robots.txt, sitemaps, hreflang,…",
+        "summary": "name: ultimate-seo-geo description: Audits and optimizes websites for search engine visibility (SEO) and AI search citation (GEO, also called AEO or answer engine optimization), covering technical",
         "steps": [],
         "sourceUrl": "https://github.com/mykpono/ultimate-seo-geo/blob/HEAD/SKILL.md",
-        "sourceHash": "2d93c382c4864589b859ffdcd8bd45fa6f5f1b19b576d9fe821b4fe0cdbf5e6b",
-        "extractedAt": 1794552198972
+        "sourceHash": "e250fcefbad6b9d91d7f2977789a1c715f75dcd3d6c966eb4eed1d5a7db66f29",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -794854,12 +794852,12 @@
       "howToUse": "Produce a 30–90s product, how-it-works, onboarding, or concept video.；Go from a raw idea or feature to a script, storyboard, and assembled piece.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "This skill should be used when the user asks to \"make an explainer video\", \"turn this into a short explainer\", \"write a script and storyboard for a product video\", \"produce a how-it-works/onboarding video\", \"sync narration and captions\", or \"build a 30–90s animated explainer\". Covers script→storyboard→scene build→narration/caption sync→edit→polish.",
+        "summary": "This skill should be used when the user asks to \"make an explainer video\", \"a 30-second explainer\" (any request for an N-second explainer is a video, even without the word), \"turn this into a short explainer\", \"write a script and storyboard for a product video\", \"produce a how-it-works/onboarding video\", \"sync narration and captions\", or \"build a 30–90s animated explainer\". Covers…",
         "trigger": "Produce a 30–90s product, how-it-works, onboarding, or concept video.；Go from a raw idea or feature to a script, storyboard, and assembled piece.",
         "steps": [],
         "sourceUrl": "https://github.com/iart-ai/explainer-video-skills/blob/HEAD/skills/explainer-video/SKILL.md",
-        "sourceHash": "d1c0e3147550c492790250f2d2d11b44b10ed3e46bd269a3bab03b0d25659f6a",
-        "extractedAt": 1794552206913
+        "sourceHash": "7f437af294cee889046f30482c688cdad5cd339dd0dbb262bfd5e5396594484a",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -795865,8 +795863,8 @@
         "trigger": "Use when the user asks to invoke, delegate to, or collaborate with Claude (Claude Code) on any task. Also use PROACTIVELY when handing part of the work to Claude, or an independent non-Codex perspective, would add value — implementation, review, second opinions on code, plans, architecture, or design decisions.",
         "steps": [],
         "sourceUrl": "https://github.com/Kevin7Qi/codex-collab/blob/HEAD/codex-skill/SKILL.md",
-        "sourceHash": "bafd2954c3629240088607df9585e325b89b4fc3c5e201bb7b416e0488b0c679",
-        "extractedAt": 1794552204800
+        "sourceHash": "f35b77f31b7a5d69ae137de1f982f71474c6439e406e7fb9c4770df98695212f",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -795907,9 +795905,10 @@
         "summary": "Use when the user asks to invoke, delegate to, or collaborate with Codex on any task. Also use PROACTIVELY when an independent, non-Claude perspective from Codex would add value — second opinions on code, plans, architecture, or design decisions.",
         "trigger": "Use when the user asks to invoke, delegate to, or collaborate with Codex on any task. Also use PROACTIVELY when an independent, non-Claude perspective from Codex would add value — second opinions on code, plans, architecture, or design decisions.",
         "steps": [],
+        "example": "cat prompt.md | codex-collab run - --content-only",
         "sourceUrl": "https://github.com/Kevin7Qi/codex-collab/blob/HEAD/SKILL.md",
-        "sourceHash": "25ec595de575900f576179ca0bcb4a63b3483ad3c47b325f001de7694b03ed50",
-        "extractedAt": 1794552204799
+        "sourceHash": "2565899f381e2929ac75fdd3925460ef5bccc73f8348eb0a1815cc2e68f416d6",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -796524,8 +796523,8 @@
           "MEASURE → MODEL → DESIGN → SPECIFY → VERIFY"
         ],
         "sourceUrl": "https://github.com/simota/agent-skills/blob/HEAD/beacon/SKILL.md",
-        "sourceHash": "eaa42f38c480a3b237c7d346f5562f12e75cdcbc6fa3311fbfdc37b20290d3a9",
-        "extractedAt": 1794552201939
+        "sourceHash": "18bf7178f4ee9eeab6b9a48ef71fd1db4ef71e4fe6efaf387b0fa4eb0bc45e26",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -796570,8 +796569,8 @@
           "PROFILE → SELECT → OPTIMIZE → VERIFY → PRESENT"
         ],
         "sourceUrl": "https://github.com/simota/agent-skills/blob/HEAD/bolt/SKILL.md",
-        "sourceHash": "f6c9cf26cba42ed2d2bb5b613f3461feeeb096f10df83112778d2099c7d20411",
-        "extractedAt": 1794552201940
+        "sourceHash": "87172fe25084545781e9f5f7d561fa14777425829e7984971fb6c30d3cf5d910",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -796663,8 +796662,8 @@
           "Tools: use the repository's configured compiler, validator, state layer, formatter, linter, and test runner."
         ],
         "sourceUrl": "https://github.com/simota/agent-skills/blob/HEAD/builder/SKILL.md",
-        "sourceHash": "0a8a411d1fe5493e13e9934d3feff33630f327275e81a1927f0d573a5efbf9b0",
-        "extractedAt": 1794552201942
+        "sourceHash": "93f9c73a671d6c4e164de5b5a8a145223d4d81b0b41c0ff9e02be94021843e7e",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -796866,8 +796865,8 @@
           "Determine which modules to run from user intent using the routing table below. For a targeted query, load only the matching reference(s). For full recon, load all 11 references. Before running a module, read its…"
         ],
         "sourceUrl": "https://github.com/aws-samples/sample-apex-skills/blob/HEAD/devops-agent/eks-recon/SKILL.md",
-        "sourceHash": "3bf2e211a58bd4fed5fc47aabebf8376d350f6a1aec617afc4ed93d42df9070d",
-        "extractedAt": 1794552209063
+        "sourceHash": "f5f61aa4a6cb6f6bd43988fa04d35f61100275c8665690912ca76a097567bdc0",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -796912,8 +796911,8 @@
           "Load a reference only when the task needs that depth:"
         ],
         "sourceUrl": "https://github.com/aws-samples/sample-apex-skills/blob/HEAD/devops-agent/eks-security/SKILL.md",
-        "sourceHash": "c143586babe800c1e9a529d9db9705fe1e0081bbdca318b90b22f59c3c558f1d",
-        "extractedAt": 1794552209064
+        "sourceHash": "9b79f4154238f9b08eb081b32ff4bd543f9960342688ef08203603ba5a1d4b11",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -797134,8 +797133,8 @@
         "summary": "APEX router for Amazon EKS and Amazon ECS work. Use it first for any EKS, ECS or APEX skills request, even one that names a single skill or that another APEX skill's description also matches: once loaded, it decides the route. Reads the request and workspace, asks only what the route still needs, infers the customer's stage (Day 0 Design, Day 1 Build, Day 2 Operate), then loads the skill that…",
         "steps": [],
         "sourceUrl": "https://github.com/aws-samples/sample-apex-skills/blob/HEAD/skills/apex/SKILL.md",
-        "sourceHash": "e94fdc4ba739121d74d1aac9b152b7936036431dc19b80584dc8e83eb9606685",
-        "extractedAt": 1794552209067
+        "sourceHash": "126259759cedb6c3a1a5215e989b5a50bcd22849001f5808d9faa0adc2d2a015",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814180,8 +814179,8 @@
         "summary": "Attach pasted images, files or URLs to a fetched ticket, saved beside its ticket file and referenced from it, or fill an attachment the fetch could not download. Local only — never queries or edits the tracker.",
         "steps": [],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/attach-to-ticket/SKILL.md",
-        "sourceHash": "84349ef1910f5540121ddf2f54432d6fb50c39eaba06aaa8c7d3a0f198fd2893",
-        "extractedAt": 1794598856611
+        "sourceHash": "7ecf88d2e6970ceeaff2b26504702741a797063ea9feeeb712dbab171a842c06",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814270,11 +814269,11 @@
           "Every original rule, instruction, edge case, and intent still present?",
           "Every surviving rule in the fewest words — tight phrasing, not just free of redundancy? Answer by drafting a shorter rival phrasing for each new or rewritten sentence, not by re-reading: an unchallenged yes is a rubber…",
           "Removal audit against the rendered diff, not memory: read every removed line — and every reordered or merged one, which count as removals — and confirm each drops only duplication, filler, or a verified no-op, never a…",
-          "Addition audit against the same rendered diff: every added sentence must pass the no-op test — cut any that fail."
+          "Addition audit against the same rendered diff: every added sentence must pass the no-op test — cut any that fail; a ban on what the agent may add on its own says it never drops what the user or agreed requirements asked…"
         ],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/compact-docs-writer/SKILL.md",
-        "sourceHash": "2becc917312e77899a380a36bfb46a36adfc3d74ebcbe441c432d8b9af7019e0",
-        "extractedAt": 1794598856612
+        "sourceHash": "518191c630676058d47625073a8c25c03f46d41bc93387c11b2be5a1488a2cdf",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814324,8 +814323,8 @@
           "Wording agent-agnostic? Project coupling contained? Cross-references limited to declared dependencies or a real operational benefit?"
         ],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/compact-skill-creator/SKILL.md",
-        "sourceHash": "526bf3858feea07f29eeacf06a53e68a6a62d5f02074b5438e1ebfec94ba42a1",
-        "extractedAt": 1794598856613
+        "sourceHash": "345092c3f8276601afab71ebd3af72c34937c5d1ba00a6b6e5026d6f4b73921f",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814414,13 +814413,13 @@
           "Read the requirements document the user references (e.g. a .REQUIREMENTS.md). If the path is ambiguous, ask. Its Open questions are forks to grill in step 3, each with its tentative answer as the recommendation; none…",
           "Verify against the actual codebase. Open the files the requirements cite and confirm the prior-art references still hold; note anything that has shifted since the requirements were written. The requirements may also…",
           "Work out the approach. This is the core of the task: design the \"how\" — what existing code to reuse, what to introduce, where each change goes, and the order of operations that avoids broken intermediate states (data…",
-          "One question at a time, each with your recommended answer, worded so that \"yes\" accepts it, via explain-in-simple-language when available.",
-          "Facts are yours to find (codebase, docs, tool output): look them up, never ask. Decisions are the user's: put each one to them and wait.",
+          "One question at a time, each with your recommended answer and its reason, worded so that \"yes\" accepts it, via explain-in-simple-language when available.",
+          "Facts are yours to find (codebase, docs, tool output, what the user's own edits show): look them up, never ask. Decisions are the user's: put each one to them and wait.",
           "Cover every gap, ambiguity, or inconsistency surfaced while reading, verifying, and designing."
         ],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/create-implementation-plan/SKILL.md",
-        "sourceHash": "91def41804be10d7399c1cf929971924daee49fd963ef0e2a27070a56fae2161",
-        "extractedAt": 1794598856616
+        "sourceHash": "2463e43f2b2f5c9ac1e7b3510cbe85d97ee5063c336fe45529a372c69b19f6b5",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814505,8 +814504,8 @@
         "summary": "Execute one task of a plan's task breakdown, then stop for review.",
         "steps": [],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/execute-plan-tasks/SKILL.md",
-        "sourceHash": "50d511b8607ed58f6b01f0c5a4b943ba4ac49ebb4587dd11e98d3ffd5524475a",
-        "extractedAt": 1794598856617
+        "sourceHash": "cc78926bd6cc7d007a7dfa7517a0955933e0fe6f1de6c2f2b7fb222fae9ee277",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814549,8 +814548,8 @@
         "trigger": "Explain code, a decision, a recap, or a question to the user, or write a document a human reads, so a fluent but often non-native reader understands it on the first read. Use when explaining or asking the user anything, when writing a review, report, or brief a human reads, or when the user asks for simpler words or says they did not understand.",
         "steps": [],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/explain-in-simple-language/SKILL.md",
-        "sourceHash": "f7f475e9402f9e90573ef47347b8fd4328386eae7dd94131ca17e383a4b0b2fa",
-        "extractedAt": 1794598856618
+        "sourceHash": "8a4b908ba294b4259c99d1191d23f26b86807cee895ba8e655fca5ac0f7279dc",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814634,14 +814633,12 @@
         "extractorVersion": 3,
         "summary": "Fetch all reviewer comments left on your own pull request (GitHub, Azure DevOps, …) and save them as a self-contained markdown PR-REVIEW file in the task's planning directory. Fetch only — no fixing or replying.",
         "steps": [
-          "State clearly when done, using project-relative paths. List any thread whose status needed a user decision and how it was marked. Then, when refine-pr-review is available, hand off the next phase as a single…",
-          "Then offer the alternative — clearing the current session instead (vendor-agnostic — /clear below is only the example; use the clear command of the agent tool in use):",
-          "OR /clear and run:",
-          "A refresh hands off the latest existing file with head= — the head it confirmed — appended to both forms: /refine-pr-review head=. Without refine-pr-review, report the written file, or for a refresh the latest file and…"
+          "State clearly when done, using project-relative paths. List any thread whose status needed a user decision and how it was marked. Then, when refine-pr-review is available, hand off the next phase as one fenced block…",
+          "A refresh hands off the latest existing file with head= — the head it confirmed — appended: /refine-pr-review head=. Without refine-pr-review, report the written file, or for a refresh the latest file and the current…"
         ],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/fetch-pr-review/SKILL.md",
-        "sourceHash": "49b036cfbe1a7a08d219ce31d236f8e3f1d550715d70395cf153f790c32cc1df",
-        "extractedAt": 1794598856619
+        "sourceHash": "ded8e4568c52ced7042d57a4719cc809310b9d5b7ac815e993456e603d21b6f2",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814683,12 +814680,11 @@
         "summary": "Fetch one or more tickets/issues from their tracker (Azure DevOps, Jira, GitHub, …) and save each as a self-contained markdown ticket file. Fetch only — no analysis or planning.",
         "steps": [
           "State clearly when done, using project-relative paths (never absolute): the output directory, the ticket file, and any attachments. If any attachment or design preview could not be downloaded, first emit a clear warning…",
-          "Then offer the alternative: one line offering to clear the current session (vendor-agnostic — /clear is only the example; use the clear command of the agent tool in use) and run the next phase here, then the same…",
-          "On a re-fetch, when the highest earlier version (-v(N-1) … down to the unsuffixed -) already has a .REQUIREMENTS.md: say those requirements predate the re-fetch and put that .REQUIREMENTS.md in both commands in place of…"
+          "On a re-fetch, when the highest earlier version (-v(N-1) … down to the unsuffixed -) already has a .REQUIREMENTS.md: say those requirements predate the re-fetch and put that .REQUIREMENTS.md in the prompt in place of…"
         ],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/fetch-ticket/SKILL.md",
-        "sourceHash": "e046d7545d613bba3d68b17c59de4f938d8fb06db45583528ea8031c8d2c1781",
-        "extractedAt": 1794598856620
+        "sourceHash": "1deeeb48ea08f4505424cb27faa41c8dc65217b5978a9186720e7189b8b19149",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -814779,8 +814775,8 @@
         "trigger": "Interview the user relentlessly about a plan, design, or idea until reaching shared understanding, resolving each branch of the decision tree. Use when the user wants to stress-test a plan, validate an idea, get grilled on their design, or says \"grill me\".",
         "steps": [],
         "sourceUrl": "https://github.com/eai-org/agent-toolkit/blob/HEAD/skills/grill-me/SKILL.md",
-        "sourceHash": "6766e4268ceee0090d1a34597bfb4cc403eef46bae152a68c9a9896cc5b12f01",
-        "extractedAt": 1794598856622
+        "sourceHash": "7d7e319f3fbf8449ddfbd52000936f8e0fc9c052cbc6ca52ce9de47fe6ca9533",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -815646,20 +815642,19 @@
       "howToUse": "Create and refine viral social content: Reddit posts, X threads, LinkedIn posts, YouTube titles and thumbnails, TikTok and Reels scripts, Instagram carousels, Threads and Bluesky posts, email subject lines and blog headlines. Use when the user wants content to spread, earn engagement, or read as human to a skeptical audience, and whenever drafting any public-facing post, hook, title or caption…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Create and refine viral social content: Reddit posts, X threads, LinkedIn posts, YouTube titles and thumbnails, TikTok and Reels scripts, Instagram carousels, Threads and Bluesky posts, email subject lines and blog headlines. Use when the user wants content to spread, earn engagement, or read as human to a skeptical audience, and whenever drafting any public-facing post, hook, title or caption…",
-        "trigger": "Create and refine viral social content: Reddit posts, X threads, LinkedIn posts, YouTube titles and thumbnails, TikTok and Reels scripts, Instagram carousels, Threads and Bluesky posts, email subject lines and blog headlines. Use when the user wants content to spread, earn engagement, or read as human to a skeptical audience, and whenever drafting any public-facing post, hook, title or caption…",
+        "summary": "Writes and sharpens social posts, threads, titles, hooks and scripts so they spread and read as human. Use for any public-facing post, title or caption.",
         "steps": [
           "Pin the brief. Identify platform, audience, goal and the author's own stake: a claim, a number, an event or an experience only they have. If none is given, ask for one; without it, platforms now classify the post as…",
           "Check platform rules. Read the platform section below and, for LinkedIn, X, YouTube, Instagram, Threads, Reddit or email, the matching section of references/platform-updates-2026.md. For Reddit, check the target…",
           "Draft the hook. Generate at least five hooks from the patterns below and pick the strongest by the title score.",
           "Draft the body and closer using the structure below and the matching template in references/platform-templates.md.",
           "Remove AI tells. Apply the top five below, then scan against the \"Current-Model Tells (2026)\" table in references/ai-tells.md.",
-          "Run the refinement passes. Attack the draft from five perspectives and revise after each."
+          "Run the refinement passes. Attack the draft from five perspectives and revise after each. On a casual platform, finish with the lowercase trick, whole or by section depending on length (under \"AI tells\" below)."
         ],
         "example": "I'm excited to share a revolutionary productivity hack that will change your workflow forever. Here's the thing: most people waste hours on email. Let's dive into how inbox zero can transform your day. First, batch process. Second, use templates. Finally, schedule check-ins. What do you think?",
         "sourceUrl": "https://github.com/aaaronmiller/create-viral-content/blob/HEAD/SKILL.md",
-        "sourceHash": "6225968c4636bf94c314f18e5f6e5170bcdfe4d53d62facfeb68de2e95078070",
-        "extractedAt": 1794598858691
+        "sourceHash": "52f3700da60b1245660d75f81def182b97bfe153dde55b41416b2ffb936f8fc6",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -822245,8 +822240,8 @@
           "new — no real contact"
         ],
         "sourceUrl": "https://github.com/ljx-chase/research-field-onboarding/blob/HEAD/field-onboarding/SKILL.md",
-        "sourceHash": "6f1560618795af31548bb82886dd29ed85110a5c99df816428f5ae1552afd0d1",
-        "extractedAt": 1794598859715
+        "sourceHash": "cd1023562fbaf8a40223e2525b9c8b76d5c1dc967691ad0723fe003c72e9e6ac",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -835010,8 +835005,8 @@
           "READY — BRIAAPIKEY is now cached in /.bria/credentials. Proceed."
         ],
         "sourceUrl": "https://github.com/Bria-AI/bria-skill/blob/HEAD/bria-ai-openclaw/skills/bria-ai/SKILL.md",
-        "sourceHash": "e3705784b70e3364e5a73532dc605a9c71fbb500e571cd0db64b4359c05733a4",
-        "extractedAt": 1794598871785
+        "sourceHash": "b61f67995fcba815415a68e89d0cca0fe4738a9ae1a46a8145d4931d3760e034",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -835358,8 +835353,8 @@
         ],
         "example": "RESULT=$(briacall /v2/image/edit/product/holding \"/path/to/person.jpg\" --key personimage \\ --array-key productimages --image \"https://example.com/product.png\" \\ '\"instruction\": \"Replace the paper coffee cup in her right hand with the can, logo facing the camera.\"')",
         "sourceUrl": "https://github.com/Bria-AI/bria-skill/blob/HEAD/skills/bria-ai/SKILL.md",
-        "sourceHash": "20ebd292a69be668fed19c7556e7e2ed51e4b52740e25d424c202f3ab836e0e4",
-        "extractedAt": 1794598871791
+        "sourceHash": "0048299417d1be693b360eed8836f6bfa5f737a938b3f61bea062e26def812d8",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -837297,7 +837292,7 @@
       "howToUse": "Confirm rights, use case, and geography.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use this skill when building, enriching, auditing, or uploading B2B paid ads audiences to Google Customer Match, Meta/Facebook Custom Audiences, or LinkedIn Matched Audiences. Triggers on phrases like '/deepline-ads-audience', '/deepline-ads-audiences', 'upload this audience', 'create custom audiences', 'personal email hashes', 'increase Facebook match rate', 'Google ads audience', 'Meta…",
+        "summary": "Use this skill when building, enriching, auditing, or uploading B2B paid ads audiences to Google Customer Match, Meta/Facebook Custom Audiences, LinkedIn Matched Audiences, Reddit Ads customer lists, or X (Twitter) Ads custom audiences. Triggers on phrases like '/deepline-ads-audience', '/deepline-ads-audiences', 'upload this audience', 'create custom audiences', 'personal email hashes',…",
         "steps": [
           "Confirm rights, use case, and geography.",
           "Discover uploadable ad accounts.",
@@ -837307,8 +837302,8 @@
           "Upload rows."
         ],
         "sourceUrl": "https://github.com/getaero-io/gtm-eng-skills/blob/HEAD/skills/deepline-ads-audiences/SKILL.md",
-        "sourceHash": "1c81bf5d0124fc26321948510c1d6ec983fc30c87c971021c573e3a2935f611e",
-        "extractedAt": 1794598873660
+        "sourceHash": "97de4871695e283f91f812d5d0b2ee599d062b6bfba3259c8ef3391ef1cf4ce0",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -837350,8 +837345,8 @@
         "summary": "Use this skill when answering business analytics, RevOps, GTM metric, pipeline, revenue, funnel, customer, or warehouse questions with Deepline. Triggers on phrases like 'query Snowflake', 'analyze pipeline', 'total ACV', 'break down by quarter', 'use the semantic layer', 'run a semantic query', or any use of snowflakegetsemanticlayer / snowflakerunsemanticquery. Skip prospecting, enrichment,…",
         "steps": [],
         "sourceUrl": "https://github.com/getaero-io/gtm-eng-skills/blob/HEAD/skills/deepline-analytics/SKILL.md",
-        "sourceHash": "05a42a617c6bf3bafb2517b1980d4d9408019d36cac4e4b8e8570137aa1ca8e2",
-        "extractedAt": 1794598873662
+        "sourceHash": "899be5df1786c28d6488687d3bb8791f0a3ae0e6734ac1e1aa14857243da4119",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -837441,12 +837436,12 @@
           "Define row identity. Choose the stable business key and a transition idempotency key. A retry must address the same row and transition instead of creating a second result.",
           "Define the tables. Give every state an input table and an output table in Customer DB. Infer clear names and domain columns from the state machine and repository conventions. Record the structural fields needed to…",
           "Choose a durable source directory. Generate the engine under a maintained project directory inferred from repository conventions. Keep the orchestrator at the engine directory's top level and new child Plays in…",
-          "Resolve every transition Play before authoring one. Search callable Plays visible to the user's workspace with deepline search \" transition outcome>\" --type plays. Inspect owned and prebuilt candidates with deepline…",
-          "Author the orchestrator Play. Write a .play.ts file that default-exports an async function of its input (import deepline from 'deepline'; export default async function (input: EngineInput) { ... return { ... }; }; the…"
+          "Resolve every transition Play before authoring one. Search callable Plays visible to the user's workspace with deepline search \" transition outcome>\". Inspect owned and prebuilt candidates with deepline describe . Reuse…",
+          "Author the orchestrator Play. In a .play.ts file, import definePlay from deepline and default-export definePlay(name, async (ctx, input: EngineInput) => { ... }, options). Determine the state, select the matching…"
         ],
         "sourceUrl": "https://github.com/getaero-io/gtm-eng-skills/blob/HEAD/skills/deepline-engine/SKILL.md",
-        "sourceHash": "b874de932caed08b5ec320d2314d57fbefe94af7718358c88f19e7aa71ed2fc4",
-        "extractedAt": 1794598873663
+        "sourceHash": "2a8d93662cb8dcda91ecf8295bffa6a4b9887d4663f101b91933dd650789d767",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -837531,11 +837526,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "GTM leads, enrichment, outreach, Plays, developer signals/Reo.dev. Providers: adyntel,affinity,aiark,akta,allegrow,amplemarket,apify,attention,attio,aviato,bettercontact,bigquery,bluesky,bounceban,brave,browserbase,builtwith,buyercaddy,cbinsights,clay,clickhouse,close,cloudflare,contactout,contextdev,crunchbase,crustdata-v3,customerdb,databricks,dataforseo,datagma,dealroom,deeplineiptocompany,dee…",
+        "summary": "GTM prospecting, enrichment, outreach, and workflows through Deepline. Providers: adyntel,affinity,aiark,akta,allegrow,amplemarket,apify,attention,attio,aviato,bettercontact,bigquery,bluesky,bounceban,brave,browserbase,builtwith,buyercaddy,cbinsights,clarify,clay,clickhouse,close,cloudflare,contactout,contextdev,crunchbase,crustdata-v3,customerdb,databricks,dataforseo,datagma,dealroom,deeplineipt…",
         "steps": [],
         "sourceUrl": "https://github.com/getaero-io/gtm-eng-skills/blob/HEAD/skills/deepline-gtm/SKILL.md",
-        "sourceHash": "ba63bbcd18c6fdf7b8699e017ea311a00724f224a9efd893254475a6b6ce1f1c",
-        "extractedAt": 1794598873664
+        "sourceHash": "2ed970045ab1cabb726218bbc0961eea6b8382bf09c700397be718bac2b74d9b",
+        "extractedAt": 1797197525097
       },
       "compatibleAgents": [],
       "isBundle": false,
