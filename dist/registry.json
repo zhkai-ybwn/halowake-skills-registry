@@ -122972,8 +122972,8 @@
         "summary": "通过 SoloPi Harness 运行 Android 真机测试、选择支付宝内置模板并生成带完整截图的验收报告。默认使用规则，Laya 为可选的电脑本地实验模式。也支持从需求/AC 编译验证计划、交互录制、回放、动态 Agent、性能监控、签名端侧模型和多设备 CI。",
         "steps": [],
         "sourceUrl": "https://github.com/alipay/SoloPi/blob/HEAD/solopi-skill/SKILL.md",
-        "sourceHash": "6d10c5a0b6bad78dbd9d4a11918a184d8be78c008ab6a38b003a85acefcc4fc3",
-        "extractedAt": 1792063668374
+        "sourceHash": "1830be38c2023d0cbda1e48b8b9e7c44c47ea3e040172b29f4ea49cd7f0cb831",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -125911,8 +125911,8 @@
         "trigger": "Add a provider to treg's OAuth registry (the ones treg holds its own approved app for). Use when asked to \"add YouTube/Notion/Meta OAuth\", \"support connecting X\", \"add a new OAuth provider\", or when a connect flow, capability picker, channel/account picker, or provider health probe needs building. Covers the code changes, the platform-side approval steps, and the pitfalls that don't announce…",
         "steps": [],
         "sourceUrl": "https://github.com/superdesigndev/treg/blob/HEAD/.agents/skills/add-oauth-provider/SKILL.md",
-        "sourceHash": "e31f08ed7469b5b6550298483792a5feacc2828138f3602ce14a36d28b7bd2ac",
-        "extractedAt": 1792816526457
+        "sourceHash": "ae2d80774afa7ab7d2dd3a16d974a4cf87e10fdf8bb6d1a126ebb9c97822f6be",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -126168,11 +126168,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "tools-registry context + doc upkeep. Use to warm up a fresh session (orient on the architecture + recent commits) or when working on tools-registry — changing code, rules, content, data, or process (proxy · auth/secrets · API · CLI · the registry skill) — loads the relevant fragment(s) from docs/context so you act with accurate, cited context. Accepts an optional focus query (e.g.…",
+        "summary": "Loads the docs/context design fragment for the tools-registry area you are working on (proxy, auth and secrets, money, catalog, API, CLI, the registry skill), or warms up a fresh session on the architecture. Accepts a focus query (/tools-registry-context ). /tools-registry-context sync checks the fragments a change touches before a push.",
         "steps": [],
         "sourceUrl": "https://github.com/superdesigndev/treg/blob/HEAD/.agents/skills/tools-registry-context/SKILL.md",
-        "sourceHash": "ffe36950b90a0337b1cdddd8b5ef5d75580dc7a982ee84781b2798e852fc33da",
-        "extractedAt": 1792816526460
+        "sourceHash": "6bc771339088ee4b7d2ba7450776ff160808ea1fb7adb35e0b4e9b025f143175",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -127210,8 +127210,8 @@
         "summary": "Generate guided Chinese software copyright application materials from a real project. Use this skill when the user asks for 软件著作权, 软著申请资料, 软著代码材料, 操作手册, 申请表信息, or wants Word/TXT materials for software copyright registration. The workflow analyzes the imported project, extracts real source code, creates Markdown drafts for user confirmation, then uses a pinned OfficeCLI backend to produce final…",
         "steps": [],
         "sourceUrl": "https://github.com/Fokkyp/SoftwareCopyright-Skill/blob/HEAD/software-copyright-materials/SKILL.md",
-        "sourceHash": "df1616ee219ba20cc345564dd4423e34c03349f6d9945afdbdeafb06caf69351",
-        "extractedAt": 1792251226755
+        "sourceHash": "9e8663d3c223c60b07a12541783ea540258484f98f2a34cdaf8f966561c93978",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138162,8 +138162,8 @@
         "trigger": "Writing a viral post → use linkedin-post-writer；Commenting on someone else's post → use linkedin-comment-drafter",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/SKILL.md",
-        "sourceHash": "b56b41959919d220b15d310e284ea8799c4166c75289fcc63df0483f00c7c49a",
-        "extractedAt": 1792689006247
+        "sourceHash": "1b8af0a17f23aedce607b6674cb6507f2c1204092e77ba65a8d9d5a470df43a2",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138214,8 +138214,8 @@
         ],
         "example": "User: \"Comment on this: https://www.linkedin.com/posts/activity-\" > > Skill: [parses URL, fetches post, detects closing question \"Seen this in your market?\", drafts 3 variants] > > Skill returns: T2 Answer-the-Closing-Question variant as primary pick, with T1 Missing-Piece as backup, reaction INTEREST, one-line…",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md",
-        "sourceHash": "9a97a215de88b31afa47fa4ff643bb94ab47f1893c6c2dc73d9c4b0223bdf161",
-        "extractedAt": 1792689006247
+        "sourceHash": "2e2d39176106883e693633cf5d9a79882fef43a08795c651ac0742e76e5b3c74",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138266,8 +138266,8 @@
         ],
         "example": "See references/example-plan-week.md for a filled-in 7-day plan.",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md",
-        "sourceHash": "1d4e4c3679e3c0f33d992161563ba80abfecd2b6285cfb916e8cf21a7fa85c24",
-        "extractedAt": 1792689006248
+        "sourceHash": "384a50460197f6d5420e7f372bd624636951b8bf4a1935506a0ab8a281846966",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138310,8 +138310,8 @@
         "trigger": "Marketing leader wants to get their team posting on LinkedIn；User is planning an advocacy program launch",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md",
-        "sourceHash": "eff2818223f03574bcfc735c9b4c472af161a2b7b539c21e40639319b347d3dd",
-        "extractedAt": 1792689006248
+        "sourceHash": "a20131347574fec80f76196d9f858f69eb0965c07ad2d006934bef5675aa7c91",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138355,14 +138355,14 @@
         "steps": [
           "Fetch engagers. Call lib.ApifyClient.fetchpostengagers(posturl=, maxitems=100). Returns a list of dicts with type (\"commenters\" | \"likers\"), name, subtitle (job title + company), urlprofile, content (comment text if…",
           "Parse subtitle into structured fields. The subtitle typically reads \"Director at Acme Corp\" or \"Founder & CEO at SaaS Inc\". Extract: title, company, seniority bucket (IC / Manager / Director / VP / C-suite / Founder).",
-          "Score ICP fit. Use the user's supplied ICP rules:",
+          "Score ICP fit. Use the user's supplied ICP rules. No ICP supplied: do not write one. Not from the post's topic, not from the engagers' titles, not as a labelled \"stand-in\". A guessed ICP turns into cold DMs to real…",
           "Title match (regex or keyword list)",
           "Company size proxy (look up via the user's CRM if integrated, else mark Unknown)",
           "Industry match (parse company name + subtitle keywords)"
         ],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md",
-        "sourceHash": "4fd73bc68a5bdcfe77947c0e1dc5e99add840e6feb6b9af603d9e3a2ad95e4f1",
-        "extractedAt": 1792689006248
+        "sourceHash": "947377eb90dd6aa46b7c4ec1a226467ffea1da884f94f3d8b3d37fb5d30693c9",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138413,8 +138413,8 @@
         ],
         "example": "See references/examples.md for worked examples.",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md",
-        "sourceHash": "32bcf6fab0db0a960ef15f4cb8bb51d0ca2396648ba518b82a88468d13a95082",
-        "extractedAt": 1792689006249
+        "sourceHash": "45e8bfd1ec4abb8d30243de63fb3217482b81344838d74fb2d75039b3577ec9b",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138453,13 +138453,13 @@
       "howToUse": "Before publishing any AI-drafted post or comment (rewrite mode)；Pre-publish review of a finished draft (audit mode, see sub-skills/post-audit.md)",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Remove AI tells from LinkedIn posts/comments: 2026 vocabulary density, reveal bridges, staccato fragments, stacked triads, performed sincerity. Tiered rewriter plus --mode audit LinkedIn post auditor and --mode profile voice builder. Not for drafting from scratch (use linkedin-post-writer) or beating AI detectors. Keywords: humanize, de-AI, post audit, post auditor, audit before posting.",
+        "summary": "Remove AI tells from LinkedIn posts/comments: AI vocab density, reveal bridges, staccato, stacked triads. Modes: --mode audit post auditor, profile voice builder, rubric-setup your rules, judge clean-context check, learn rules from your edits. Not for drafting from scratch (use linkedin-post-writer) or beating AI detectors. Keywords: humanize, de-AI, post audit, post auditor, judge.",
         "trigger": "Before publishing any AI-drafted post or comment (rewrite mode)；Pre-publish review of a finished draft (audit mode, see sub-skills/post-audit.md)",
         "steps": [],
         "example": "See references/examples.md for worked examples.",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md",
-        "sourceHash": "15d30a63d7f4bf4e60c82565dd25a0c729af038c70243dc6b22d3b672895bd0f",
-        "extractedAt": 1792689006249
+        "sourceHash": "5248f191e902d761b816a04136f60e2c7a413c021d3fc7de696f508f3156977b",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138501,7 +138501,7 @@
         "summary": "Interview the user for the raw material their posts are made of. Builds a lasting Story Bank of roles, numbers, turning points, scars and positions, or runs a focused interview that turns one topic into a post spine. Use when a draft has nothing concrete to draw on, or the user says interview me. Not for learning how they write (use linkedin-humanizer --mode profile).",
         "trigger": "\"Interview me\", \"ask me questions\", \"help me work out what to post about\"；A writing skill found the Story Bank empty and had to ask for a number mid-draft",
         "steps": [
-          "Read what exists. If the bank has filled: yes, load it and interview only the thin sections. Never re-ask something already answered; nothing kills an interview faster.",
+          "Read what exists. Run python3 \"${CLAUDESKILLDIR}/../../scripts/memory.py\" where --plugin-data \"${CLAUDEPLUGINDATA}\" from the user's working folder. If the story-bank (read) file it prints is filled, open it and read all…",
           "Open wide, not with a form. One broad question, then follow what they actually get animated about. \"What have you been working on that you cannot stop thinking about?\" beats \"Please list your achievements.\"",
           "Press every soft answer once. This is the whole job. A soft answer is one a draft cannot use:",
           "\"we improved performance\" → \"by how much, measured how, over what period?\"",
@@ -138509,8 +138509,8 @@
           "\"a big client\" → \"can I name them, or do we keep it anonymous?\" Press once, accept the answer, move on. Twice is an interrogation."
         ],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md",
-        "sourceHash": "6744464b0050a9371b0de7af657a7d094e57a4ed456ad2bf0349a1c3e509d266",
-        "extractedAt": 1792689006249
+        "sourceHash": "3d00afd3a32e76e7d8bf9949836fce8b595c65863ec5a0595129b196e0e303cb",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138549,19 +138549,19 @@
       "howToUse": "User says \"write me a LinkedIn post about X\"；User has a topic + a rough angle and needs a hook + structure",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Draft a new LinkedIn post from scratch using one of 20 2026 hook formulas (anaphora, R.I.P., time-anchor, curiosity-gap, contrarian, controlled A/B, false-binary, and more) plus a founders-edition angle library, picked by engagement goal (comments, reposts, likes, saves). Runs the humanizer pass and schedules via Publora on approval. Use to write a post, find a hook or proven format, or get…",
+        "summary": "Draft a new LinkedIn post from a topic, notes or a transcript with one of 20 2026 hook formulas plus founder angles, picked by goal. Offers 2-3 hooks on different ideas, marks missing opinions [MY TAKE], keeps quotes verbatim, --mode pair assists a draft you write. Checks it against your rubric via the judge, schedules via Publora on approval. Use to write a post or find a hook. Not for reviewing…",
         "trigger": "User says \"write me a LinkedIn post about X\"；User has a topic + a rough angle and needs a hook + structure",
         "steps": [
           "Gather inputs. Topic, angle, draft ideas if the user has them, target audience (founders / operators / marketers), desired length (short 300-500 / medium 900-1300 / long 1500-1900 chars).",
-          "Pick the formula. First ask (or infer) the goal: comments, reposts, likes, or saves. Use the \"Pick by goal first\" table to shortlist, then suggest 2-3 formulas that also fit the topic and let the user pick. Show the…",
+          "Offer 2-3 hooks on different ideas. From the source, pick two or three distinct ideas (a different fact, moment, number or claim each) and write one opening line per idea, naming the idea and where it sits in the…",
           "Draft the post. Fill the formula skeleton with user voice. Respect the 2026 algorithm rules:",
           "Hook in first 210 chars (before \"… see more\"); line 1 is a statement or a number, never a question, never \"Here's what/how\", never \"Stop X, start Y\"",
           "Length: the target the user picked in step 1 wins. 900-1,300 chars is the default when they express no preference, not a ceiling over their choice. If they asked for long (1,500-1,900), write long and do not trim toward…",
           "Double line-breaks between ideas, not single; 1-2 sentence paragraphs are the recommended layout"
         ],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md",
-        "sourceHash": "4107d04639d3896710990799cdf59ebe45c2eefedb236444cfccada77f004b6d",
-        "extractedAt": 1792689006250
+        "sourceHash": "74f0e0057f1bde140465024c5eff570564a66ddc9757eb46bd52542582198bc2",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138611,8 +138611,8 @@
           "Clients: lead magnet + case study with results + calendar link"
         ],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md",
-        "sourceHash": "bfa2b0b69a42547d7cafb8528a4b0cb00471fa578eaa9641977c31338648388c",
-        "extractedAt": 1792689006250
+        "sourceHash": "2f38bb61549f194ecd27fd02aca1cb9176bf2de1bb388e514aad37fe61b1a8ea",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138663,8 +138663,8 @@
         ],
         "example": "See references/examples.md for the single-comment worked example and a whole-thread sweep example.",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md",
-        "sourceHash": "acd48d54b179cc1600e52ee2aae2bd798c52a8616fef87550cdb616c74e0abb4",
-        "extractedAt": 1792689006251
+        "sourceHash": "ec7100a9c93a50daf3f1f9b03f6d3a0c527fae7487519b0744dc8baca52c81fa",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138707,8 +138707,8 @@
         "trigger": "\"Turn this tweet / thread into a LinkedIn post\"；\"Repurpose my YouTube video / blog / newsletter for LinkedIn\"",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md",
-        "sourceHash": "8b5e1861d17ebfbc6a7cfcb8714ced0f59cd002cb22b5fdbadabb5746f726e19",
-        "extractedAt": 1792689006251
+        "sourceHash": "5034031d3db3a2ccd965ce1ab16d60e7aa3f6233aa003195b086a5800b01221b",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138758,8 +138758,8 @@
           "Classify stage:"
         ],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/.codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
-        "sourceHash": "8395be552396a57ea01fb4299c5ab8aa90ab1cfcae8fc5e8d9d284e3000a90b5",
-        "extractedAt": 1792689006251
+        "sourceHash": "a9eb720a804a0ebd5e5f3c4006376bf6949e6b7e44fbf8a4aa1eba2847a1f5f8",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138801,8 +138801,8 @@
         "trigger": "Writing a viral post → use linkedin-post-writer；Commenting on someone else's post → use linkedin-comment-drafter",
         "steps": [],
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/SKILL.md",
-        "sourceHash": "b56b41959919d220b15d310e284ea8799c4166c75289fcc63df0483f00c7c49a",
-        "extractedAt": 1792689006252
+        "sourceHash": "1b8af0a17f23aedce607b6674cb6507f2c1204092e77ba65a8d9d5a470df43a2",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -138853,8 +138853,8 @@
         ],
         "example": "User: \"Comment on this: https://www.linkedin.com/posts/activity-\" > > Skill: [parses URL, fetches post, detects closing question \"Seen this in your market?\", drafts 3 variants] > > Skill returns: T2 Answer-the-Closing-Question variant as primary pick, with T1 Missing-Piece as backup, reaction INTEREST, one-line…",
         "sourceUrl": "https://github.com/sergebulaev/linkedin-skills/blob/HEAD/skills/linkedin-comment-drafter/SKILL.md",
-        "sourceHash": "9a97a215de88b31afa47fa4ff643bb94ab47f1893c6c2dc73d9c4b0223bdf161",
-        "extractedAt": 1792689006252
+        "sourceHash": "2e2d39176106883e693633cf5d9a79882fef43a08795c651ac0742e76e5b3c74",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -148670,11 +148670,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "通用中文创作与改稿 Skill。用于知乎回答、论坛长帖、公众号文章、博客、评论、人物故事、历史叙事、新闻与行业解读、科普、教程、评测、个人叙事、小说、故事、对白、口播和演讲稿。默认写成一个见过事、查过材料、愿意把来龙去脉讲清楚的人在说话，重点保留中文互联网长回答与长帖的活人感和自然中文韵律，避免空泛的机构腔、喊口号式演说腔、营销腔和模型腔。非虚构长文先检查材料够不够，材料不足时研究、追问或缩短，绝不用重复解释灌字数。现实内容额外核验事实、引语、数据与用户亲历，虚构内容可以创造人物、场景、对白、心理与情节。成稿正文严禁冒号、破折号、“不是……而是……”及同类翻案句，并清除商业黑话和模型惯用黑话。不创建作者画像、个人规则库或个人写作 Skill。",
+        "summary": "活人感写作，中文写作与改稿，也用于给中文稿去 AI 味。写或改知乎回答、论坛长帖、公众号文章、博客、评论、人物故事、历史叙事、新闻与行业解读、科普、教程、评测、个人叙事、小说、故事、对白、口播和演讲稿时使用。成稿要像一个见过事、查过材料、愿意把来龙去脉讲清楚的人在说话，去掉机构腔、营销腔、演说腔和模型腔。非虚构长文先查材料够不够，不够就研究、追问或缩短，不靠重复解释凑字数。公文、合同、技术文档等格式化文体，代码，翻译和列表式短回复不使用本 Skill。",
         "steps": [],
         "sourceUrl": "https://github.com/KKKKhazix/human-writing/blob/HEAD/human-writing/SKILL.md",
-        "sourceHash": "70a6e8c92ce74ac157e2ed11d022579aa67027610c47435a187296456008bcf3",
-        "extractedAt": 1792583268159
+        "sourceHash": "a34f487817a5036a76ed181aea8f36ebe628a8bbb816abfdd628241d937cf626",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -154616,12 +154616,12 @@
       "howToUse": "Write or rewrite text in plain, layman-readable English in the spirit of ASD-STE100 Simplified Technical English: short sentences, active voice, simple tenses, one word one meaning, condition before command, every technical term defined at first use, no AI slop. Default mode is Plain. Strict mode applies full STE vocabulary compliance when the user names STE, ASD-STE100, or compliance. Use for…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Write or rewrite text in plain, layman-readable English in the spirit of ASD-STE100 Simplified Technical English: short sentences, active voice, simple tenses, one word one meaning, condition before command, every technical term defined at first use, no AI slop. Default mode is Plain. Strict mode applies full STE vocabulary compliance when the user names STE, ASD-STE100, or compliance. Use for…",
-        "trigger": "Write or rewrite text in plain, layman-readable English in the spirit of ASD-STE100 Simplified Technical English: short sentences, active voice, simple tenses, one word one meaning, condition before command, every technical term defined at first use, no AI slop. Default mode is Plain. Strict mode applies full STE vocabulary compliance when the user names STE, ASD-STE100, or compliance. Use for…",
+        "summary": "Write or rewrite text in plain, layman-readable English in the spirit of ASD-STE100 Simplified Technical English: complete sentences, active voice, simple tenses, one word one meaning, condition before command, every concept grounded before use, no AI slop. Default mode is Plain. Strict mode applies full STE vocabulary compliance when the user names STE, ASD-STE100, or compliance. Use for…",
+        "trigger": "Write or rewrite text in plain, layman-readable English in the spirit of ASD-STE100 Simplified Technical English: complete sentences, active voice, simple tenses, one word one meaning, condition before command, every concept grounded before use, no AI slop. Default mode is Plain. Strict mode applies full STE vocabulary compliance when the user names STE, ASD-STE100, or compliance. Use for…",
         "steps": [],
         "sourceUrl": "https://github.com/AminBlg/SimpleEnglish/blob/HEAD/skills/simple-english/SKILL.md",
-        "sourceHash": "2f25072b7edd707d525d597b388f473b46baad100a3232e13f60e30b0fcc4a82",
-        "extractedAt": 1792816529012
+        "sourceHash": "ba835a288aedefa620ac15699f46e1b1afb04224b5416abecf6a1ba058c58777",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -158472,8 +158472,8 @@
           "Check for duplicates — search the destination for notes with similar titles or content"
         ],
         "sourceUrl": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/HEAD/skills/inbox-triage/SKILL.md",
-        "sourceHash": "04eed89c450ec263561ea4d471a89ac7ddfd9b47fe0ff6f40237b7ef1828c6cd",
-        "extractedAt": 1792583269424
+        "sourceHash": "08b38bf6167b72271e25dddc08391b0a3a3cc81e8159e65951b12be10a82ebe7",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -158609,8 +158609,8 @@
           "Add a link to the new area MOC in {{moc}}/Index.md."
         ],
         "sourceUrl": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/HEAD/skills/onboarding/SKILL.md",
-        "sourceHash": "4902604b573f73e18daa95d1499fe45a86f0f0986a47336be79aa7e68f8fa4a8",
-        "extractedAt": 1792583269426
+        "sourceHash": "b29fc3d91fcd5fa40855f49005d46ac80eb0f87c9eb309eb1f1428cc2f3072ad",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -158752,8 +158752,8 @@
         "summary": "Full 7-phase vault audit: structural scan, duplicate detection, link integrity, frontmatter audit, MOC review, cross-agent integration check, and health report. Triggers: EN: \"weekly review\", \"check the vault\", \"vault audit\", \"full audit\", \"vault health\". IT: \"revisione settimanale\", \"controlla il vault\", \"audit del vault\", \"salute del vault\". FR: \"audit du vault\", \"vérifier le vault\". ES:…",
         "steps": [],
         "sourceUrl": "https://github.com/gnekt/My-Brain-Is-Full-Crew/blob/HEAD/skills/vault-audit/SKILL.md",
-        "sourceHash": "f91550e474e15a52492a449ed7988d50afb8b64c252a7bba2b142d09cb705af7",
-        "extractedAt": 1792583269429
+        "sourceHash": "584a8ff6e002d7ddce14df08e09ef7da2a54bf2880c8376b6423a546c504d9e0",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -163205,8 +163205,8 @@
         "trigger": "Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state and @Observable data flow, view composition, resizable layouts, safe areas, display scale, performance, lists, environment, localization, animation, Liquid Glass, and API migration. Also use for iPhone Duo, foldable, or large-display layouts (NavigationSplitView on large displays, iPhone tab sidebar,…",
         "steps": [],
         "sourceUrl": "https://github.com/AvdLee/SwiftUI-Agent-Skill/blob/HEAD/skills/swiftui-expert-skill/SKILL.md",
-        "sourceHash": "3b794f9cb46efb016eafcad2fcedce7127c74d60c50a949619e0bcd2bc38351f",
-        "extractedAt": 1792816527213
+        "sourceHash": "c17ae55afd427b19b80b8129bbbabb56d203ca432f74170f7852b5f3613a288e",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -164678,7 +164678,7 @@
       "howToUse": "Pre-call / sales-call mining: buyer objection, next step, competitive mention；Shortform scoring: find a 3-second standalone hook and in/out points",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use when an agent must extract moments, quotes, objections, hooks, or evidence from long video or audio cheaper than full-frame ingest — sales calls, podcasts, YouTube episodes, Loom trials, discovery recordings. Goal-directed watch via Gemini agentic video understanding (frames, audio, or transcript). Not for cutting, overlays, rendering, scheduling, or publishing.",
+        "summary": "Extract moments, quotes, and evidence from long video or audio via goal-directed Gemini watch. Use for sales calls, podcasts, discovery recordings.",
         "trigger": "Pre-call / sales-call mining: buyer objection, next step, competitive mention；Shortform scoring: find a 3-second standalone hook and in/out points",
         "steps": [
           "Restate the goal as 1–3 retrieval queries. Done when each query is falsifiable (you would know if a moment matched).",
@@ -164687,8 +164687,8 @@
           "Stop and hand off to the caller. Do not cut, overlay, schedule, publish, email, or CRM-write."
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/agentic-video-understanding/SKILL.md",
-        "sourceHash": "f6355a9919bd360301210dca70d8e2c661bab1a6bdc747b53ab4af71b0301efb",
-        "extractedAt": 1792816528290
+        "sourceHash": "0e8ba90042eaad3914f5a522bb6ff4d902579b633aad2772d01f78d65bc247de",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -164727,8 +164727,7 @@
       "howToUse": "Run Karpathy-style autoresearch optimization on any content. Generates 50+ variants, scores with a 5-expert simulated panel, evolves winners through multiple rounds, outputs optimized version + full experiment log. Use when optimizing landing pages, email sequences, ad copy, headlines, form pages, CTA text, or any conversion-focused content. Triggers on \"optimize this page\", \"run autoresearch\",…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Run Karpathy-style autoresearch optimization on any content. Generates 50+ variants, scores with a 5-expert simulated panel, evolves winners through multiple rounds, outputs optimized version + full experiment log. Use when optimizing landing pages, email sequences, ad copy, headlines, form pages, CTA text, or any conversion-focused content. Triggers on \"optimize this page\", \"run autoresearch\",…",
-        "trigger": "Run Karpathy-style autoresearch optimization on any content. Generates 50+ variants, scores with a 5-expert simulated panel, evolves winners through multiple rounds, outputs optimized version + full experiment log. Use when optimizing landing pages, email sequences, ad copy, headlines, form pages, CTA text, or any conversion-focused content. Triggers on \"optimize this page\", \"run autoresearch\",…",
+        "summary": "Karpathy-inspired optimization loops for conversion content. Generate variants, score with expert panel, evolve winners.",
         "steps": [
           "HTML file → landing page or form page",
           "Markdown / plain text → email or ad copy",
@@ -164738,8 +164737,8 @@
           "Any claude-3.5+ model if the above aren't available"
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/autoresearch/SKILL.md",
-        "sourceHash": "4c7732e3ad0f4f70472c1102b957d2c4ac92dbc4bb3f0f3afd91f8daa5e7fcab",
-        "extractedAt": 1792816528290
+        "sourceHash": "b54de51b212f7834916940c7326e4e50671212f24a6d21a1aba2a971505ca7f4",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -164813,12 +164812,11 @@
       "howToUse": "Upgrade marketing, content, SEO/AEO/GEO, and revenue skills so changes are judged by platform analytics instead of vibes. Use when applying closed-loop learning to X, YouTube, SEO, AEO/GEO, outbound, paid creative, or revenue workflows.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Upgrade marketing, content, SEO/AEO/GEO, and revenue skills so changes are judged by platform analytics instead of vibes. Use when applying closed-loop learning to X, YouTube, SEO, AEO/GEO, outbound, paid creative, or revenue workflows.",
-        "trigger": "Upgrade marketing, content, SEO/AEO/GEO, and revenue skills so changes are judged by platform analytics instead of vibes. Use when applying closed-loop learning to X, YouTube, SEO, AEO/GEO, outbound, paid creative, or revenue workflows.",
+        "summary": "Pull analytics after a marketing change, compare to baseline, and update the playbook from platform data. Use to check whether a shipped change worked.",
         "steps": [],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/closed-loop-analytics-upgrade/SKILL.md",
-        "sourceHash": "a3c096bdf46f02fe2f7bff76391c4bff601ec4c24906b4ffe47106058980d3ac",
-        "extractedAt": 1792816528292
+        "sourceHash": "1518d8728f6ca0ce119b48fb567a21db2f5c595f58a5dda9e81a76ed831ac4c1",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -164892,8 +164890,8 @@
       "howToUse": "Score, evaluate, and iteratively improve any content or strategy using an auto-assembled panel of domain experts. Handles copy, sequences, landing pages, strategy docs, titles, charts, recruiting evaluations, or anything else that needs a quality gate. Recursively iterates until all scores hit 90+ (max 3 rounds). Use when asked to: \"expert panel this\", \"score this\", \"rate these variants\",…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Score, evaluate, and iteratively improve any content or strategy using an auto-assembled panel of domain experts. Handles copy, sequences, landing pages, strategy docs, titles, charts, recruiting evaluations, or anything else that needs a quality gate. Recursively iterates until all scores hit 90+ (max 3 rounds). Use when asked to: \"expert panel this\", \"score this\", \"rate these variants\",…",
-        "trigger": "Score, evaluate, and iteratively improve any content or strategy using an auto-assembled panel of domain experts. Handles copy, sequences, landing pages, strategy docs, titles, charts, recruiting evaluations, or anything else that needs a quality gate. Recursively iterates until all scores hit 90+ (max 3 rounds). Use when asked to: \"expert panel this\", \"score this\", \"rate these variants\",…",
+        "summary": "Use when you need expert panel scoring to improve content quality before publishing. Auto-assembled expert panels with iterative feedback loops.",
+        "trigger": "Use when you need expert panel scoring to improve content quality before publishing. Auto-assembled expert panels with iterative feedback loops.",
         "steps": [
           "Content/artifact — The thing(s) to score (paste, file path, or URL)",
           "Content type — Copy, sequence, landing page, strategy, title, chart, candidate eval, etc.",
@@ -164902,8 +164900,8 @@
           "Source skill — Is this output from another skill? (e.g., cold-outbound-optimizer) If yes, note the source for feedback-to-source routing in Step 6."
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/content-ops/SKILL.md",
-        "sourceHash": "fe56ba3adc389c2a701f085a71f69a82c004c81fa36e7bec54a0c086e3f1d0c2",
-        "extractedAt": 1792816528293
+        "sourceHash": "fec0260c559b0b3d63344c2d21ae85b4fa11451e5730aa420def30445145a0a2",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -164942,7 +164940,7 @@
       "howToUse": "User asks for a landing page audit or CRO analysis；User wants to score a page across conversion dimensions",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "bash",
+        "summary": "AI-powered CRO: landing page audits, conversion scoring, survey segmentation, and lead magnet generation from survey data.",
         "trigger": "User asks for a landing page audit or CRO analysis；User wants to score a page across conversion dimensions",
         "steps": [
           "Weekly: Run croaudit.py on your top landing pages to track CRO scores over time",
@@ -164951,8 +164949,8 @@
           "Monthly: Batch audit competitor landing pages to benchmark against"
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/conversion-ops/SKILL.md",
-        "sourceHash": "56934509a15f92376c0fc40f6b32b7082661072ae77235e0fb39cfca1201ecbc",
-        "extractedAt": 1792816528293
+        "sourceHash": "ea6530ed6ab3722b6fe95ed26aeddf2a6de1c69d8cd60b681655ca72335ebb7b",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -164991,8 +164989,7 @@
       "howToUse": "Generate professional presentations with AI-generated images. Use when asked to create a deck, presentation, pitch deck, or slides. Supports style presets (whiteboard, corporate, minimalist, etc). Uses Imagen 4.0 API for image generation and Google Slides API for assembly. Produces full decks from markdown content specs in minutes.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Generate professional presentations with AI-generated images. Use when asked to create a deck, presentation, pitch deck, or slides. Supports style presets (whiteboard, corporate, minimalist, etc). Uses Imagen 4.0 API for image generation and Google Slides API for assembly. Produces full decks from markdown content specs in minutes.",
-        "trigger": "Generate professional presentations with AI-generated images. Use when asked to create a deck, presentation, pitch deck, or slides. Supports style presets (whiteboard, corporate, minimalist, etc). Uses Imagen 4.0 API for image generation and Google Slides API for assembly. Produces full decks from markdown content specs in minutes.",
+        "summary": "Generate AI-powered slide decks with consistent visual styles in minutes. Image generation and Google Slides builder.",
         "steps": [
           "Read the content spec (user provides slide content or a markdown file)",
           "Read references/styles.md to pick or customize a visual style",
@@ -165002,8 +164999,8 @@
           "Visual cues: Icons, diagrams, layouts described in words"
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/deck-generator/SKILL.md",
-        "sourceHash": "736216cd5a58337063c4d5cb55d45e04c6b9259eb6db11a08082a9570bc285d8",
-        "extractedAt": 1792816528293
+        "sourceHash": "4ad4bb76c18edc35ca5f750fda26ac5e1d25cc85647e404be669c26e465898f8",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -165042,7 +165039,8 @@
       "howToUse": "Read the entire codebase. Catalog total lines of code by language/type, architectural complexity, advanced features, testing coverage, and documentation quality.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "AI-powered financial analysis suite. Generates executive CFO briefings from QuickBooks exports (P&L, Balance Sheet, General Ledger, Cash Flow, etc.) with anomaly detection, burn rate, runway analysis, and scenario modeling. Also estimates codebase development costs with organizational overhead and AI ROI analysis. Triggers on: 'CFO briefing', 'financial analysis', 'cost briefing', 'expense…",
+        "summary": "Use when you need financial analysis, cost estimation, or scenario modeling from QuickBooks data. CFO briefing generator and cost estimator.",
+        "trigger": "Use when you need financial analysis, cost estimation, or scenario modeling from QuickBooks data. CFO briefing generator and cost estimator.",
         "steps": [
           "Read the entire codebase. Catalog total lines of code by language/type, architectural complexity, advanced features, testing coverage, and documentation quality.",
           "Apply productivity rates from references/rates.md. Calculate base hours per code type, then apply overhead multipliers for architecture, debugging, review, docs, integration, and learning curve.",
@@ -165052,8 +165050,8 @@
           "Output the full estimate using the template in references/output-template.md. Include all sections: codebase metrics, dev hours, calendar time, market rates, engineering cost, full team cost, grand total summary, and…"
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/finance-ops/SKILL.md",
-        "sourceHash": "83dc972a36f4faa2c2284552324692a75ce5c9ed9d112f478b64a5df6b63ef33",
-        "extractedAt": 1792816528294
+        "sourceHash": "b9aed8928a7897361cf714d5d8b35c813a1650f940257e90d5a9c08ee7bac310",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -165092,7 +165090,7 @@
       "howToUse": "Creating or managing A/B or multivariate experiments for any marketing channel",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "bash",
+        "summary": "Autonomous marketing experiments that run, measure, and optimize themselves. Experiment engine, pacing alerts, weekly scorecard.",
         "steps": [
           "Creating or managing A/B or multivariate experiments for any marketing channel",
           "Logging experiment data points after content is published or campaigns run",
@@ -165102,8 +165100,8 @@
           "Monitoring campaign pacing and health"
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/growth-engine/SKILL.md",
-        "sourceHash": "c9c115ce18d60644ca21c949691142b04d75f8cd14a15366fa882033eab4ebc2",
-        "extractedAt": 1792816528294
+        "sourceHash": "c5bdbbeb14022da7392230d58c54463fca59b8524486834edd7305fa83ab6544",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -165142,11 +165140,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Select and create Growth Signal chart posts for Instagram, X, and LinkedIn from original content, measured post performance, and primary data. Use the approved Desk Edition style with chart-level sources and PNG/PDF exports. Use for this series or an explicit request for its house style.",
+        "summary": "Turn original content and measured audience signals into cited social charts. Content spikes, recent research, desk edition.",
         "steps": [],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/growth-signal-charts/SKILL.md",
-        "sourceHash": "1d2f64ad068900b2aa0ede35e739a4ff3768ba0383be81dfd7134493af298445",
-        "extractedAt": 1792816528295
+        "sourceHash": "82dca67ae6886ac8a93fb2a0040d487979314a288ac566a1bfb7c47587d772eb",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -165220,14 +165218,14 @@
       "howToUse": "Read the current workflow updates before selection, editing, packaging, review, or release planning. These rules supplement the bundled format, opportunity, quality, and delivery contracts.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Diagnose and transform any authorized video URL, upload, recording, transcript, podcast, interview, presentation, screen recording, webinar, ad, or published video into the strongest justified content portfolio. Use for video audits, format recommendations, long-form editing, mid-form explainers, Shorts and Reels, teasers, tutorials, case studies, paid cutdowns, captions, packaging, delivery, or…",
+        "summary": "Portable workflow for editor notes, moment selection, proof-led edits, and version-bound review. Recording review to release planning.",
         "steps": [
           "Read the current workflow updates before selection, editing, packaging, review, or release planning. These rules supplement the bundled format, opportunity, quality, and delivery contracts.",
           "Use the source's actual show and brand. A derivative retains its parent show even if only one speaker appears. Obtain the authorized brand brief and assets; this package includes no private channel access or internal…"
         ],
         "sourceUrl": "https://github.com/ericosiu/ai-marketing-skills/blob/HEAD/leveling-up-content-engine/SKILL.md",
-        "sourceHash": "090bb4b8b14432c681f3a3004f4514ac47f99fcd8b7ee9a2887d2b87f20740be",
-        "extractedAt": 1792816528295
+        "sourceHash": "5e11656a69450ac0d55670b136cf798db8232f51c2f0020af488f720cd29d7f5",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -306334,8 +306332,8 @@
         "summary": "Use the standalone SAG CLI for setup, search, indexed folders, ignore rules, Markdown sharing, API Key folder permissions, and MCP configuration.",
         "steps": [],
         "sourceUrl": "https://github.com/Zleap-AI/SAG-Wiki/blob/HEAD/cli/skills/sag/SKILL.md",
-        "sourceHash": "15b8420b09b667b347e3d437f8c08df1f5f114a4d532e853793562e198be80dd",
-        "extractedAt": 1795033800462
+        "sourceHash": "d7be44feb2abedecb58e2a5f3e80739a1c0fe0f4c82828afb2b61292f78262a1",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -601026,8 +601024,8 @@
         "summary": "将本地视频、标题和封面准备为小红书、抖音、B站、视频号或 YouTube 的已验证草稿，支持账号配置、恢复上传和草稿检查。用户要求准备或管理发布草稿时使用，默认停在最终发布按钮前；用户明确要求发布已核对的本次内容到指定平台时，也使用本 Skill 完成最终发布。不用于视频剪辑、封面制作、公众号长文或一般平台建议。",
         "steps": [],
         "sourceUrl": "https://github.com/oil-oil/video-publisher-skill/blob/HEAD/video-publisher/SKILL.md",
-        "sourceHash": "c87f7aaa27e200f2114a541a948b6c153895ad978b14cf06f8805aeb9062c196",
-        "extractedAt": 1795033801418
+        "sourceHash": "96edf1de72ab77b993eb30d8b6150ed3db26b223c37a736d53a2e67531eac4f0",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -614898,8 +614896,8 @@
         "summary": "Record the human's decision on a research-crew gate (question, design, results, submission). Use only when the user explicitly approves or rejects a gate in this conversation.",
         "steps": [],
         "sourceUrl": "https://github.com/brycewang-stanford/Free-Research-Crew/blob/HEAD/crew/skills/gate/SKILL.md",
-        "sourceHash": "e418e62f4ae31500c8a6c89583eff5247e2b1b87e2ea019fd609842fc78f7d7d",
-        "extractedAt": 1795033804249
+        "sourceHash": "7c618f8cc7d9f62ff7f5e96837bce633861b0fe7423b64e38104abea2f60acf4",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -614941,15 +614939,15 @@
         "summary": "Start a research-crew project that produces a computer-science or social-science paper with real experiments or data modeling. Use when the user wants the crew to write a paper, or names a bench seed task to run.",
         "trigger": "Start a research-crew project that produces a computer-science or social-science paper with real experiments or data modeling. Use when the user wants the crew to write a paper, or names a bench seed task to run.",
         "steps": [
-          "Work out the track (cs or social-science) from the request; ask only if it is genuinely unclear. If the request names a seed under ${CLAUDEPLUGINROOT}/bench/seeds/, read its task.json and follow it; do not open any…",
+          "Work out the track (cs or social-science) from the request; ask only if it is genuinely unclear. If the request names a seed under ${CLAUDEPLUGINROOT}/bench/seeds/, read its task.json and follow it; never look for its…",
           "Create the workspace (default ./crew-workspace/): crew.py init --track --title \"\" [--seed ]",
           "Read the track playbook: ${CLAUDEPLUGINROOT}/tracks/.md.",
           "Run stage 1 of the PI playbook: draft the question and hypotheses, have the Scout check novelty, have the Reviewer attack the question, then request the question gate.",
           "Present the gate to the user and stop. Do not continue past a gate without their approval in this conversation."
         ],
         "sourceUrl": "https://github.com/brycewang-stanford/Free-Research-Crew/blob/HEAD/crew/skills/start/SKILL.md",
-        "sourceHash": "4f6d62571e44b3e5f1ce44a7dc80a86e52fcdb41ae414dd2ef3477d5edcc79d9",
-        "extractedAt": 1795033804249
+        "sourceHash": "1f109990af180c996e93e00faa9e0de780ef0c0cec6b9b51c323ccf930bea74d",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625387,8 +625385,8 @@
           "Ambiguous words get one interpretation stated plainly (\"pricing page = the bakery's price list, not subscription plans\")."
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft/SKILL.md",
-        "sourceHash": "c3e8e3af390735bad25a20814882f79819c947dc5abab7f11cbf6ac580c3b27a",
-        "extractedAt": 1795033805245
+        "sourceHash": "59e9867284dbc73372f43587f289157343b63f99bab9345baa90554097b3083b",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625438,8 +625436,8 @@
           "Rank the findings by impact on the person:"
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft-critique/SKILL.md",
-        "sourceHash": "6163d2432fca992386f50f1dba8922521d4d88ba2ffa0806a6fa75b1aec173a2",
-        "extractedAt": 1795033805241
+        "sourceHash": "b9d0d74c7804da3e900dc489bf1ec81237e86f434e84be67e89fc9e8f4af1beb",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625489,8 +625487,8 @@
           "options A, B, C, the same size and with the same realistic data."
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft-explore/SKILL.md",
-        "sourceHash": "9ae78625f0dc85297b481abfb1aff02f887c05ddda7a2f852c776d25e2d15e9d",
-        "extractedAt": 1795033805242
+        "sourceHash": "065b8b41fb2f8f514e5d547d70c37a44fe371641538d34d1ed72c8edea551f0e",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625535,13 +625533,13 @@
           "Read first. README, docs, existing CSS or tokens, the design file, brand folders, any old DESIGN.md draft. Write down what they already answer. If the code already has a design system (a UI package, token files, a…",
           "Interview, one question per message. Follow the interview in its order: product, audience and voice, mood, brand, references, constraints.",
           "Offer 3–5 options plus \"something else\" whenever you can.",
+          "If your agent has a question tool (one that asks with choices), a question with options goes through it, one per call: the options become its choices.",
           "Skip any question already answered.",
-          "Stop when the answers are enough to design the first screen. Six good answers beat fifteen.",
-          "References are required. Ask for 2–5 products, sites or images they like. For each one, ask what to take and what to avoid. If it's a link or an image you can open, look at it and say what you see before asking."
+          "Stop when the answers are enough to design the first screen. Six good answers beat fifteen."
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft-setup/SKILL.md",
-        "sourceHash": "24dfe93e36a2a5dad764f8058f21ef130f3e7f5e2a76b6d5f6252ad0eb04bb38",
-        "extractedAt": 1795033805242
+        "sourceHash": "3603cd445a51010c9eef8b407f0401340119dda1a8d4e80d8efd2a4886d0dc26",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625591,8 +625589,8 @@
           "Draw every other state that applies:"
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft-states/SKILL.md",
-        "sourceHash": "6ef131f1e8ab46957e3fe5c6761a708a3386edde52d0b9fde1f4bb927bac5305",
-        "extractedAt": 1795033805243
+        "sourceHash": "407bc9a8699c35d8607a618a82ed4c2633c595fec991b7d407fe5a5cc2872cba",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625635,8 +625633,8 @@
         "trigger": "A design task is about to start in a project with a design system in code and no guide in the tool. craft-setup and craft hand off to this.；\"Import / bring our design system (tokens, components) into Paper / Figma / the design tool.\"",
         "steps": [],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft-sync/SKILL.md",
-        "sourceHash": "12e4df7b5beea52a52d74322516a2655f359cd694148b8e16a9b105df106cd82",
-        "extractedAt": 1795033805244
+        "sourceHash": "a242f509156c14d1b889aae56a3cdb99ce70abd75faec4a4b03e0ee513e1391f",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625686,8 +625684,8 @@
           "a short \"how we write\" section."
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/craft-system/SKILL.md",
-        "sourceHash": "a4401a39b8c18dae569b6a8c234ca89f9828a8f8ffe3e30f18f63fdb757bb3f0",
-        "extractedAt": 1795033805244
+        "sourceHash": "3c761e5985aa6f6bd3a28dd384adbc81af1fa652709a896cc3ef4923ae7a0fcc",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -625733,8 +625731,8 @@
           "If you're unsure whether it's small, it isn't. Use the table."
         ],
         "sourceUrl": "https://github.com/diego3g/craft/blob/HEAD/skills/using-craft/SKILL.md",
-        "sourceHash": "fdfe66edd2544a222db183df0806c8d91606f0db41a2405633669e8b2a1c2471",
-        "extractedAt": 1795033805245
+        "sourceHash": "2b60630951c1600a6434ddeff0ae5634f7011d432260c8b83d2fd97e11e20ad4",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874644,12 +874642,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Bilibili（B 站）公开数据查询与内容分析 skill，通过 MaxHub API 查询视频详情、播放信息、字幕、分 P、BV/AV 转换、UP 主资料、投稿、动态、搜索、热搜、评论弹幕、直播间与公开收藏夹等 40 个端点。适合内容选题、UP 主画像、番剧/字幕研究、互动分析和直播数据看板。默认以只读公开数据为主。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "B站（哔哩哔哩）（Bilibili）数据助手：搜索 / 直播 / 合集 / 视频 / 评论 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 41 个端点，适合视频选题、UP 主分析、竞品研究。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 BV1xxxxxx 这个视频的评论」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-bilibili/SKILL.md",
-        "sourceHash": "cabfdad5bba96e602e6c4cd93f31a4126b2bb72115e8f1c11a38dfb77c858843",
-        "extractedAt": 1795033816504
+        "sourceHash": "a5e98de48be5c146f8cc55c8f2d4f1c43dc123eda05672b858b785470ecaa0c2",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874688,12 +874686,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "抖音（Douyin）数据查询与内容分析 skill，通过 MaxHub API 覆盖视频详情/高清链接、评论弹幕、用户主页/作品/粉丝、搜索、热榜、直播、创作者数据、内容指数与星图端点。适合短视频选题、账号画像、竞品分析和趋势监控。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "抖音（Douyin）数据助手：搜索 / 直播 / 评论 / 创作者 / DOU+ / 用户 / 工具。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 259 个端点，适合短视频选题、账号画像、竞品研究与趋势监控。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 这个抖音 awemeid 视频的评论」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-douyin/SKILL.md",
-        "sourceHash": "5bcc4f234b36236ee522872abfba70659e17b11667d61c8f26a14b26cc87d5cc",
-        "extractedAt": 1795033816507
+        "sourceHash": "4bd6f99312fd07f7eefbd48ef30f13ed24232b25837c277a69f8c4d2ef45bf8e",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874732,12 +874730,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Instagram 公开社交数据查询与内容分析 skill，通过 MaxHub API 查询帖子/Reels/Stories/Highlights、评论、点赞列表、用户资料、粉丝/关注、搜索、标签和相关内容。适合海外社媒运营、KOL 画像、内容互动分析、竞品跟踪和趋势研究。默认 read-only，侧重公开或用户授权范围内的数据；agent 应优先使用 recipes 进行单端点或链式调用，并避免采集超出用户授权的个人信息。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "Instagram（Instagram）数据助手：搜索 / 评论 / 帖子 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 88 个端点，适合内容分析、KOL 评估、趋势监控。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 @username 这个 IG 用户的最近 post」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-instagram/SKILL.md",
-        "sourceHash": "a4a390d4005e2036ec81801f8fa5488ef1c0ca6fbe03cadeb3b34ca6a57aec74",
-        "extractedAt": 1795033816508
+        "sourceHash": "7407805c817c4401fdffe25361c141fa579051658944c9c9c8ed1b293e7df629",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874776,12 +874774,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "快手（Kuaishou）公开数据查询与短视频分析 skill，通过 MaxHub API 查询作品详情、作者主页、评论、搜索、热榜、直播和相关内容。适合快手内容选题、达人分析、作品互动追踪、热门趋势监控和运营复盘。默认 read-only；agent 应按 recipes 选择单次或链式调用，使用字段流字典传递 photoid/userid 等参数，禁止自行拼接路径或猜测参数。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "快手（Kuaishou）数据助手：搜索 / 直播 / 视频 / 评论 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 39 个端点，适合短视频选题、账号画像、竞品研究。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 快手某个 photoid 的评论」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-kuaishou/SKILL.md",
-        "sourceHash": "e5e3ee8ed943375ce444757665a3908717afb67612c3b3a20566c235e4b18d2f",
-        "extractedAt": 1795033816509
+        "sourceHash": "0ee574e8fbc806778e119c9d3cfacd2408df85c1a7340111c1ddd2329e6dfd55",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874820,12 +874818,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Lemon8 内容与用户公开数据分析 skill，通过 MaxHub API 查询笔记/帖子详情、评论、用户资料、搜索与推荐内容。适合生活方式内容研究、种草笔记分析、创作者画像、话题趋势和竞品监控。默认 read-only；agent 应从 recipes/index.md 匹配用户意图，再按 recipe 详情传递 postid/userid/keyword 等参数。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "Lemon8（Lemon8）数据助手：内容 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 15 个端点，适合种草分析、内容选题。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 Lemon8 上某个用户的 post」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-lemon8/SKILL.md",
-        "sourceHash": "3e4396505a149ed5e64303ec68097b3b4c3e317be225bbfde5887c1d6bfa4e68",
-        "extractedAt": 1795033816511
+        "sourceHash": "e13cddd0342f9825516d3f245c09ad5913e53813af62a353490e1575ba6e17a2",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874864,12 +874862,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "LinkedIn 职业社交公开数据查询 skill，通过 MaxHub API 查询公司、职位、人员资料、员工列表、帖子、评论、搜索和关联数据。适合 B2B 市场研究、招聘线索、公司画像、行业情报和职业内容分析。默认 read-only，但数据可能涉及个人职业信息；agent 必须遵守最小化与授权原则，优先调用 recipes，按字段流传递 companyid/profileid/jobid 等参数。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "LinkedIn（LinkedIn）数据助手：职位 / 内容 / 公司 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 9 个端点，适合公司研究、人才与职位分析。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
-        "example": "用户输入：「帮我看 某个 LinkedIn 公司主页的员工列表」",
+        "example": "用户输入：「帮我看某个 LinkedIn 公司主页的简介和近期帖子」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-linkedin/SKILL.md",
-        "sourceHash": "d42907d4c9c52f08230b1c04d2e8048efac4a95cdcb1d235eb8360193a165c3e",
-        "extractedAt": 1795033816512
+        "sourceHash": "af0b61696a9053896362a2983ad11fee3fdc1fd020df724cd47e354726ae6d77",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874908,12 +874906,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "皮皮虾（Pipixia）内容数据查询 skill，通过 MaxHub API 查询作品详情、统计、评论、首页流、搜索、热搜、话题和用户相关内容。适合内容研究、互动分析、热点追踪和素材筛选。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "皮皮虾（Pipixia）数据助手：帖子 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 17 个端点，适合内容分析、评论洞察。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 皮皮虾某个 cellid 作品的详情」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-pipixia/SKILL.md",
-        "sourceHash": "ed55a328e29469e4e3eae6277da0d85a9c61f53fac76199ce9a087fd1c25c355",
-        "extractedAt": 1795033816514
+        "sourceHash": "bbd8871073c0ae388417a43a62ab3d0d13c9ebb767355bc8a66ffe5496db1395",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -874952,12 +874950,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Reddit 公开社区数据查询与讨论分析 skill，通过 MaxHub API 查询 subreddit、帖子详情、评论树、用户资料、搜索、热门/趋势内容等。适合社区舆情、话题研究、竞品反馈收集、内容洞察和用户讨论分析。默认 read-only；agent 应优先使用 recipes 串联 subreddit/post/comment/user 相关端点，并显式处理评论/UGC 中的个人信息和敏感内容。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "Reddit（Reddit）数据助手：搜索 / 内容 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 29 个端点，适合社区洞察、话题分析、舆情监控。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 某个 subreddit 的热帖」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-reddit/SKILL.md",
-        "sourceHash": "70b51515788f599f1983b10edeff6c7e1189f46fd0fe09640ea787030f2d2bb8",
-        "extractedAt": 1795033816516
+        "sourceHash": "eeb1797ae47385035a1eccaaf5d96025d16229278866d62c5eb5a0de6f2c90df",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -875085,12 +875083,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Threads 公开社交内容查询与用户分析 skill，通过 MaxHub API 查询帖子、用户资料、评论、搜索、时间线和相关互动数据。适合海外社媒内容研究、账号画像、话题追踪和互动分析。默认 read-only；agent 应从 recipes 匹配用户意图，按 postid/userid/keyword 等字段流链式调用，并避免过度采集个人社交数据。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "Threads（Threads）数据助手：内容 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 12 个端点，适合话题分析、舆情监控。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 Threads 某个 user 的最近 post」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-threads/SKILL.md",
-        "sourceHash": "c654e4c3b085cefed72a7d48e9aadca12528bcea0e439ec5d7f32ef5483908ec",
-        "extractedAt": 1795033816520
+        "sourceHash": "037574edb4285bf2f38963b4f719fbe970dc36b3c50efbf1dd0986d4660c61a0",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -875129,12 +875127,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "TikTok 数据查询与创作者分析 skill，通过 MaxHub API 查询视频详情、评论、用户资料、搜索、趋势、广告/商店/创作者数据端点。适合海外短视频选题、账号画像、竞品分析和趋势监控。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "TikTok（TikTok）数据助手：搜索 / 电商 / 视频 / 评论 / 创作者 / 数据 / 用户 / 广告 / 工具。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 138 个端点，适合短视频选题、账号画像、竞品研究与趋势监控。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 TikTok 某个 awemeid 的视频信息」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-tiktok/SKILL.md",
-        "sourceHash": "99eb21716b913618374865a2483dd9eb5c8ca20353136c63e0291fef48708a99",
-        "extractedAt": 1795033816521
+        "sourceHash": "a76e148fba14e52d34e62ff0f3dd18027a12e78148e970ca444dec8335e23c56",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -875173,12 +875171,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "今日头条（Toutiao）内容数据查询与资讯分析 skill，通过 MaxHub API 查询文章/视频详情、评论、用户/媒体号、搜索、热榜和推荐内容。适合资讯选题、舆情监控、内容互动分析、媒体号画像和热点跟踪。默认 read-only；agent 应按 recipes 匹配文章、评论、搜索、热榜等意图，并用字段流字典传递 itemid/groupid/userid 等参数。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "今日头条（Toutiao）数据助手：帖子 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 8 个端点，适合选题分析、热点追踪。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 今日头条某个文章的评论」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-toutiao/SKILL.md",
-        "sourceHash": "fe8fd24a85be5b20ff500a179dc88d0ce7083c43427368ffecbe0e0d2720022c",
-        "extractedAt": 1795033816523
+        "sourceHash": "d3155484a899506cfca1f56699180617c2c595b0fcfe93c2d0008d92121b2907",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -875217,12 +875215,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Twitter/X 公开社交数据查询与传播分析 skill，通过 MaxHub API 查询推文、回复、用户资料、关注/粉丝、搜索、趋势和相关互动。适合舆情监测、账号画像、话题传播、竞品研究和内容分析。默认 read-only；agent 应优先使用 recipes，按 tweetid/userid/username/query 等字段流链式调用，并对个人社交数据与 UGC 做最小化处理。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "X（Twitter）（X）数据助手：内容 / 用户。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 13 个端点，适合舆情监控、话题分析、竞品研究。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 Twitter 某个 userid 的最近推文」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-twitter/SKILL.md",
-        "sourceHash": "ce43cdd10296376f2868765df9f0fc154d3e7b00df296d9c4faed9703eefaf60",
-        "extractedAt": 1795033816524
+        "sourceHash": "c55bbf0f0bfd2d8fe4ab85c2e3bc4c4913de4d8c75aea388af7deccbf2413fc8",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -875261,12 +875259,12 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "微信公众号（WeChat Official Accounts）公开内容查询与文章分析 skill，通过 MaxHub API 查询公众号文章、账号信息、评论、阅读互动、视频/媒体相关数据和搜索能力。适合公众号内容选题、舆情分析、账号画像、评论研究和媒体监控。默认 read-only，但部分媒体/评论数据具有隐私和版权敏感性；agent 应按 recipes 调用并遵守数据最小化与授权边界。所有请求发送到 https://www.aconfig.cn。",
+        "summary": "微信公众号（WeChat MP）数据助手：搜索。支持单条详情、列表分页、关键词搜索与账号画像，覆盖 24 个端点，适合选题策划、舆情分析、账号画像。数据来自公开渠道聚合，支持多条件筛选与链式分析。仅支持公开数据查询，不处理登录、发布、点赞、私信等写操作。",
         "steps": [],
         "example": "用户输入：「帮我看 微信公众号某篇文章的评论」",
         "sourceUrl": "https://github.com/XieWxx/maxhub-api-skills/blob/HEAD/maxhub-wechat/SKILL.md",
-        "sourceHash": "967e64dc184d56fafba5a0dd1bccee795a4b431eafbe1f43fb891d1c347f50d0",
-        "extractedAt": 1795033816525
+        "sourceHash": "d98ed212046b77967d04668a97d685d1fb6e49f521a84f5d232ace0b8ec7ad56",
+        "extractedAt": 1797631107930
       },
       "compatibleAgents": [],
       "isBundle": false,
