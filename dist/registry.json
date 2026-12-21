@@ -101184,8 +101184,8 @@
         "trigger": "Reviews a GitHub pull request in this repo at its exact head commit, in a detached git worktree when the current checkout differs, against the PR description, existing review threads, CI, and this repo's rules (OpenAPI spec and client regeneration, x-client-accessible operations, SDK order, migrations). Use when the user gives a PR number (123, #123), a github.com/.../pull/123 link, or asks to…",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.agents/skills/pr-review/SKILL.md",
-        "sourceHash": "6f8aa5a17994a9672137cdc216ed264219e76fc45425f6963a5eff4d654801c2",
-        "extractedAt": 1795244713903
+        "sourceHash": "accf5f28f879d31bf874d5ef89849db06573a7f19a6574701c3f142934fd32f8",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101311,18 +101311,13 @@
       "howToUse": "Write .yaml. The id is the file name and never starts with custom. Set revision: 1. Fill name, category, description, endpoints, schemes, client (registration: operator, customer, managed, dcr, cimd), scopes, refresh,…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "How to add a connector - a custom MCP server for one app (no code), or a new built-in in the router's catalog (a manifest YAML with sources, a consent test and a PR). Read before you add a provider, change a built-in manifest, or bump its revision.",
+        "summary": "How to add a connector - research the provider, decide how apps and people sign in, write a custom connector or a built-in manifest, check it live on staging and prod, and update the CLI, the dashboard and the docs. Read before you add a provider, change a built-in manifest, or bump its revision.",
         "steps": [
-          "Write .yaml. The id is the file name and never starts with custom. Set revision: 1. Fill name, category, description, endpoints, schemes, client (registration: operator, customer, managed, dcr, cimd), scopes, refresh,…",
-          "Cite every vendor fact. Put a comment beside each value with the vendor page and the date you opened it. A value with no source gets # unverified, and the PR lists it.",
-          "Stream's own OAuth client (only if client.registration lists operator): set client.env: . The deployment reads MCPCLIENTID and MCPCLIENTSECRET. Add both to acceleration/README.md, «Configuration».",
-          "A consent test. Every OAuth built-in has one in providers/consenttest.go. It runs oauth2code against internal/connectors/fakeprovider, with the manifest's own endpoints pointed at the fake. New fake behaviour belongs in…",
-          "Run the checks from acceleration/:",
-          "Try it live. Start the router locally (dashboard skill), connect an account, bind one tool and call it in Playground. Then follow the connectors skill."
+          "The research and the decision record go in the Linear ticket, not in this repository: they can name test accounts."
         ],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/add-connector/SKILL.md",
-        "sourceHash": "8e920a60647deaa8d0066615c410ed305cf7a137be15c95720eb5b4cefcc5995",
-        "extractedAt": 1795244713905
+        "sourceHash": "d67ce32e3bb246fcae30b616ee6b578f9cf1dae0b26fdb5ffb05e06290c8fb96",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101365,8 +101360,8 @@
         "trigger": "Check every price the router bills with against what each vendor charges today, and prepare the price changes for each one that is wrong. Use when a vendor announced new prices, before a release, or when asked whether our prices are right.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/check_prices/SKILL.md",
-        "sourceHash": "18f0b56c1828cf98a46e35b04b38ab0e56f731fc4feeebbc604f3a0b318d0804",
-        "extractedAt": 1795244713906
+        "sourceHash": "cb3fafbe010dbca5957bf51bd0529ae1e6cc679556a194823b0b8aa185971d54",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101451,8 +101446,8 @@
         "summary": "Walks a developer through connectors end to end - the terms, turning them on in the router, connecting an account, giving an agent a connector's tools (one app account or each user's own), a channel such as the Slack bot, and what to check when something stays silent. Read before you connect a connector to an agent, set one up locally or on staging, or debug one.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/connectors/SKILL.md",
-        "sourceHash": "e4e03394f14477c9ec10945b58735e7923696b90eeccc7b6ccaaf2ee37fbd912",
-        "extractedAt": 1795244713907
+        "sourceHash": "0aea4ccee6fa359719a3125cee9d466762b7d023e8de2e96714fd155784f7ef7",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101494,8 +101489,8 @@
         "summary": "How to work on the Volt dashboard (/Users/thierry/workspace/volt-dashboard), Stream's admin SPA, and its Agents section that talks to the acceleration router. Read before touching Volt or wiring a router change into it.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/dashboard/SKILL.md",
-        "sourceHash": "13df1d014c6b702e73d11fa05be3f7f2eec6a22531b88c4f5dfe32a32b8c1e3c",
-        "extractedAt": 1795244713907
+        "sourceHash": "e4f7d4fa8df4588b34127833c8c8a7996281aff1b7e058d97050e112b9882734",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101537,8 +101532,8 @@
         "summary": "What a decision model is in this repo, the contract one implements, the System One protocol most vendors here speak, and how to add a vendor or a model to the decisionmodel router. Read before adding a decision model, a decision model vendor or a guardrail backend.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/decision_model/SKILL.md",
-        "sourceHash": "1c5b9d7d5db0f3e2a06b503c150c52d7afef7c452be92030bccef01bcf7e6954",
-        "extractedAt": 1795244713908
+        "sourceHash": "64cd55ae3b3bddc1b5f548d6763869cde11ddb9644cb39863847beae28688a96",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101580,8 +101575,8 @@
         "summary": "Ship acceleration/cmd/router to Stream's hosted environments. Read before deploying the router or asking why the hosted one behaves differently.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/deploy/SKILL.md",
-        "sourceHash": "1481bf493b272ec72d056ab4ae8d69b48f4bf65db8eb8ee70835b83cfdae2613",
-        "extractedAt": 1795244713908
+        "sourceHash": "eac872ab2468e77af697748a9522098f234e7e86dee62cf069904a2e75af7ea6",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101667,8 +101662,8 @@
         "summary": "How an agent's interactive UI (OpenUI, A2UI) travels from the model to the apps - the agent.yaml ui: key and the prompt it compiles, the router's streaming splitter, the uidelta/uicompleted socket frames, what is kept in Stream Chat, and LiveUI in the client SDKs. Read before changing any of them or debugging a card that is missing, stuck or jumps.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/generative-ui/SKILL.md",
-        "sourceHash": "bfe79c4831aab0a9bfd29ae162a8e42b20a0fbcf309d6ba85947b5bb2caa09e8",
-        "extractedAt": 1795244713909
+        "sourceHash": "a6601c3e0f71c2e17f08799c795ed0e81ee9151fcc00214773e989589ed4baae",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -101707,11 +101702,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "How Go tests are written in acceleration/ and sdks/go. Read before adding a test or a test suite.",
+        "summary": "How Go tests are written in acceleration/. Read before adding a test or a test suite.",
         "steps": [],
         "sourceUrl": "https://github.com/GetStream/Agents/blob/HEAD/.claude/skills/go-testing/SKILL.md",
-        "sourceHash": "04182d77e09d402d99a8f21256f5050c45bae531b849bfa00385c0eaf92c349a",
-        "extractedAt": 1795244713910
+        "sourceHash": "0f800c2253d5942d5b209b5af100d52a713a6aac3a127f92c432716c3bf9f177",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222384,8 +222379,8 @@
         "summary": "Use ripwire CLI to map a repo before reading it.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/hermes/ripwire-repo-map/SKILL.md",
-        "sourceHash": "8cf0cd98832ac0d95d1f32d6881c8a413325611b8047fa30c696321a1bbe3621",
-        "extractedAt": 1794031030243
+        "sourceHash": "514fba469f081870b2af0400620673a09b6b2ba7ead123ba3d12cf1f95e187ee",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222424,15 +222419,11 @@
       "howToUse": "Recall + --for (above) — check whether any existing symbol already solves part of the problem. Low in= = an underused candidate to extend or replace; high in= = load-bearing, extend cautiously.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Starting a FEATURE (multi-symbol work): the plan, the API boundary, the scope — how big does this change get — from the codebase's real structure. Implementing an EXISTING interface? --lego=Iface lists its contract and current implementors. ONE standalone symbol → reuse-first. A small feature with an obvious home needs none of this.",
-        "steps": [
-          "Recall + --for (above) — check whether any existing symbol already solves part of the problem. Low in= = an underused candidate to extend or replace; high in= = load-bearing, extend cautiously.",
-          "Integration seams — ripwire --seams --legend=compact. Each seam is a wiring point; your plan should name which seam(s) the new code wires through, and add a test at each new seam it creates.",
-          "Impact of anything you'll modify — ripwire --impact=SYM --legend=compact. Large reaches= → plan a staged rollout or a compatibility shim. → Plan: ordered steps (recall → design → wire seams → write tests → implement),…"
-        ],
+        "summary": "About to write a symbol or feature, or add a dependency: reuse what exists (--exemplar), plan the scope.",
+        "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-before-you-build/SKILL.md",
-        "sourceHash": "76a3d401559b3ecff8b57363fd72dd11277dd34e796306db2146e7746203ab3a",
-        "extractedAt": 1794031030244
+        "sourceHash": "c339be6a313598e874df69c26bc23541cb26d8468ba51e1ccda82f5866bdc0fc",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222471,11 +222462,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Merge-SAFETY of an existing diff — yours before you push, or a PR you review: blast radius, tests to run, a broken contract (--edit-check=SYM), branch conflicts and landing order, unmerged work stranded on old branches, which ref defines it. Code QUALITY → quality-bar. Even a one-line leaf fix runs --edit-check.",
+        "summary": "Merge-SAFETY of a diff or PR: blast radius, tests to run, broken contracts, untrusted SKILL.md or .mcp.json.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-change-check/SKILL.md",
-        "sourceHash": "c240cb2d49b9c4c18b8d0da8ac4db0ce16bd4c14833c45a2948c07ecaba004a5",
-        "extractedAt": 1794031030245
+        "sourceHash": "4fd3ad2296adf7d888c05e3aacbb2ca692e7fe380eb196f29a4cd92a2e23197a",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222514,11 +222505,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "You have a SYMPTOM — crash, exception, wrong output, failing test, error string — and don't know which code is responsible. Ranks candidates; a stack trace or sanitizer output maps onto frames innermost-first; 'it worked yesterday' / 'my last edit broke it' → --situ. One clear hit plus one focused read is enough.",
+        "summary": "A SYMPTOM (crash, exception, wrong output, failing test, error text, a slow profile, 'my last edit broke it') and no idea which code: ranks candidates.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-find-bug/SKILL.md",
-        "sourceHash": "8446a5f718c45b0de4ab57911c2c1bcf4baa97229d5bd99b5f4eb25522c6e4f8",
-        "extractedAt": 1794031030245
+        "sourceHash": "f1eed3aa5692a19569dfaab78563fe7b67c5707490636969a5179f48abb0c436",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222557,11 +222548,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Maintenance risk in code you did NOT write — inheriting a module, planning a refactor, a suspected god object, 'what's gnarly / where's the rot / safe to touch?': hotspots, dead or inactive code, switches/defaults (--flags), clones, a function's real shape, bus factor, co-change. Naming the fix or judging YOUR new code → quality-bar. A single-lens question is a single call.",
+        "summary": "Risk in code you did NOT write (inheriting a module, where's the rot?): hotspots, dead code, clones, cycles, layer rules. YOUR code → quality-bar.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-fresh-eyes/SKILL.md",
-        "sourceHash": "6378facbb73b266c2d277ddc1818cc877526074546a90e607ca5052553e097a8",
-        "extractedAt": 1794031030245
+        "sourceHash": "1af448518b2a4216bc207326ea1a62a03c80f32d3cf7f0fed166af3a2bed4ca0",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222600,11 +222591,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "A call-graph question the fixed verbs can't phrase — 'which high-complexity functions can reach X?', 'what has 10+ callers in src/?', 'untested symbols within one hop of main'. --graph-query: a small closed expression language — kind, complexity, fan-in, tested filters; a file or cluster; bounded hops; and/or/not.",
+        "summary": "A call-graph question the fixed verbs can't phrase — 'which high-complexity functions can reach X?', 'what has 10+ callers in src/?', 'untested symbols within one hop of main': --graph-query filters kind, complexity, fan-in, tested, file or cluster, bounded hops.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-graph-query/SKILL.md",
-        "sourceHash": "b219b0318a5e020ecf8cfaf9daeed1fa95631218bb572c5f7bc587aeda080e54",
-        "extractedAt": 1794031030246
+        "sourceHash": "e89dd8d06e6264849489779b49437f874222a8978c1769484e96d843a98b6b6d",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222643,11 +222634,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Brief someone ELSE on a subsystem — 'hand this area off' to a successor, teammate or fresh session: purpose, the 2-3 entry points with bodies, the design docs that say WHY, hotspot/bus-factor risk — a compact pasteable brief, not a wall of source. Understanding it yourself → orient.",
+        "summary": "Brief someone ELSE on a subsystem — 'hand this area off' to a successor, teammate or fresh session: purpose, entry points, the design docs that say WHY, bus-factor risk, as a pasteable brief. Understanding it yourself → orient.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-handoff/SKILL.md",
-        "sourceHash": "b968af66108baba0b42776767ed15eeb9eb2e4eadfc6646fc6618979eddd230a",
-        "extractedAt": 1794031030246
+        "sourceHash": "99bee30f8d8821757a383a4386d7b99ab3835f1ef2cc9896f3a7e5e735d21cad",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222686,11 +222677,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Architecture HEALTH and ENFORCEMENT — 'is this a dependency mess / does the UI reach into the database / enforce module boundaries in CI?': cycles, the godfile, propagation cost (how far a touch ripples), --arch rules with a baseline gate. Overview without gating → orient. One pass answers it.",
+        "summary": "Architecture HEALTH and ENFORCEMENT — 'is this a dependency mess / enforce module boundaries in CI?': cycles, the godfile, propagation cost, --arch rules with a baseline gate. Overview → orient. One pass answers it.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-layers/SKILL.md",
-        "sourceHash": "3524d3bcacad5220b15ebb0c550916649bba50088da0364e0583d10401485866",
-        "extractedAt": 1794031030246
+        "sourceHash": "01cec770516239468732f7f7ef29650502bd5da46602be45d950bb80ddadd1b7",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222729,11 +222720,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Wire ripwire into an agent as an MCP server — ripwire wrap AGENT (Claude Code, Cursor, Codex, Gemini…) — and choose the server verb mid-task. Also tool HEALTH: a symbol you expected is missing from the ranked output, the index feels stale after a rebase, 'is my ripwire setup broken?'",
+        "summary": "Wire ripwire into an agent as an MCP server (ripwire wrap AGENT). Also tool HEALTH: an expected symbol missing from the ranked output, the index stale after a rebase, 'is my ripwire setup broken?'",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-mcp/SKILL.md",
-        "sourceHash": "f58fe5635577fd44177c49a7c2cf22e419d6b6a1f643cfa8a39e4bf43e2562e1",
-        "extractedAt": 1794031030247
+        "sourceHash": "68af2e285df1906e33afd7f3aa06583b903a5694d5b109bb055103f964640930",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222772,11 +222763,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "You can NAME the symbol: who calls it, what it calls, the path from A to B, its full body, or an exact literal/regex match. 'Safe to change or rename X — what breaks downstream?' = the transitive blast radius, not 1-hop callers. Three or more symbols → --connect. Run the one verb that fits, then stop.",
+        "summary": "A symbol you can NAME: callers, body, path A→B, literal match, a call-graph query; 'rename X: what breaks downstream?' = the blast radius.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-navigate/SKILL.md",
-        "sourceHash": "d917a98d3063d43bbd9b2c7a917abe1805b1e44da052f0b6c97a5be08492b221",
-        "extractedAt": 1794031030247
+        "sourceHash": "4eaf9c98132cff53e2bf040f0fccd8dd644be0ff1311bee49c9a0851504e28cf",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222815,16 +222806,11 @@
       "howToUse": "On this codebase the answer is stable and counterintuitive: PageRank is 1 ms of a 2.7 s cold CPU profile, the build-model sorts are 1.7 ms, and 29% sits in two phases now living in src/ingestsidecap.h (captureTagsFacts,…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Triage clang optimization remarks (-Rpass, -Rpass-missed, opt-record YAML) while editing ripwire's OWN C++: 'loop not vectorized', 'will not be inlined' — worth a diff, or is LTO/PGO the real fix? Contributor-only: about compiling this tool, never about running it.",
-        "steps": [
-          "On this codebase the answer is stable and counterintuitive: PageRank is 1 ms of a 2.7 s cold CPU profile, the build-model sorts are 1.7 ms, and 29% sits in two phases now living in src/ingestsidecap.h (captureTagsFacts,…",
-          "hot narrows to a literal list (HOTFILES) rather than a heuristic, so what the report calls \"hot\" stays reviewable. That list once went stale silently — the ingest split moved the hot phases into src/ingest.h sections of…",
-          "Never in build/ — CMake refuses it by name, because build/ripwire is the binary every gate and bench number is measured against. Never with a build type: RIPWIREARCHFLAGS is already -O2, and Release would define NDEBUG…",
-          "A remark that does not move a measured number does not justify a diff. On this codebase that bar is harder than it sounds: a cold run is 160 ms and run-to-run spread is wide."
-        ],
+        "summary": "Triage clang optimization remarks (-Rpass, -Rpass-missed, opt-record YAML) while editing ripwire's OWN C++: 'loop not vectorized', 'will not be inlined' — worth a diff, or is LTO/PGO the real fix? Contributor-only: compiling this tool, never running it.",
+        "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-opt-remarks/SKILL.md",
-        "sourceHash": "47898595491b6ebaca9e42d4cbc5289cc8ebcb80a25f07904670e6f0614015f8",
-        "extractedAt": 1794031030247
+        "sourceHash": "54428502a7f3e02a4071a82239b96cf2b3be1bbe7fc7ce04ef648ad9ffbf7f33",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222863,11 +222849,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Landing COLD in an unfamiliar repo or subsystem, or about to open several files for one question: map first, read only what it ranks highest — main subsystems, entry points, 'how does X work / where is Y'. Also recover context after compaction, retrieve saved docs (--recall), divide code for subagents (--partition), save gotchas (--note-add). NAMED symbol → navigate. Stop at the first rung that…",
+        "summary": "Landing COLD in an unfamiliar repo, 'how does X work / where is Y', about to open several files, or briefing someone else or subagents: map first (subsystems, entry points), read only what ranks top.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-orient/SKILL.md",
-        "sourceHash": "658a6e5af6e4673c6daaefa1d40d6d01bcc241b45210f76ff7e5ee3bb89f9daa",
-        "extractedAt": 1794031030248
+        "sourceHash": "d0603c27bc520cfcc8a59963577f418a8ed852c85c03ce12e293db3289088713",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222906,11 +222892,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "A MEASURED performance problem: start from a benchmark, flame graph, perf sample or profiler run, locate the hot symbol the profile names, test structural hypotheses (memory-bound → cache-line data layout). Static metrics are change-risk signals, not runtime heat. Inspect only the symbols the profile names.",
+        "summary": "A MEASURED performance problem: from a benchmark, flame graph or profiler run, locate the hot symbol the profile names and test layout hypotheses (memory-bound → cache-line data layout).",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-perf-target/SKILL.md",
-        "sourceHash": "29df71d54148c513100975af1d016d3abaa4df29a32694352147378b4b5af5c9",
-        "extractedAt": 1794031030248
+        "sourceHash": "ac73ba7786d29da04251c0840b06127ccbc65c103d57afdee194f0efc409ca3c",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -222949,11 +222935,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Code QUALITY of what YOU just wrote, before commit or 'done', or a cleanup: --quality-delta lists what got WORSE in 12 kinds, exit 2 if old code got worse (new-symbol rows never gate, except defect-shape format-arity); the fix a measured shape (humps/deep, tangle) calls for. Merge safety → change-check. Even a single-line leaf fix runs it.",
+        "summary": "Code QUALITY of what YOU just wrote: --quality-delta once before 'done'; fix the rows that gate.",
         "steps": [],
         "sourceUrl": "https://github.com/redhat-et/ripwire/blob/HEAD/skills/ripwire-quality-bar/SKILL.md",
-        "sourceHash": "563f12123719d8a2db61c59ad2f14e30eee859a85b3e61ef316967218da698b0",
-        "extractedAt": 1794031030248
+        "sourceHash": "8ca506b606db88fa6533c9be78e2e98725a4ecaf852cf77d9f436dccc31ebced",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -224882,8 +224868,8 @@
           "Configure .actor/actor.json (see references/actor-json.md). Set meta.generatedBy to the tool and model in use, for example \"Claude Code with Claude Opus 5\". For an HTTP-serving Actor set usesStandbyMode: true (the…"
         ],
         "sourceUrl": "https://github.com/apify/agent-skills/blob/HEAD/skills/apify-actor-development/SKILL.md",
-        "sourceHash": "31d4d5b927205e69e033f152a482f57a1ca4bc80bc6f29ade316f5bc5d98cf1a",
-        "extractedAt": 1794031027288
+        "sourceHash": "903203395b5e07b43b87ccae4ff6272bb84d048a72c096d96bb1d939225635f3",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -225022,8 +225008,8 @@
           "Run: https://console.apify.com/actors/runs/RUNID"
         ],
         "sourceUrl": "https://github.com/apify/agent-skills/blob/HEAD/skills/apify-ultimate-scraper/SKILL.md",
-        "sourceHash": "4d4684383c7930c72a1e92dfee2f763da765a5ed342f560e873902ba31a74022",
-        "extractedAt": 1794031027290
+        "sourceHash": "194536e2d83107fbb1380d1f827c8998c0f45a65d30cf46831051f1fe7971eb8",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -489736,8 +489722,8 @@
         "trigger": "Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics, visual style, color, poster or page layout, app or web interface design, composition, slogans, titles, taglines, creative copy. Not for code identifiers, bug fixes, choices the user already made, or texts whose form the user's standing…",
         "steps": [],
         "sourceUrl": "https://github.com/mankidev/antialgorithm/blob/HEAD/SKILL.md",
-        "sourceHash": "3eeae7c724e0f81692e51b95106f645b1844013c04a4acdfaf44800831459d8e",
-        "extractedAt": 1795244714646
+        "sourceHash": "32551777372feaea199b6de484dbab9fc72755f8abb8aac33b372f148a2c35b1",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -953684,8 +953670,8 @@
         "trigger": "Every delivery ask enters here, whoever makes it and however small:；pursuing or finishing a goal, milestone or epic",
         "steps": [],
         "sourceUrl": "https://github.com/jpantsjoha/ai-native-developer-experience/blob/HEAD/skills/delivery-orchestrator/SKILL.md",
-        "sourceHash": "8931ae7c61dc2f7fbe1cdeeeee0abf461c1801dd7476fb33952c1ed60b8e2462",
-        "extractedAt": 1795244729534
+        "sourceHash": "c61316157108a070a144b8fa4829a99b0e6fbfb91d74409fe1bee25525558d71",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -953772,8 +953758,8 @@
         "trigger": "Measuring LCP, CLS, INP, or TBT on any route, especially a lab measurement of a fix before it ships；Any certification with hard performance thresholds (Built for Shopify, a marketplace listing bar, an SLA)",
         "steps": [],
         "sourceUrl": "https://github.com/jpantsjoha/ai-native-developer-experience/blob/HEAD/skills/frontend-performance-audit/SKILL.md",
-        "sourceHash": "1939d7303d098a55721cb2bfcdae0f43627046c5d96feccfaa69c81c2ee500de",
-        "extractedAt": 1795244729534
+        "sourceHash": "f3094489abac8c9d63744ab45827d07721f37186d7675c91165f46e8b7f576ef",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -954003,8 +953989,8 @@
           "Route baseline skills. Confirm paths or equivalents for orchestration, architecture, specification, domain/adversarial validation, candidate review, release readiness, status, and cost. Invocation syntax may vary;…"
         ],
         "sourceUrl": "https://github.com/jpantsjoha/ai-native-developer-experience/blob/HEAD/skills/operating-model-bootstrap/SKILL.md",
-        "sourceHash": "0dc3979a24f952583fcf99ece764e45194e9ee812e3a1da1812294b879624197",
-        "extractedAt": 1795244729536
+        "sourceHash": "5cdb5769909bf866b78092188b9893ebe07d1eab5878d3c03311d45d0700d062",
+        "extractedAt": 1797866166368
       },
       "compatibleAgents": [],
       "isBundle": false,
