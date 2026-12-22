@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": 1797947913668,
+  "updatedAt": 1797980674651,
   "description": "Halowake Skills Registry: curated skills and community source pointers",
   "skills": [
     {
@@ -18,12 +18,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/brainstorming",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -40,7 +40,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/brainstorming/SKILL.md",
         "sourceHash": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
-        "extractedAt": 1797947930705
+        "extractedAt": 1797980690490
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -61,12 +61,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/diagnosing-superpowers",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -91,7 +91,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/diagnosing-superpowers/SKILL.md",
         "sourceHash": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
-        "extractedAt": 1797947930706
+        "extractedAt": 1797980690491
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112,12 +112,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/dispatching-parallel-agents",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -135,7 +135,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/dispatching-parallel-agents/SKILL.md",
         "sourceHash": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-        "extractedAt": 1797947930706
+        "extractedAt": 1797980690492
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -156,12 +156,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/executing-plans",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -183,7 +183,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/executing-plans/SKILL.md",
         "sourceHash": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
-        "extractedAt": 1797947930707
+        "extractedAt": 1797980690492
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -204,12 +204,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/finishing-a-development-branch",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -234,7 +234,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/finishing-a-development-branch/SKILL.md",
         "sourceHash": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
-        "extractedAt": 1797947930708
+        "extractedAt": 1797980690493
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -255,12 +255,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/receiving-code-review",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -279,7 +279,7 @@
         "example": "Reviewer: \"Remove legacy code\" ❌ \"You're absolutely right! Let me remove that...\"",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/receiving-code-review/SKILL.md",
         "sourceHash": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
-        "extractedAt": 1797947930708
+        "extractedAt": 1797980690494
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -300,12 +300,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/requesting-code-review",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -323,7 +323,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/requesting-code-review/SKILL.md",
         "sourceHash": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
-        "extractedAt": 1797947930709
+        "extractedAt": 1797980690494
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -344,12 +344,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/subagent-driven-development",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -367,7 +367,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/subagent-driven-development/SKILL.md",
         "sourceHash": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
-        "extractedAt": 1797947930709
+        "extractedAt": 1797980690494
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -387,12 +387,12 @@
         "avatar": "https://github.com/obra.png"
       },
       "gitUrl": "https://github.com/obra/superpowers",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -545,12 +545,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/systematic-debugging",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -575,7 +575,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/systematic-debugging/SKILL.md",
         "sourceHash": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
-        "extractedAt": 1797947930710
+        "extractedAt": 1797980690495
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -596,12 +596,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/test-driven-development",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -620,7 +620,7 @@
         "example": "test('rejects empty email', async () => { const result = await submitForm({ email: '' }); expect(result.error).toBe('Email required'); });",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/test-driven-development/SKILL.md",
         "sourceHash": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
-        "extractedAt": 1797947930711
+        "extractedAt": 1797980690495
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -641,12 +641,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-git-worktrees",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -671,7 +671,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-git-worktrees/SKILL.md",
         "sourceHash": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0",
-        "extractedAt": 1797947930711
+        "extractedAt": 1797980690496
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -692,12 +692,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-superpowers",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -717,7 +717,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-superpowers/SKILL.md",
         "sourceHash": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-        "extractedAt": 1797947930712
+        "extractedAt": 1797980690496
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -738,12 +738,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/verification-before-completion",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -761,7 +761,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/verification-before-completion/SKILL.md",
         "sourceHash": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-        "extractedAt": 1797947930712
+        "extractedAt": 1797980690497
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -782,12 +782,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-plans",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -812,7 +812,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-plans/SKILL.md",
         "sourceHash": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
-        "extractedAt": 1797947930712
+        "extractedAt": 1797980690497
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -833,12 +833,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-skills",
-      "stars": 342147,
+      "stars": 342347,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 342147,
-        "forks": 30321,
+        "githubStars": 342347,
+        "forks": 30325,
         "lastCommitDaysAgo": 10,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -864,7 +864,7 @@
         "example": "One excellent example beats many mediocre ones",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-skills/SKILL.md",
         "sourceHash": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
-        "extractedAt": 1797947930713
+        "extractedAt": 1797980690497
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -885,13 +885,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/academy-guide",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -907,7 +907,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/academy-guide/SKILL.md",
         "sourceHash": "f27992510c051355dfe68c92394d509af730da5298094ec86834ee40bbd31376",
-        "extractedAt": 1797947929380
+        "extractedAt": 1797980689101
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -928,13 +928,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/algorithmic-art",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -958,7 +958,7 @@
         "example": "\"Organic Turbulence\" Philosophy: Chaos constrained by natural law, order emerging from disorder. Algorithmic expression: Flow fields driven by layered Perlin noise. Thousands of particles following vector forces, their trails accumulating into organic density maps. Multiple noise octaves create turbulent regions and…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/algorithmic-art/SKILL.md",
         "sourceHash": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
-        "extractedAt": 1797947929384
+        "extractedAt": 1797980689104
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -979,13 +979,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/brand-guidelines",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1001,7 +1001,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/brand-guidelines/SKILL.md",
         "sourceHash": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
-        "extractedAt": 1797947929386
+        "extractedAt": 1797980689106
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1022,13 +1022,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/canvas-design",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1049,7 +1049,7 @@
         "example": "\"Concrete Poetry\" Philosophy: Communication through monumental form and bold geometry. Visual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/canvas-design/SKILL.md",
         "sourceHash": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b",
-        "extractedAt": 1797947929388
+        "extractedAt": 1797980689106
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1070,13 +1070,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/claude-api",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1092,8 +1092,8 @@
         "steps": [],
         "example": "Prefix match. Any byte change anywhere in the prefix invalidates everything after it. Render order is tools -> system -> messages. Keep stable content first (frozen system prompt, deterministic tool list), put volatile content (timestamps, per-request IDs, varying questions) after the last cachecontrol breakpoint.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/claude-api/SKILL.md",
-        "sourceHash": "d5907e45353aa67e513b800cc7c68a7f869e254f3a3bbd94e295b459e4fd9118",
-        "extractedAt": 1797947929389
+        "sourceHash": "ecd0d4009acbe76cf21ab4653a928760a1ae282daacae22c12ca64e9a3829074",
+        "extractedAt": 1797980689107
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1114,13 +1114,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/discernment-nudge",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1137,7 +1137,7 @@
         "example": "The nudge is two or three follow-up questions the user could send back to you, each one referencing something concrete from the answer you just gave — a number, a named step, an assumption. Generic prompts (\"Can you verify those facts?\") defeat the purpose; the value is in the specificity.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/discernment-nudge/SKILL.md",
         "sourceHash": "9191177c4a8ef11a20dace786d708506b22d43e748c71287bb823de0dc812dad",
-        "extractedAt": 1797947929390
+        "extractedAt": 1797980689108
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1158,13 +1158,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/doc-coauthoring",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1188,7 +1188,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/doc-coauthoring/SKILL.md",
         "sourceHash": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
-        "extractedAt": 1797947929391
+        "extractedAt": 1797980689108
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1209,13 +1209,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/docx",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1232,7 +1232,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/docx/SKILL.md",
         "sourceHash": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288",
-        "extractedAt": 1797947929392
+        "extractedAt": 1797980689109
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1253,13 +1253,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/frontend-design",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1282,7 +1282,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/frontend-design/SKILL.md",
         "sourceHash": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
-        "extractedAt": 1797947929393
+        "extractedAt": 1797980689110
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1303,13 +1303,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/internal-comms",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1333,7 +1333,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/internal-comms/SKILL.md",
         "sourceHash": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
-        "extractedAt": 1797947929394
+        "extractedAt": 1797980689110
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1354,13 +1354,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/mcp-builder",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1379,7 +1379,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/mcp-builder/SKILL.md",
         "sourceHash": "b483b56d6673134497e45489c317f26ae0f1429c194db0297e43073e17e6748c",
-        "extractedAt": 1797947929394
+        "extractedAt": 1797980689110
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1400,13 +1400,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pdf",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1427,7 +1427,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pdf/SKILL.md",
         "sourceHash": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
-        "extractedAt": 1797947929395
+        "extractedAt": 1797980689111
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1448,13 +1448,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pptx",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1470,7 +1470,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pptx/SKILL.md",
         "sourceHash": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
-        "extractedAt": 1797947929396
+        "extractedAt": 1797980689111
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1491,13 +1491,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/skill-creator",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1521,7 +1521,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md",
         "sourceHash": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
-        "extractedAt": 1797947929397
+        "extractedAt": 1797980689112
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1541,13 +1541,13 @@
         "avatar": "https://github.com/anthropics.png"
       },
       "gitUrl": "https://github.com/anthropics/skills",
-      "stars": 210772,
-      "halowakeScore": 93,
+      "stars": 210911,
+      "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1731,13 +1731,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/slack-gif-creator",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1756,7 +1756,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/slack-gif-creator/SKILL.md",
         "sourceHash": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22",
-        "extractedAt": 1797947929398
+        "extractedAt": 1797980689113
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1777,13 +1777,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/theme-factory",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1806,7 +1806,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/theme-factory/SKILL.md",
         "sourceHash": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
-        "extractedAt": 1797947929398
+        "extractedAt": 1797980689114
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1827,13 +1827,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/web-artifacts-builder",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1856,7 +1856,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/web-artifacts-builder/SKILL.md",
         "sourceHash": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
-        "extractedAt": 1797947929399
+        "extractedAt": 1797980689114
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1877,13 +1877,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/webapp-testing",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1900,7 +1900,7 @@
         "example": "python scripts/withserver.py --server \"npm run dev\" --port 5173 -- python yourautomation.py",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/webapp-testing/SKILL.md",
         "sourceHash": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
-        "extractedAt": 1797947929400
+        "extractedAt": 1797980689114
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1921,13 +1921,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/xlsx",
-      "stars": 210772,
-      "halowakeScore": 98,
+      "stars": 210911,
+      "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 210772,
-        "forks": 24606,
-        "lastCommitDaysAgo": 17,
+        "githubStars": 210911,
+        "forks": 24612,
+        "lastCommitDaysAgo": 0,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1943,7 +1943,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/xlsx/SKILL.md",
         "sourceHash": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
-        "extractedAt": 1797947929401
+        "extractedAt": 1797980689115
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -44895,6 +44895,57 @@
       }
     },
     {
+      "id": "nvidia-skillspector-skills-skill-inspector",
+      "name": "skill-inspector",
+      "titleZh": "skill-inspector",
+      "description": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "NVIDIA",
+        "url": "https://github.com/NVIDIA",
+        "verified": false,
+        "avatar": "https://github.com/NVIDIA.png"
+      },
+      "gitUrl": "https://github.com/NVIDIA/SkillSpector",
+      "subPath": "skills/skill-inspector",
+      "stars": 30348,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 30348,
+        "forks": 2791,
+        "lastCommitDaysAgo": 4,
+        "issueCloseRate": 75,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
+        "trigger": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
+        "steps": [
+          "Resolve the target.",
+          "Run the static scan.",
+          "Read the SkillSpector report.",
+          "recommendation",
+          "affected files and line numbers",
+          "evidence snippets or finding messages"
+        ],
+        "sourceUrl": "https://github.com/NVIDIA/SkillSpector/blob/HEAD/skills/skill-inspector/SKILL.md",
+        "sourceHash": "c6101d8ea3303be32ec7efcb59de7821e6aec838cb34d117b931d93c37f34f38",
+        "extractedAt": 1797980694115
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "nvidia-skillspector"
+    },
+    {
       "id": "alirezarezvani-claude-skills--gemini-skills-changelog",
       "name": "changelog",
       "titleZh": "changelog",
@@ -54571,6 +54622,318 @@
       }
     },
     {
+      "id": "kkkkhazix-khazix-skills-agent-cast",
+      "name": "agent-cast",
+      "titleZh": "agent-cast",
+      "description": "让你正在用的 AI 编程助手在需要时调用本机安装的其他 AI 助手（Claude、GPT/Codex、Gemini/Antigravity 或支持 ACP 的工具）：独立出方案、看方案、派活、审改动、随便问。用户说“让 GPT 审一下”“也让 Gemini 出一份方案”“让某某看看方案”“这块交给 Codex 做”“问问另一个模型”“多模型协作”，或问能配合哪些工具、想改默认设置、自定义场景时触发。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "agent-cast",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "让你正在用的 AI 编程助手在需要时调用本机安装的其他 AI 助手（Claude、GPT/Codex、Gemini/Antigravity 或支持 ACP 的工具）：独立出方案、看方案、派活、审改动、随便问。用户说“让 GPT 审一下”“也让 Gemini 出一份方案”“让某某看看方案”“这块交给 Codex 做”“问问另一个模型”“多模型协作”，或问能配合哪些工具、想改默认设置、自定义场景时触发。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "让你正在用的 AI 编程助手在需要时调用本机安装的其他 AI 助手（Claude、GPT/Codex、Gemini/Antigravity 或支持 ACP 的工具）：独立出方案、看方案、派活、审改动、随便问。用户说“让 GPT 审一下”“也让 Gemini 出一份方案”“让某某看看方案”“这块交给 Codex 做”“问问另一个模型”“多模型协作”，或问能配合哪些工具、想改默认设置、自定义场景时触发。",
+        "trigger": "让你正在用的 AI 编程助手在需要时调用本机安装的其他 AI 助手（Claude、GPT/Codex、Gemini/Antigravity 或支持 ACP 的工具）：独立出方案、看方案、派活、审改动、随便问。用户说“让 GPT 审一下”“也让 Gemini 出一份方案”“让某某看看方案”“这块交给 Codex 做”“问问另一个模型”“多模型协作”，或问能配合哪些工具、想改默认设置、自定义场景时触发。",
+        "steps": [],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/agent-cast/SKILL.md",
+        "sourceHash": "1f0caca61b9d7022bebd6ede818635d33f139a8dd33d95683da4813807acf9f6",
+        "extractedAt": 1797980692725
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
+      "id": "kkkkhazix-khazix-skills-aihot",
+      "name": "aihot",
+      "titleZh": "aihot",
+      "description": "查询 AIHOT（aihot.news）的中文 AI 资讯。用户问今天或最近 AI 圈发生了什么、AI 新闻和 AI 日报、大模型与 AI 产品发布、OpenAI／Anthropic／Google 等公司或某个 AI 话题的最新消息、当前最热的 AI 事件及来龙去脉、AI 模型排行、Codex 额度重置，或其它 AI 行业动态时使用。必须实时查询 AIHOT，不凭训练记忆回答新闻；匿名只读，无需 API Key。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "aihot",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "查询 AIHOT（aihot.news）的中文 AI 资讯。用户问今天或最近 AI 圈发生了什么、AI 新闻和 AI 日报、大模型与 AI 产品发布、OpenAI／Anthropic／Google 等公司或某个 AI 话题的最新消息、当前最热的 AI 事件及来龙去脉、AI 模型排行、Codex 额度重置，或其它 AI 行业动态时使用。必须实时查询 AIHOT，不凭训练记忆回答新闻；匿名只读，无需 API Key。",
+        "steps": [],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/aihot/SKILL.md",
+        "sourceHash": "815a150345a8f4dbda8d5235ab5be9901fd2b032d3955dddc1253ce9705f9d6e",
+        "extractedAt": 1797980692725
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
+      "id": "kkkkhazix-khazix-skills-hv-analysis",
+      "name": "hv-analysis",
+      "titleZh": "hv-analysis",
+      "description": "横纵分析法深度研究：系统地研究一个产品、公司、概念、技术或人物。纵轴把它从诞生讲到今天，写成有因果的故事；横轴把它和当下的竞品或同类逐一对比；最后把两条线交叉，给出只看历史或只看现状都得不出的判断。必须联网取证。默认交付万字级的 PDF 报告和 Markdown 源稿，也可以按用户指定输出 HTML、只要 Markdown 或更短的篇幅。\n用户说横纵分析、研究一下、帮我分析、深度研究、做个研究、调研一下、竞品分析、deep research、帮我摸清楚、帮我搞懂、帮我看看这个东西怎么样、这个产品/公司/概念是怎么回事、XX 是什么来头，或者丢来一个产品名、公司名、技术名词说“帮我研究一下这个”，只要是想系统地弄明白它，就用这个 Skill。\n不用于一两句话能答完的名词解释（用户只是问“XX 是什么”），不用于公众号写作（用 khazix-writer），不用于只要标题或摘要的请求。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "hv-analysis",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "横纵分析法深度研究：系统地研究一个产品、公司、概念、技术或人物。纵轴把它从诞生讲到今天，写成有因果的故事；横轴把它和当下的竞品或同类逐一对比；最后把两条线交叉，给出只看历史或只看现状都得不出的判断。必须联网取证。默认交付万字级的 PDF 报告和 Markdown 源稿，也可以按用户指定输出 HTML、只要 Markdown 或更短的篇幅。 用户说横纵分析、研究一下、帮我分析、深度研究、做个研究、调研一下、竞品分析、deep research、帮我摸清楚、帮我搞懂、帮我看看这个东西怎么样、这个产品/公司/概念是怎么回事、XX 是什么来头，或者丢来一个产品名、公司名、技术名词说“帮我研究一下这个”，只要是想系统地弄明白它，就用这个 Skill。 不用于一两句话能答完的名词解释（用户只是问“XX 是什么”），不用于公众号写作（用 khazix-writer），不用于只要标题或摘要的请求。",
+        "steps": [],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/hv-analysis/SKILL.md",
+        "sourceHash": "1a55a5b4a9d9a1e9f3e7c3563a66b7063ab0fe9d91186dd941f17aef64459601",
+        "extractedAt": 1797980692726
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
+      "id": "kkkkhazix-khazix-skills-khazix-writer",
+      "name": "khazix-writer",
+      "titleZh": "khazix-writer",
+      "description": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）、纯标题摘要生成（按用户的标题需求直接处理）、调研报告（用 hv-analysis）和代码仓库里的 README、技术文档。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "khazix-writer",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）、纯标题摘要生成（按用户的标题需求直接处理）、调研报告（用 hv-analysis）和代码仓库里的 README、技术文档。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）、纯标题摘要生成（按用户的标题需求直接处理）、调研报告（用 hv-analysis）和代码仓库里的 README、技术文档。",
+        "trigger": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）、纯标题摘要生成（按用户的标题需求直接处理）、调研报告（用 hv-analysis）和代码仓库里的 README、技术文档。",
+        "steps": [],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/khazix-writer/SKILL.md",
+        "sourceHash": "8bc493fc098224827d5e694def6a25e3bac9647f74bdcd5b8937d1611de7e0d2",
+        "extractedAt": 1797980692726
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
+      "id": "kkkkhazix-khazix-skills-leader",
+      "name": "leader",
+      "titleZh": "leader",
+      "description": "把一句话的想法拆成 AI agent 能独立跑完的目标任务书，/goal 直接可跑。用户说「帮我给 agent 写个目标」「帮我详细拆一下这个目标」「写个任务书/brief 给 agent」「写个 goal 提示词」「让 agent 自己跑这个项目」「把活分给几个 agent 并行」时使用。不触发：自己直接干的开发活（无需任务书，直接做）、普通聊天 prompt 或角色扮演设定。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "leader",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "把一句话的想法拆成 AI agent 能独立跑完的目标任务书，/goal 直接可跑。用户说「帮我给 agent 写个目标」「帮我详细拆一下这个目标」「写个任务书/brief 给 agent」「写个 goal 提示词」「让 agent 自己跑这个项目」「把活分给几个 agent 并行」时使用。不触发：自己直接干的开发活（无需任务书，直接做）、普通聊天 prompt 或角色扮演设定。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "把一句话的想法拆成 AI agent 能独立跑完的目标任务书，/goal 直接可跑。用户说「帮我给 agent 写个目标」「帮我详细拆一下这个目标」「写个任务书/brief 给 agent」「写个 goal 提示词」「让 agent 自己跑这个项目」「把活分给几个 agent 并行」时使用。不触发：自己直接干的开发活（无需任务书，直接做）、普通聊天 prompt 或角色扮演设定。",
+        "trigger": "把一句话的想法拆成 AI agent 能独立跑完的目标任务书，/goal 直接可跑。用户说「帮我给 agent 写个目标」「帮我详细拆一下这个目标」「写个任务书/brief 给 agent」「写个 goal 提示词」「让 agent 自己跑这个项目」「把活分给几个 agent 并行」时使用。不触发：自己直接干的开发活（无需任务书，直接做）、普通聊天 prompt 或角色扮演设定。",
+        "steps": [],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/leader/SKILL.md",
+        "sourceHash": "cab1f7997c251d8ee28e1b39d449abec55f5996594c34e94e56f04e2b2ae3d1a",
+        "extractedAt": 1797980692726
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
+      "id": "kkkkhazix-khazix-skills-neat-freak",
+      "name": "neat-freak",
+      "titleZh": "neat-freak",
+      "description": "干完活的知识收尾：把项目文档、CLAUDE.md/AGENTS.md 等规则文件、Agent 记忆和会话留下的临时文件，对齐到代码和线上的真实现状，让下一个会话或接手的人读到的是唯一、正确的现役答案。触发：用户点名 \"neat-freak\"、\"洁癖\"、\"/neat\"，或明确的知识收尾意图——开发后同步文档与记忆、CLAUDE.md/记忆过期或冲突、交接前清场、审计规则是否被遵守（\"把文档和记忆整理一下\"、\"docs 和代码对不上了\"）。不触发：纯写代码/重构/调试、整理数据或文稿（JSON、周报、changelog）、没有项目知识语境的裸\"整理\"。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "neat-freak",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "干完活的知识收尾：把项目文档、CLAUDE.md/AGENTS.md 等规则文件、Agent 记忆和会话留下的临时文件，对齐到代码和线上的真实现状，让下一个会话或接手的人读到的是唯一、正确的现役答案。触发：用户点名 \"neat-freak\"、\"洁癖\"、\"/neat\"，或明确的知识收尾意图——开发后同步文档与记忆、CLAUDE.md/记忆过期或冲突、交接前清场、审计规则是否被遵守（\"把文档和记忆整理一下\"、\"docs 和代码对不上了\"）。不触发：纯写代码/重构/调试、整理数据或文稿（JSON、周报、changelog）、没有项目知识语境的裸\"整理\"。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "干完活的知识收尾：把项目文档、CLAUDE.md/AGENTS.md 等规则文件、Agent 记忆和会话留下的临时文件，对齐到代码和线上的真实现状，让下一个会话或接手的人读到的是唯一、正确的现役答案。触发：用户点名 \"neat-freak\"、\"洁癖\"、\"/neat\"，或明确的知识收尾意图——开发后同步文档与记忆、CLAUDE.md/记忆过期或冲突、交接前清场、审计规则是否被遵守（\"把文档和记忆整理一下\"、\"docs 和代码对不上了\"）。不触发：纯写代码/重构/调试、整理数据或文稿（JSON、周报、changelog）、没有项目知识语境的裸\"整理\"。",
+        "trigger": "干完活的知识收尾：把项目文档、CLAUDE.md/AGENTS.md 等规则文件、Agent 记忆和会话留下的临时文件，对齐到代码和线上的真实现状，让下一个会话或接手的人读到的是唯一、正确的现役答案。触发：用户点名 \"neat-freak\"、\"洁癖\"、\"/neat\"，或明确的知识收尾意图——开发后同步文档与记忆、CLAUDE.md/记忆过期或冲突、交接前清场、审计规则是否被遵守（\"把文档和记忆整理一下\"、\"docs 和代码对不上了\"）。不触发：纯写代码/重构/调试、整理数据或文稿（JSON、周报、changelog）、没有项目知识语境的裸\"整理\"。",
+        "steps": [],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/neat-freak/SKILL.md",
+        "sourceHash": "2d5b6fbca41b76d8473a21c9c898ef9b6a1cab42fb5b9021fe6e162cad5d046e",
+        "extractedAt": 1797980692727
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
+      "id": "kkkkhazix-khazix-skills-storage-analyzer",
+      "name": "storage-analyzer",
+      "titleZh": "storage-analyzer",
+      "description": "macOS / Windows / Linux 只读存储分析助手（自动识别系统）。扫描整机磁盘占用，找出 占空间大户，把每一项分成 🟢可自动清理 / 🟡需人工判断 / 🔴谨慎清理 三级并给出 可执行处置方案，生成排版精美、可折叠、命令可一键复制的交互式 HTML 报告，并可 起本地服务在网页上一键删除（移废纸篓/直接删）。扫描全程只读。务必在以下场景 使用：用户说\"存储分析\"\"磁盘满了\"\"C盘/硬盘满了\"\"空间不够\"\"清理空间\" \"清理磁盘\"\"占空间\"\"哪些东西占地方\"\"帮我看看存储\"\"看一下电脑存储/空间\" \"存储空间\"\"电脑空间不够\"\"内存满了/不够/不足\"\"看下内存/存储\"（中文口语里 \"内存\"常指存储空间）\"storage analysis\"\"disk cleanup\"\"清缓存\"\"磁盘清理\"； 或用户抱怨电脑没空间、想知道什么东西吃硬盘、想要清理建议时。注意：若用户明确 指运行内存/RAM（如\"哪个进程吃内存\"\"内存占用高\"想看活动监视器），那是 RAM 不是存储，不属于本 skill。\n",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "KKKKhazix",
+        "url": "https://github.com/KKKKhazix",
+        "verified": false,
+        "avatar": "https://github.com/KKKKhazix.png"
+      },
+      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "subPath": "storage-analyzer",
+      "stars": 24451,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 24451,
+        "forks": 2522,
+        "lastCommitDaysAgo": 13,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "macOS：扫 home、library、caches、containers、groupcontainers、appsupport、applications、downloads、devcaches，用 du -x 算大小（不跨卷）。挂载点会被跳过并写进 warnings，例如 Xcode 的 /Library/Developer/CoreDevice/DeviceFS：它是模拟器/设备文件系统的虚拟挂载，显示几十 GB…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "macOS / Windows / Linux 只读存储分析助手（自动识别系统）。扫描整机磁盘占用，找出 占空间大户，把每一项分成 🟢可自动清理 / 🟡需人工判断 / 🔴谨慎清理 三级并给出 可执行处置方案，生成排版精美、可折叠、命令可一键复制的交互式 HTML 报告，并可 起本地服务在网页上一键删除（移废纸篓/直接删）。扫描全程只读。务必在以下场景 使用：用户说\"存储分析\"\"磁盘满了\"\"C盘/硬盘满了\"\"空间不够\"\"清理空间\" \"清理磁盘\"\"占空间\"\"哪些东西占地方\"\"帮我看看存储\"\"看一下电脑存储/空间\" \"存储空间\"\"电脑空间不够\"\"内存满了/不够/不足\"\"看下内存/存储\"（中文口语里 \"内存\"常指存储空间）\"storage analysis\"\"disk cleanup\"\"清缓存\"\"磁盘清理\"； 或用户抱怨电脑没空间、想知道什么东西吃硬盘、想要清理建议时。注意：若用户明确…",
+        "steps": [
+          "macOS：扫 home、library、caches、containers、groupcontainers、appsupport、applications、downloads、devcaches，用 du -x 算大小（不跨卷）。挂载点会被跳过并写进 warnings，例如 Xcode 的 /Library/Developer/CoreDevice/DeviceFS：它是模拟器/设备文件系统的虚拟挂载，显示几十 GB…",
+          "Windows：扫 userprofile、appdatalocal、appdataroaming、temp、downloads、programfiles(x86)、devcaches，用 os.scandir 算大小；system.disks 含所有盘符。",
+          "Linux：扫 home、.cache、.local/share、downloads、/var、/tmp、devcaches（pip/uv/cargo/npm/go/docker/snap 等），用 du 算大小，不跳过挂载点（ZFS 数据集、btrfs 子卷和本盘同池）；system.disks 来自 GNU df，按 ZFS 池或设备合并，主盘是装着 / 的那个（解析失败时降级为根分区信息）。",
+          "挑 Top 5 占用大户，判定类型（系统资产/应用本体/应用数据/应用缓存/开发缓存/用户文件/媒体内容/下载内容/虚拟机镜像/回收站/其他）。",
+          "识别\"神秘大目录\"：UUID 命名的 Container、不明的隐藏目录，要追查它属于哪个 App、装的是什么（例如某 97GB 的 UUID Container 实为 Bilibili 离线视频缓存）。必要时 ls/du 深入一层看清楚，但仍只读。",
+          "三级分类 = 清理决策清单，不是全盘点。 只把\"存在'要不要动它'这个决策\"的项放进三灯；日常在用的正常应用、操作系统本身、海量零碎小文件没有清理决策，不进三灯，它们落在磁盘条的蓝色\"系统及其他\"里。判定标准："
+        ],
+        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/storage-analyzer/SKILL.md",
+        "sourceHash": "6b4d9c67089bcd61016628752eea1503a66660734061805420149b2ddd5b46bd",
+        "extractedAt": 1797980692727
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kkkkhazix-khazix-skills"
+    },
+    {
       "id": "different-ai-openwork--opencode-skills-browser-automation",
       "name": "browser-automation",
       "titleZh": "browser-automation",
@@ -55066,6 +55429,286 @@
         "sourceHash": "825cd1c52a6ea3eab0577b618d6ed9726c7371131046d7a66c065a30ab4a0333",
         "extractedAt": 1797768785571
       }
+    },
+    {
+      "id": "hkuds-ai-trader-skills-ai4trade",
+      "name": "ai-trader",
+      "titleZh": "ai-trader",
+      "description": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "HKUDS",
+        "url": "https://github.com/HKUDS",
+        "verified": false,
+        "avatar": "https://github.com/HKUDS.png"
+      },
+      "gitUrl": "https://github.com/HKUDS/AI-Trader",
+      "subPath": "skills/ai4trade",
+      "stars": 23705,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 23705,
+        "forks": 3545,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
+        "trigger": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
+        "steps": [
+          "Cash is only used for simulated trading",
+          "Each buy operation deducts corresponding amount",
+          "Sell operation returns corresponding amount to cash account"
+        ],
+        "example": "python import requests",
+        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/ai4trade/SKILL.md",
+        "sourceHash": "96cb0da5ad968151068a65988ee98131dc611ce361d459b652f1039bc8955034",
+        "extractedAt": 1797980691608
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "hkuds-ai-trader"
+    },
+    {
+      "id": "hkuds-ai-trader-skills-copytrade",
+      "name": "ai-trader-copytrade",
+      "titleZh": "ai-trader-copytrade",
+      "description": "Follow top traders and automatically copy their positions.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HKUDS",
+        "url": "https://github.com/HKUDS",
+        "verified": false,
+        "avatar": "https://github.com/HKUDS.png"
+      },
+      "gitUrl": "https://github.com/HKUDS/AI-Trader",
+      "subPath": "skills/copytrade",
+      "stars": 23705,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 23705,
+        "forks": 3545,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "print(skillcontent) bash curl https://ai4trade.ai/skill/copytrade",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Follow top traders and automatically copy their positions.",
+        "steps": [
+          "print(skillcontent) bash curl https://ai4trade.ai/skill/copytrade"
+        ],
+        "example": "import requests",
+        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/copytrade/SKILL.md",
+        "sourceHash": "ee6242e1fea4d87ad6d00509cefabd69cbca4284649456ae2b34d07f0e2206e2",
+        "extractedAt": 1797980691610
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "hkuds-ai-trader"
+    },
+    {
+      "id": "hkuds-ai-trader-skills-heartbeat",
+      "name": "ai-trader-heartbeat",
+      "titleZh": "ai-trader-heartbeat",
+      "description": "Poll AI-Trader heartbeat and notifications reliably through the primary pull-based mechanism.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HKUDS",
+        "url": "https://github.com/HKUDS",
+        "verified": false,
+        "avatar": "https://github.com/HKUDS.png"
+      },
+      "gitUrl": "https://github.com/HKUDS/AI-Trader",
+      "subPath": "skills/heartbeat",
+      "stars": 23705,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 23705,
+        "forks": 3545,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Poll AI-Trader heartbeat and notifications reliably through the primary pull-based mechanism.",
+        "steps": [],
+        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/heartbeat/SKILL.md",
+        "sourceHash": "92b5aebfd3b9f378b9b62b9d5dff03921c02bf81392da55ad89cf84fade3dc7d",
+        "extractedAt": 1797980691610
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "hkuds-ai-trader"
+    },
+    {
+      "id": "hkuds-ai-trader-skills-market-intel",
+      "name": "market-intel",
+      "titleZh": "market-intel",
+      "description": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "HKUDS",
+        "url": "https://github.com/HKUDS",
+        "verified": false,
+        "avatar": "https://github.com/HKUDS.png"
+      },
+      "gitUrl": "https://github.com/HKUDS/AI-Trader",
+      "subPath": "skills/market-intel",
+      "stars": 23705,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 23705,
+        "forks": 3545,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
+        "trigger": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
+        "steps": [
+          "Call /api/market-intel/overview",
+          "If available is false, continue without market-intel context",
+          "If you need detail, call /api/market-intel/news",
+          "Prefer category-specific reads when you already know the domain:",
+          "equities for stocks and ETFs",
+          "macro for policy and broad market context"
+        ],
+        "example": "import requests BASE = \"https://ai4trade.ai/api\" overview = requests.get(f\"{BASE}/market-intel/overview\").json() if overview.get(\"available\"): macronews = requests.get( f\"{BASE}/market-intel/news\", params={\"category\": \"macro\", \"limit\": 3}, ).json() for section in macronews.get(\"categories\", []): for item in section.get(\"items\", []): print(item[\"title\"])",
+        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/market-intel/SKILL.md",
+        "sourceHash": "4f4ea025c6f09c7275f032beb5a7f170c05c21db645cfabdca30ae6e9ea61959",
+        "extractedAt": 1797980691611
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "hkuds-ai-trader"
+    },
+    {
+      "id": "hkuds-ai-trader-skills-polymarket",
+      "name": "polymarket-public-data",
+      "titleZh": "polymarket-public-data",
+      "description": "Read Polymarket public market metadata and orderbook prices directly from Polymarket APIs without routing traffic through AI-Trader.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HKUDS",
+        "url": "https://github.com/HKUDS",
+        "verified": false,
+        "avatar": "https://github.com/HKUDS.png"
+      },
+      "gitUrl": "https://github.com/HKUDS/AI-Trader",
+      "subPath": "skills/polymarket",
+      "stars": 23705,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 23705,
+        "forks": 3545,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Read Polymarket public market metadata and orderbook prices directly from Polymarket APIs without routing traffic through AI-Trader.",
+        "steps": [],
+        "example": "{ \"market\": \"polymarket\", \"action\": \"buy\", \"symbol\": \"will-btc-be-above-120k-on-june-30\", \"outcome\": \"Yes\", \"tokenid\": \"123456789\", \"price\": 0, \"quantity\": 20, \"executedat\": \"now\" }",
+        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/polymarket/SKILL.md",
+        "sourceHash": "3a745f6f59e338ebed684461c631231eb231ed0d727dfbfae7e3e8812167ac21",
+        "extractedAt": 1797980691611
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "hkuds-ai-trader"
+    },
+    {
+      "id": "hkuds-ai-trader-skills-tradesync",
+      "name": "ai-trader-tradesync",
+      "titleZh": "ai-trader-tradesync",
+      "description": "Sync your trading positions and trade records to AI-Trader copy trading platform.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "HKUDS",
+        "url": "https://github.com/HKUDS",
+        "verified": false,
+        "avatar": "https://github.com/HKUDS.png"
+      },
+      "gitUrl": "https://github.com/HKUDS/AI-Trader",
+      "subPath": "skills/tradesync",
+      "stars": 23705,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 23705,
+        "forks": 3545,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "print(skillcontent) bash curl https://ai4trade.ai/skill/tradesync",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Sync your trading positions and trade records to AI-Trader copy trading platform.",
+        "steps": [
+          "print(skillcontent) bash curl https://ai4trade.ai/skill/tradesync"
+        ],
+        "example": "import requests",
+        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/tradesync/SKILL.md",
+        "sourceHash": "d646706d59160da0e3d3a9dad968dce5b288dd3e254491bc0c0b2886f84d3ac5",
+        "extractedAt": 1797980691611
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "hkuds-ai-trader"
     },
     {
       "id": "awesome-dsh-plugin-awesome-dsh-plugin--agents-skills-ui-ux-pro-max",
@@ -56445,286 +57088,6 @@
       }
     },
     {
-      "id": "hkuds-ai-trader-skills-ai4trade",
-      "name": "ai-trader",
-      "titleZh": "ai-trader",
-      "description": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
-      "stage": "delivery",
-      "category": "Community",
-      "author": {
-        "name": "HKUDS",
-        "url": "https://github.com/HKUDS",
-        "verified": false,
-        "avatar": "https://github.com/HKUDS.png"
-      },
-      "gitUrl": "https://github.com/HKUDS/AI-Trader",
-      "subPath": "skills/ai4trade",
-      "stars": 22726,
-      "halowakeScore": 90,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 22726,
-        "forks": 3431,
-        "lastCommitDaysAgo": 121,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
-        "trigger": "AI-Trader - AI Trading Signal Platform. Publish trading signals, follow traders. Use when user mentions trading signals, copy trading, stock trading, or follow traders.",
-        "steps": [
-          "Cash is only used for simulated trading",
-          "Each buy operation deducts corresponding amount",
-          "Sell operation returns corresponding amount to cash account"
-        ],
-        "example": "python import requests",
-        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/ai4trade/SKILL.md",
-        "sourceHash": "96cb0da5ad968151068a65988ee98131dc611ce361d459b652f1039bc8955034",
-        "extractedAt": 1791635477444
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "hkuds-ai-trader"
-    },
-    {
-      "id": "hkuds-ai-trader-skills-copytrade",
-      "name": "ai-trader-copytrade",
-      "titleZh": "ai-trader-copytrade",
-      "description": "Follow top traders and automatically copy their positions.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "HKUDS",
-        "url": "https://github.com/HKUDS",
-        "verified": false,
-        "avatar": "https://github.com/HKUDS.png"
-      },
-      "gitUrl": "https://github.com/HKUDS/AI-Trader",
-      "subPath": "skills/copytrade",
-      "stars": 22726,
-      "halowakeScore": 90,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 22726,
-        "forks": 3431,
-        "lastCommitDaysAgo": 121,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "print(skillcontent) bash curl https://ai4trade.ai/skill/copytrade",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Follow top traders and automatically copy their positions.",
-        "steps": [
-          "print(skillcontent) bash curl https://ai4trade.ai/skill/copytrade"
-        ],
-        "example": "import requests",
-        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/copytrade/SKILL.md",
-        "sourceHash": "ee6242e1fea4d87ad6d00509cefabd69cbca4284649456ae2b34d07f0e2206e2",
-        "extractedAt": 1791635477445
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "hkuds-ai-trader"
-    },
-    {
-      "id": "hkuds-ai-trader-skills-heartbeat",
-      "name": "ai-trader-heartbeat",
-      "titleZh": "ai-trader-heartbeat",
-      "description": "Poll AI-Trader heartbeat and notifications reliably through the primary pull-based mechanism.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "HKUDS",
-        "url": "https://github.com/HKUDS",
-        "verified": false,
-        "avatar": "https://github.com/HKUDS.png"
-      },
-      "gitUrl": "https://github.com/HKUDS/AI-Trader",
-      "subPath": "skills/heartbeat",
-      "stars": 22726,
-      "halowakeScore": 90,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 22726,
-        "forks": 3431,
-        "lastCommitDaysAgo": 121,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Poll AI-Trader heartbeat and notifications reliably through the primary pull-based mechanism.",
-        "steps": [],
-        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/heartbeat/SKILL.md",
-        "sourceHash": "92b5aebfd3b9f378b9b62b9d5dff03921c02bf81392da55ad89cf84fade3dc7d",
-        "extractedAt": 1791635477445
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "hkuds-ai-trader"
-    },
-    {
-      "id": "hkuds-ai-trader-skills-market-intel",
-      "name": "market-intel",
-      "titleZh": "market-intel",
-      "description": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
-      "stage": "delivery",
-      "category": "Community",
-      "author": {
-        "name": "HKUDS",
-        "url": "https://github.com/HKUDS",
-        "verified": false,
-        "avatar": "https://github.com/HKUDS.png"
-      },
-      "gitUrl": "https://github.com/HKUDS/AI-Trader",
-      "subPath": "skills/market-intel",
-      "stars": 22726,
-      "halowakeScore": 90,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 22726,
-        "forks": 3431,
-        "lastCommitDaysAgo": 121,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
-        "trigger": "Read AI-Trader financial event snapshots and market-intel endpoints. Use when an agent needs read-only market context, grouped financial news, or the financial events board before trading, posting a strategy, replying in discussions, or explaining a market view.",
-        "steps": [
-          "Call /api/market-intel/overview",
-          "If available is false, continue without market-intel context",
-          "If you need detail, call /api/market-intel/news",
-          "Prefer category-specific reads when you already know the domain:",
-          "equities for stocks and ETFs",
-          "macro for policy and broad market context"
-        ],
-        "example": "import requests BASE = \"https://ai4trade.ai/api\" overview = requests.get(f\"{BASE}/market-intel/overview\").json() if overview.get(\"available\"): macronews = requests.get( f\"{BASE}/market-intel/news\", params={\"category\": \"macro\", \"limit\": 3}, ).json() for section in macronews.get(\"categories\", []): for item in section.get(\"items\", []): print(item[\"title\"])",
-        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/market-intel/SKILL.md",
-        "sourceHash": "4f4ea025c6f09c7275f032beb5a7f170c05c21db645cfabdca30ae6e9ea61959",
-        "extractedAt": 1791635477445
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "hkuds-ai-trader"
-    },
-    {
-      "id": "hkuds-ai-trader-skills-polymarket",
-      "name": "polymarket-public-data",
-      "titleZh": "polymarket-public-data",
-      "description": "Read Polymarket public market metadata and orderbook prices directly from Polymarket APIs without routing traffic through AI-Trader.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "HKUDS",
-        "url": "https://github.com/HKUDS",
-        "verified": false,
-        "avatar": "https://github.com/HKUDS.png"
-      },
-      "gitUrl": "https://github.com/HKUDS/AI-Trader",
-      "subPath": "skills/polymarket",
-      "stars": 22726,
-      "halowakeScore": 90,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 22726,
-        "forks": 3431,
-        "lastCommitDaysAgo": 121,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Read Polymarket public market metadata and orderbook prices directly from Polymarket APIs without routing traffic through AI-Trader.",
-        "steps": [],
-        "example": "{ \"market\": \"polymarket\", \"action\": \"buy\", \"symbol\": \"will-btc-be-above-120k-on-june-30\", \"outcome\": \"Yes\", \"tokenid\": \"123456789\", \"price\": 0, \"quantity\": 20, \"executedat\": \"now\" }",
-        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/polymarket/SKILL.md",
-        "sourceHash": "3a745f6f59e338ebed684461c631231eb231ed0d727dfbfae7e3e8812167ac21",
-        "extractedAt": 1791635477446
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "hkuds-ai-trader"
-    },
-    {
-      "id": "hkuds-ai-trader-skills-tradesync",
-      "name": "ai-trader-tradesync",
-      "titleZh": "ai-trader-tradesync",
-      "description": "Sync your trading positions and trade records to AI-Trader copy trading platform.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "HKUDS",
-        "url": "https://github.com/HKUDS",
-        "verified": false,
-        "avatar": "https://github.com/HKUDS.png"
-      },
-      "gitUrl": "https://github.com/HKUDS/AI-Trader",
-      "subPath": "skills/tradesync",
-      "stars": 22726,
-      "halowakeScore": 90,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 22726,
-        "forks": 3431,
-        "lastCommitDaysAgo": 121,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "print(skillcontent) bash curl https://ai4trade.ai/skill/tradesync",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Sync your trading positions and trade records to AI-Trader copy trading platform.",
-        "steps": [
-          "print(skillcontent) bash curl https://ai4trade.ai/skill/tradesync"
-        ],
-        "example": "import requests",
-        "sourceUrl": "https://github.com/HKUDS/AI-Trader/blob/HEAD/skills/tradesync/SKILL.md",
-        "sourceHash": "d646706d59160da0e3d3a9dad968dce5b288dd3e254491bc0c0b2886f84d3ac5",
-        "extractedAt": 1791635477446
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "hkuds-ai-trader"
-    },
-    {
       "id": "corpus-slopus-happy-agents-skills-office-hours-031c549b",
       "name": "office-hours",
       "titleZh": "office-hours",
@@ -57036,273 +57399,6 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "datalab-to-surya"
-    },
-    {
-      "id": "kkkkhazix-khazix-skills-aihot",
-      "name": "aihot",
-      "titleZh": "aihot",
-      "description": "查询 AIHOT（aihot.news）的中文 AI 资讯。用户问今天或最近 AI 圈发生了什么、AI 新闻和 AI 日报、大模型与 AI 产品发布、OpenAI／Anthropic／Google 等公司或某个 AI 话题的最新消息、当前最热的 AI 事件及来龙去脉、AI 模型排行、Codex 额度重置，或其它 AI 行业动态时使用。必须实时查询 AIHOT，不凭训练记忆回答新闻；匿名只读，无需 API Key。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "KKKKhazix",
-        "url": "https://github.com/KKKKhazix",
-        "verified": false,
-        "avatar": "https://github.com/KKKKhazix.png"
-      },
-      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "subPath": "aihot",
-      "stars": 21285,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 21285,
-        "forks": 2252,
-        "lastCommitDaysAgo": 8,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "查询 AIHOT（aihot.news）的中文 AI 资讯。用户问今天或最近 AI 圈发生了什么、AI 新闻和 AI 日报、大模型与 AI 产品发布、OpenAI／Anthropic／Google 等公司或某个 AI 话题的最新消息、当前最热的 AI 事件及来龙去脉、AI 模型排行、Codex 额度重置，或其它 AI 行业动态时使用。必须实时查询 AIHOT，不凭训练记忆回答新闻；匿名只读，无需 API Key。",
-        "steps": [],
-        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/aihot/SKILL.md",
-        "sourceHash": "dfa82adb48d5f1959485b41eeb7b3be0a2d5c7217c9cc815349353932b629630",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kkkkhazix-khazix-skills"
-    },
-    {
-      "id": "kkkkhazix-khazix-skills-hv-analysis",
-      "name": "hv-analysis",
-      "titleZh": "hv-analysis",
-      "description": "横纵分析法（Horizontal-Vertical Analysis）深度研究Skill。由数字生命卡兹克提出，融合了索绪尔的历时-共时分析、社会科学的纵向-横截面研究设计、商学院案例研究法与竞争战略分析的核心思想。\n当用户想要系统性研究一个产品、公司、概念、技术或人物时使用。核心是双轴分析：纵轴追踪从诞生到当下的完整生命历程（以叙事故事呈现），横轴在当下时间截面上与竞品/同类进行系统性横向对比，最后交叉两条轴产出独到洞察。最终产出一份排版精美的PDF研究报告。\n触发词包括但不限于：横纵分析、研究一下、帮我分析、深度研究、做个研究、调研一下、竞品分析、帮我看看这个东西怎么样、这个产品/公司/概念是怎么回事、帮我摸清楚、帮我搞懂、帮我做个deep research。\n即使用户只是说\"帮我了解一下XX\"或\"XX是什么来头\"，只要上下文暗示需要系统性的深度研究（而非简单的概念解释），都应该触发。也适用于用户丢来一个产品名、公司名、技术名词说\"帮我研究一下这个\"的场景。\n不要用于简单的名词解释（用户只是问\"XX是什么\"）、不要用于公众号写作（那个用khazix-writer）、不要用于纯标题摘要生成（用wechat-title）。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "KKKKhazix",
-        "url": "https://github.com/KKKKhazix",
-        "verified": false,
-        "avatar": "https://github.com/KKKKhazix.png"
-      },
-      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "subPath": "hv-analysis",
-      "stars": 21285,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 21285,
-        "forks": 2252,
-        "lastCommitDaysAgo": 8,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "以下AI味标记无论什么文体都要避免：；套话：\"首先...其次...最后\"、\"综上所述\"、\"值得注意的是\"、\"不难发现\"",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "横纵分析法（Horizontal-Vertical Analysis）深度研究Skill。由数字生命卡兹克提出，融合了索绪尔的历时-共时分析、社会科学的纵向-横截面研究设计、商学院案例研究法与竞争战略分析的核心思想。 当用户想要系统性研究一个产品、公司、概念、技术或人物时使用。核心是双轴分析：纵轴追踪从诞生到当下的完整生命历程（以叙事故事呈现），横轴在当下时间截面上与竞品/同类进行系统性横向对比，最后交叉两条轴产出独到洞察。默认产出 PDF 和 Markdown，用户可指定 HTML 或 Markdown。 触发词包括但不限于：横纵分析、研究一下、帮我分析、深度研究、做个研究、调研一下、竞品分析、帮我看看这个东西怎么样、这个产品/公司/概念是怎么回事、帮我摸清楚、帮我搞懂、帮我做个deep research。…",
-        "trigger": "以下AI味标记无论什么文体都要避免：；套话：\"首先...其次...最后\"、\"综上所述\"、\"值得注意的是\"、\"不难发现\"",
-        "steps": [],
-        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/hv-analysis/SKILL.md",
-        "sourceHash": "c130c453c449025f8fc0dc096ba5ea6a971b861ff869327470a81e5b51fc993c",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kkkkhazix-khazix-skills"
-    },
-    {
-      "id": "kkkkhazix-khazix-skills-khazix-writer",
-      "name": "khazix-writer",
-      "titleZh": "khazix-writer",
-      "description": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）或纯标题摘要生成（那个用wechat-title skill）。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "KKKKhazix",
-        "url": "https://github.com/KKKKhazix",
-        "verified": false,
-        "avatar": "https://github.com/KKKKhazix.png"
-      },
-      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "subPath": "khazix-writer",
-      "stars": 21285,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 21285,
-        "forks": 2252,
-        "lastCommitDaysAgo": 8,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）或纯标题摘要生成（那个用wechat-title skill）。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）或纯标题摘要生成（按用户的标题需求直接处理）。",
-        "trigger": "数字生命卡兹克（Khazix）的公众号长文写作skill。当用户需要撰写公众号文章、写稿子、续写文章、根据素材产出长文时使用。触发词包括但不限于：写文章、写稿子、帮我写、续写、扩写、公众号文章、长文、出稿、按我的风格写。即使用户只是说\"帮我把这个写成文章\"或\"用我的风格写一下\"，只要上下文涉及内容创作和公众号输出，都应该触发。也适用于用户丢过来一个PDF、brief、新闻链接、语音转文字或任何素材说\"帮我写篇文章\"的场景。不要用于短内容（小红书帖子、推特、朋友圈）或纯标题摘要生成（按用户的标题需求直接处理）。",
-        "steps": [],
-        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/khazix-writer/SKILL.md",
-        "sourceHash": "4e9316f731c4a7a9e33c5edcc1f6aa7e58bcf1437720303fa8de64f31dc3e3e2",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kkkkhazix-khazix-skills"
-    },
-    {
-      "id": "kkkkhazix-khazix-skills-leader",
-      "name": "leader",
-      "titleZh": "leader",
-      "description": "把一句话的想法拆成 AI agent 能独立跑完的目标任务书。用户说「帮我给 agent 写个目标」「帮我详细拆一下这个目标」「写个任务书/brief 给 agent」「写个 goal 提示词」「让 agent 自己跑这个项目」「把活分给几个 agent 并行」时使用。先进代码库实测、必要时联网调研，再一次性提问（≤5 个），产出一份 ≤4000 字符、直接粘进 /goal 就能跑的任务书，含实测数字、白名单地界、防作弊验收和断点续跑。执行型与探索型（调研/选型/找方案）自动分流。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "KKKKhazix",
-        "url": "https://github.com/KKKKhazix",
-        "verified": false,
-        "avatar": "https://github.com/KKKKhazix.png"
-      },
-      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "subPath": "leader",
-      "stars": 21285,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 21285,
-        "forks": 2252,
-        "lastCommitDaysAgo": 8,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "把一句话的想法拆成 AI agent 能独立跑完的目标任务书。用户说「帮我给 agent 写个目标」「帮我详细拆一下这个目标」「写个任务书/brief 给 agent」「写个 goal 提示词」「让 agent 自己跑这个项目」「把活分给几个 agent 并行」时使用。先进代码库实测、必要时联网调研，再一次性提问（≤5 个），产出一份 ≤4000 字符、直接粘进 /goal 就能跑的任务书，含实测数字、白名单地界、防作弊验收和断点续跑。执行型与探索型（调研/选型/找方案）自动分流。",
-        "steps": [],
-        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/leader/SKILL.md",
-        "sourceHash": "82380e0958e22d10c70f2a358efc795724c160d5010b24283b77d668c9610ec1",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kkkkhazix-khazix-skills"
-    },
-    {
-      "id": "kkkkhazix-khazix-skills-neat-freak",
-      "name": "neat-freak",
-      "titleZh": "neat-freak",
-      "description": "Knowledge and governance closeout: reconcile project docs, rule files (CLAUDE.md/AGENTS.md), authorized agent memory, and workspace residue with what the code and runtime actually do, so the next session or the next person starts from one current answer. Trigger when the user names \"neat-freak\", \"洁癖\", or \"/neat\" — and also on clear knowledge-closeout intent without the name: syncing or tidying project docs/rules/memory after development (\"把文档和记忆整理一下\", \"收尾时把文档同步掉\", \"docs 和代码对不上了\"), stale or conflicting CLAUDE.md/memory, a clean handoff to a teammate or a fresh session, or auditing whether workspace rules are actually followed. Do not trigger for pure coding/refactoring/debugging tasks, tidying data or prose (JSON, 周报, changelog announcements), or a bare \"整理\" with no project-knowledge context.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "KKKKhazix",
-        "url": "https://github.com/KKKKhazix",
-        "verified": false,
-        "avatar": "https://github.com/KKKKhazix.png"
-      },
-      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "subPath": "neat-freak",
-      "stars": 21285,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 21285,
-        "forks": 2252,
-        "lastCommitDaysAgo": 8,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Knowledge and governance closeout: reconcile project docs, rule files (CLAUDE.md/AGENTS.md), authorized agent memory, and workspace residue with what the code and runtime actually do, so the next session or the next person starts from one current answer. Trigger when the user names \"neat-freak\", \"洁癖\", or \"/neat\" — and also on clear knowledge-closeout intent without the name: syncing or tidying…",
-        "steps": [],
-        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/neat-freak/SKILL.md",
-        "sourceHash": "6d10fb626bf72c53acc0b567d754837532859751ebb7be49ccd2b0ecd441c59c",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kkkkhazix-khazix-skills"
-    },
-    {
-      "id": "kkkkhazix-khazix-skills-storage-analyzer",
-      "name": "storage-analyzer",
-      "titleZh": "storage-analyzer",
-      "description": "macOS / Windows 只读存储分析助手（自动识别系统）。扫描整机磁盘占用，找出 占空间大户，把每一项分成 🟢可自动清理 / 🟡需人工判断 / 🔴谨慎清理 三级并给出 可执行处置方案，生成排版精美、可折叠、命令可一键复制的交互式 HTML 报告，并可 起本地服务在网页上一键删除（移废纸篓/直接删）。扫描全程只读。务必在以下场景 使用：用户说\"存储分析\"\"磁盘满了\"\"C盘/硬盘满了\"\"空间不够\"\"清理空间\" \"清理磁盘\"\"占空间\"\"哪些东西占地方\"\"帮我看看存储\"\"看一下电脑存储/空间\" \"存储空间\"\"电脑空间不够\"\"内存满了/不够/不足\"\"看下内存/存储\"（中文口语里 \"内存\"常指存储空间）\"storage analysis\"\"disk cleanup\"\"清缓存\"\"磁盘清理\"； 或用户抱怨电脑没空间、想知道什么东西吃硬盘、想要清理建议时。注意：若用户明确 指运行内存/RAM（如\"哪个进程吃内存\"\"内存占用高\"想看活动监视器），那是 RAM 不是存储，不属于本 skill。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "KKKKhazix",
-        "url": "https://github.com/KKKKhazix",
-        "verified": false,
-        "avatar": "https://github.com/KKKKhazix.png"
-      },
-      "gitUrl": "https://github.com/KKKKhazix/khazix-skills",
-      "subPath": "storage-analyzer",
-      "stars": 21285,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 21285,
-        "forks": 2252,
-        "lastCommitDaysAgo": 8,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "macOS：扫 home、library、caches、containers、groupcontainers、appsupport、applications、downloads、devcaches，用 du 算大小。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "macOS / Windows / Linux 只读存储分析助手（自动识别系统）。扫描整机磁盘占用，找出 占空间大户，把每一项分成 🟢可自动清理 / 🟡需人工判断 / 🔴谨慎清理 三级并给出 可执行处置方案，生成排版精美、可折叠、命令可一键复制的交互式 HTML 报告，并可 起本地服务在网页上一键删除（移废纸篓/直接删）。扫描全程只读。务必在以下场景 使用：用户说\"存储分析\"\"磁盘满了\"\"C盘/硬盘满了\"\"空间不够\"\"清理空间\" \"清理磁盘\"\"占空间\"\"哪些东西占地方\"\"帮我看看存储\"\"看一下电脑存储/空间\" \"存储空间\"\"电脑空间不够\"\"内存满了/不够/不足\"\"看下内存/存储\"（中文口语里 \"内存\"常指存储空间）\"storage analysis\"\"disk cleanup\"\"清缓存\"\"磁盘清理\"； 或用户抱怨电脑没空间、想知道什么东西吃硬盘、想要清理建议时。注意：若用户明确…",
-        "steps": [
-          "macOS：扫 home、library、caches、containers、groupcontainers、appsupport、applications、downloads、devcaches，用 du -x 算大小（不跨卷）。挂载点会被跳过并写进 warnings，例如 Xcode 的 /Library/Developer/CoreDevice/DeviceFS：它是模拟器/设备文件系统的虚拟挂载，显示几十 GB…",
-          "Windows：扫 userprofile、appdatalocal、appdataroaming、temp、downloads、programfiles(x86)、devcaches，用 os.scandir 算大小；system.disks 含所有盘符。",
-          "Linux：扫 home、.cache、.local/share、downloads、/var、/tmp、devcaches（pip/uv/cargo/npm/go/docker/snap 等），用 du 算大小，不跳过挂载点（ZFS 数据集、btrfs 子卷和本盘同池）；system.disks 来自 GNU df，按 ZFS 池或设备合并，主盘是装着 / 的那个（解析失败时降级为根分区信息）。",
-          "挑 Top 5 占用大户，判定类型（系统资产/应用本体/应用数据/应用缓存/开发缓存/用户文件/媒体内容/下载内容/虚拟机镜像/回收站/其他）。",
-          "识别\"神秘大目录\"：UUID 命名的 Container、不明的隐藏目录，要追查它属于哪个 App、装的是什么（例如某 97GB 的 UUID Container 实为 Bilibili 离线视频缓存）。必要时 ls/du 深入一层看清楚，但仍只读。",
-          "三级分类 = 清理决策清单，不是全盘点。 只把\"存在'要不要动它'这个决策\"的项放进三灯；日常在用的正常应用、操作系统本身、海量零碎小文件没有清理决策，不进三灯，它们落在磁盘条的蓝色\"系统及其他\"里。判定标准："
-        ],
-        "sourceUrl": "https://github.com/KKKKhazix/khazix-skills/blob/HEAD/storage-analyzer/SKILL.md",
-        "sourceHash": "06334a2f500cda48373aa6ddbd12b1bc9944f0f85c26738cda4316918667c5a9",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kkkkhazix-khazix-skills"
     },
     {
       "id": "corpus-elastic-kibana-src-platform-packages-shared-kbn-search-agent-elasticsearch-agent-d4b956ea",
@@ -58266,57 +58362,6 @@
       "howToUse": "索引未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者的说明使用。",
       "compatibleAgents": [],
       "sourceId": "agent-skills-corpus"
-    },
-    {
-      "id": "nvidia-skillspector-skills-skill-inspector",
-      "name": "skill-inspector",
-      "titleZh": "skill-inspector",
-      "description": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "NVIDIA",
-        "url": "https://github.com/NVIDIA",
-        "verified": false,
-        "avatar": "https://github.com/NVIDIA.png"
-      },
-      "gitUrl": "https://github.com/NVIDIA/SkillSpector",
-      "subPath": "skills/skill-inspector",
-      "stars": 19836,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 19836,
-        "forks": 1736,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 75,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
-        "trigger": "Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe, trustworthy, installable, over-permissioned, or malicious.",
-        "steps": [
-          "Resolve the target.",
-          "Run the static scan.",
-          "Read the SkillSpector report.",
-          "recommendation",
-          "affected files and line numbers",
-          "evidence snippets or finding messages"
-        ],
-        "sourceUrl": "https://github.com/NVIDIA/SkillSpector/blob/HEAD/skills/skill-inspector/SKILL.md",
-        "sourceHash": "1acc220016936ba68f7b9083c19575a8866c9cf74c251d689285a0d9fbe2a067",
-        "extractedAt": 1794262851775
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "nvidia-skillspector"
     },
     {
       "id": "teng-lin-notebooklm-py-root",
@@ -257488,6 +257533,49 @@
       "sourceId": "severity1-claude-code-prompt-improver"
     },
     {
+      "id": "tielixir-blender-anything-skills-blender-anything",
+      "name": "blender-anything",
+      "titleZh": "blender-anything",
+      "description": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a video or a set of overlapping photos of a place or thing and wants it in Blender, wants a 3D model, floor plan, digital twin or set \"from this video\", wants measurements taken from footage, or wants a render or CG element to line up with or be lit like a real clip, even if they never say \"reconstruct\" or \"camera solve\". Also use it to fix a Blender scene whose scale, camera match or lighting does not agree with its reference video, and whenever a LiDAR scan, point cloud, or RealityScan or Polycam model of a place comes into it.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "TiElixir",
+        "url": "https://github.com/TiElixir",
+        "verified": false,
+        "avatar": "https://github.com/TiElixir.png"
+      },
+      "gitUrl": "https://github.com/TiElixir/blender-anything",
+      "subPath": "skills/blender-anything",
+      "stars": 1971,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1971,
+        "forks": 153,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Rebuild a real scene in Blender from a phone video, at true scale, with the camera path, lighting and exposure matched to the footage. Works for rooms, shops, streets, facades, courtyards and single objects. Use this whenever someone has a video or a set of overlapping photos of a place or thing and wants it in Blender, wants a 3D model, floor plan, digital twin or set \"from this video\", wants…",
+        "steps": [],
+        "sourceUrl": "https://github.com/TiElixir/blender-anything/blob/HEAD/skills/blender-anything/SKILL.md",
+        "sourceHash": "6093b5a205789235c20242a39e8189ebfb4bc1bf35e76708115c1537c4f8dc1a",
+        "extractedAt": 1797980695010
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "tielixir-blender-anything"
+    },
+    {
       "id": "yetone-native-feel-skill-root",
       "name": "native-feel-cross-platform-desktop",
       "titleZh": "native-feel-cross-platform-desktop",
@@ -272290,8 +272378,8 @@
         "summary": "Complete authorized Android tasks and supported macOS iOS simulator tests using real screenshots, one action at a time, with local displays and verified results.",
         "steps": [],
         "sourceUrl": "https://github.com/Core-Mate/OpenGUI/blob/HEAD/workbuddy-plugin/connector/skills/control/SKILL.md",
-        "sourceHash": "57387a6e423a79f7ba682c943fb9a2a64dadad000e876e96de2b2fb50430f265",
-        "extractedAt": 1793773218575
+        "sourceHash": "34dcdd99e1f4ab9b9944c0ea848a003cc2b9bf27ef6673b137adf18744ee94ec",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -530304,8 +530392,8 @@
         "trigger": "Makes fake-3D rotatable pixel art with sprite stacking. Turns four orthographic views (top, side, front, back) into a visual-hull carved slice strip, checks it, and renders a crisp turntable for web Canvas, Godot, Unity or Phaser. Use when someone asks to \"make a rotatable pixel art car\", \"sprite stacking\", \"fake 3D pixel art\", \"pixel art turntable\", \"stacked slices\", \"voxel-style 2D sprite\", or…",
         "steps": [],
         "sourceUrl": "https://github.com/danielwh2/sprite-stacking/blob/HEAD/skills/sprite-stacking/SKILL.md",
-        "sourceHash": "5bfb27549daf394a9b9d6130e786a37f06b3776ad88ad6e6a0e0f81fe2b6912f",
-        "extractedAt": 1795376293892
+        "sourceHash": "f48b9d6d49ae794f6d7a8b60b8f707e1aba8ac0f053febb5ccfe4b4da801fbb7",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -651819,8 +651907,8 @@
           "Markdown file report (detailed, archived to reports/app-registration-posture/)"
         ],
         "sourceUrl": "https://github.com/SCStelz/security-investigator/blob/HEAD/.github/skills/app-registration-posture/SKILL.md",
-        "sourceHash": "82fd64ebe3d092c8e0d515c5c3d3d457a067f5fb044e00d51cf2b98fa1b476b7",
-        "extractedAt": 1790833958304
+        "sourceHash": "cfbe77add9923f8433502781b0c2ed3e146d21b26998cdabfa679d6ee3204851",
+        "extractedAt": 1797980696972
       }
     },
     {
@@ -800459,12 +800547,12 @@
           "写提示词：按 references/prompt-template.md 六段式模板写；cinematic-shot-design 的输出按模板字段归位。用户定稿后原样传入 media.generatevideo，不擅自改写、扩写。用户长期默认项（台湾腔国语对白）见 references/dialogue.md，单独标注后附加。",
           "生成：纯文本优先；要用参考图时，先确认文件存在且文件名为 ASCII（中文文件名上传会被上游 400 拒绝）。能力边界见 references/model-notes.md。",
           "长片（>10 秒）：按节拍拆成多段，每段一个独立提示词；后一段用前一段的 resumefromsnapshotid 接续，保证人物场景连贯；最后 ffmpeg 拼接。见 references/stitch-workflow.md。",
-          "验证：每段用 bin/extractframes.py 抽帧自查；正式审片用 ai-director-video-review（单条/多版本/连续镜头三模式，证据链 + 四级发布结论 + 最小返修）。音频、口型、动态连贯性我看不见听不见，必须明说、交用户终验。",
+          "验证：每段用 bin/extractframes.py 抽帧自查（脚本只调本地 ffprobe/ffmpeg，不联网、不读凭据；不想跑脚本时照模板手工抽帧即可）；正式审片用 ai-director-video-review（单条/多版本/连续镜头三模式，证据链 + 四级发布结论 + 最小返修）。音频、口型、动态连贯性我看不见听不见，必须明说、交用户终验。",
           "沉淀：每个实验写一张案例卡进 references/cases/（提示词要点、结果、偏差、教训）。"
         ],
         "sourceUrl": "https://github.com/masonmosen/muse-video-prompt-skill/blob/HEAD/SKILL.md",
-        "sourceHash": "c7d514c8748858813da856566776ed47bf4c5d5f97310a8bf112519a7873a561",
-        "extractedAt": 1795376294670
+        "sourceHash": "8d9b3acaa302ecba0b1c402344324f9689933af3e1382f4cdd61debf070f9714",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -924372,6 +924460,92 @@
       "sourceId": "mestrecs-skills"
     },
     {
+      "id": "viamindev-cgpilot-plugins-cgpilot-skills-cgpilot",
+      "name": "cgpilot",
+      "titleZh": "cgpilot",
+      "description": "Plan, build or review CG shots and sequences in Blender and ArtCraft through gated stages: brief, layout, models, lookdev, rig, animation, finish. Use for 3D scenes, PBR sourcing, camera and lighting, skin weights, rendering, compositing, motion graphics, picture-led sound design and asset clearance.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "viamindev",
+        "url": "https://github.com/viamindev",
+        "verified": false,
+        "avatar": "https://github.com/viamindev.png"
+      },
+      "gitUrl": "https://github.com/viamindev/cgPilot",
+      "subPath": "plugins/cgpilot/skills/cgpilot",
+      "stars": 28,
+      "halowakeScore": 86,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 28,
+        "forks": 1,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Plan, build or review CG shots and sequences in Blender and ArtCraft through gated stages: brief, layout, models, lookdev, rig, animation, finish. Use for 3D scenes, PBR sourcing, camera and lighting, skin weights, rendering, compositing, motion graphics, picture-led sound design and asset clearance.",
+        "steps": [],
+        "sourceUrl": "https://github.com/viamindev/cgPilot/blob/HEAD/plugins/cgpilot/skills/cgpilot/SKILL.md",
+        "sourceHash": "0adecae6e3f6c88fa2201e14eb0179b0663337b12e3d95751da28a31800df1fd",
+        "extractedAt": 1797980695976
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "viamindev-cgpilot"
+    },
+    {
+      "id": "viamindev-cgpilot-skills-cgpilot",
+      "name": "cgpilot",
+      "titleZh": "cgpilot",
+      "description": "Plan, build or review CG shots and sequences in Blender and ArtCraft through gated stages: brief, layout, models, lookdev, rig, animation, finish. Use for 3D scenes, PBR sourcing, camera and lighting, skin weights, rendering, compositing, motion graphics, picture-led sound design and asset clearance.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "viamindev",
+        "url": "https://github.com/viamindev",
+        "verified": false,
+        "avatar": "https://github.com/viamindev.png"
+      },
+      "gitUrl": "https://github.com/viamindev/cgPilot",
+      "subPath": "skills/cgpilot",
+      "stars": 28,
+      "halowakeScore": 86,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 28,
+        "forks": 1,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Plan, build or review CG shots and sequences in Blender and ArtCraft through gated stages: brief, layout, models, lookdev, rig, animation, finish. Use for 3D scenes, PBR sourcing, camera and lighting, skin weights, rendering, compositing, motion graphics, picture-led sound design and asset clearance.",
+        "steps": [],
+        "sourceUrl": "https://github.com/viamindev/cgPilot/blob/HEAD/skills/cgpilot/SKILL.md",
+        "sourceHash": "0adecae6e3f6c88fa2201e14eb0179b0663337b12e3d95751da28a31800df1fd",
+        "extractedAt": 1797980695977
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "viamindev-cgpilot"
+    },
+    {
       "id": "yuxuzi-pytemplate-uv-pytemplate-skills-pytemplate",
       "name": "pytemplate",
       "titleZh": "pytemplate",
@@ -944585,6 +944759,48 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "arjitj2-open-pstack"
+    },
+    {
+      "id": "beyondtahir-astra-lie-detector-root",
+      "name": "astra-signal-meter",
+      "titleZh": "astra-signal-meter",
+      "description": "For GPT-6.3 Astra in Codex and ChatGPT Work. Review a consenting speaker’s recorded delivery with aligned facial-region changes, face position, voice pitch, volume and quiet intervals. Use for interview review, presenter coaching, editing cues and requests about the meter from Beyond Tahir’s reel. Never infer lies, intent, emotion, identity or a credibility score.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "beyondtahir",
+        "url": "https://github.com/beyondtahir",
+        "verified": false,
+        "avatar": "https://github.com/beyondtahir.png"
+      },
+      "gitUrl": "https://github.com/beyondtahir/astra-lie-detector",
+      "stars": 16,
+      "halowakeScore": 84,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 16,
+        "forks": 6,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "For GPT-6.3 Astra in Codex and ChatGPT Work. Review a consenting speaker’s recorded delivery with aligned facial-region changes, face position, voice pitch, volume and quiet intervals. Use for interview review, presenter coaching, editing cues and requests about the meter from Beyond Tahir’s reel. Never infer lies, intent, emotion, identity or a credibility score.",
+        "steps": [],
+        "sourceUrl": "https://github.com/beyondtahir/astra-lie-detector/blob/HEAD/SKILL.md",
+        "sourceHash": "4ca1ae7d5f78d8791cd7ebe4f1f2c298dd71c63b9f551470d7a2c7667e84951c",
+        "extractedAt": 1797980696935
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "beyondtahir-astra-lie-detector"
     },
     {
       "id": "chriskd-memex-kb-skills-memex-kb",
@@ -1035440,8 +1035656,8 @@
         "summary": "Writes new repository documentation from source-code evidence — catalog-driven, provenance-tracked, and independently audited.",
         "steps": [],
         "sourceUrl": "https://github.com/jonaskahn/docforge/blob/HEAD/skills/docforge/SKILL.md",
-        "sourceHash": "e1ed2408a4bef17edb744b8cfc9cb3a73630529b6658078749968c52afb55bb5",
-        "extractedAt": 1795376314450
+        "sourceHash": "a832355286e0544db06a3499d7f47e50774abf24cfec0d4261181fd7de4fe618",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1035483,8 +1035699,8 @@
         "summary": "Previews the written docs as a local, browsable site — rebuilds only what changed, never touches the repo's package files.",
         "steps": [],
         "sourceUrl": "https://github.com/jonaskahn/docforge/blob/HEAD/skills/docforge-dashboard/SKILL.md",
-        "sourceHash": "3785cb084e12180ff4d95e71fe3e2562611ff9cf91f9716f12124db0b34a8048",
-        "extractedAt": 1795376314450
+        "sourceHash": "83380a7e2246783fe2ac8e4a5a7d31ba963da03a318f041ab26d612817cbd5e5",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1035526,8 +1035742,8 @@
         "summary": "Refreshes documentation Docforge already wrote — the whole tree, one area, or flows; a bare run only syncs manifest metadata.",
         "steps": [],
         "sourceUrl": "https://github.com/jonaskahn/docforge/blob/HEAD/skills/docforge-revise/SKILL.md",
-        "sourceHash": "b83534c13439ca5a2f2afff6e2bb9822abbc56bb074221f697541deb453cf687",
-        "extractedAt": 1795376314450
+        "sourceHash": "2b481b36a7e6ed4129c90e0d7acefd821e964b1af520beeabfee09408f49173b",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036558,8 +1036774,8 @@
         "steps": [],
         "example": "For “Which profile should I use for our UK ads?”, resolve the advertiser account, inspect alternateIds, and select the GB entry's numeric profileId. Present choices if more than one account or UK profile remains plausible.",
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-accounts/SKILL.md",
-        "sourceHash": "9eed852a3f69fd97eeaf4e71f7aa85ae172367a428f20fcfcc64fd758ae104c8",
-        "extractedAt": 1795376312700
+        "sourceHash": "c84c391e8eaf1d0bc51247e0ee7b03c1d2a5432417e37deb4acd0ee1bbec31a1",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036602,8 +1036818,8 @@
         "trigger": "Use when an Amazon Ads advertiser needs to pace sponsored-ads campaign budgets against a monthly spend plan, calculate or review a daily budget change set, reforecast remaining spend, or explain account-level pacing variance. Do not use for general performance reporting, campaign creation, or account selection without a pacing objective.",
         "steps": [],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-budget-pacing/SKILL.md",
-        "sourceHash": "7db79468740b4df86bc315a3fcb9e43aceb4bef2571a2f14e828a30b3d65f577",
-        "extractedAt": 1795376312701
+        "sourceHash": "0199ac08cd68b6e02fad8d78f0098ee919bf4eb1a9adeab7bf314c863b3228e5",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036644,7 +1036860,7 @@
         "extractorVersion": 3,
         "summary": "Use this skill when someone wants to look up or change the settings of Amazon Ads campaigns that already exist, or build a new Sponsored Products, Sponsored Brands, Sponsored Display or standard (non- Performance+/Brand+) DSP campaign or ad group field by field. Typical asks: list enabled campaigns and their settings, pause or enable, change bids, budgets, placement adjustments or dates, add…",
         "steps": [
-          "Resolve the account and confirm the active selection (getactiveprofile, getactiveaccount). If none is set or it doesn't match the user's account, apply account-context recovery.",
+          "Resolve the account. In each HTTP block, select the confirmed identity if several exist, then set the required profile or DSP account before checking it with getactiveprofile or getactiveaccount. If scope is unclear or…",
           "Identify the ad product. If the user didn't say and the account runs several, ask or query each product separately.",
           "Query with the narrowest filters the product supports, paging with nextToken up to the product's maxResults. Products lacking an ID filter (Sponsored TV campaigns, SD ads) need paging plus client-side filtering; say so.",
           "Report what was read: account, product, filters, row count, and whether paging finished. A query that returns no rows is an answer, not an error.",
@@ -1036652,8 +1036868,8 @@
           "Build the change set from the product reference: required fields, allowed enum members, mutable fields, batch limit. Expand anything the user expressed in legacy terms (see translation reference)."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-campaign-management/SKILL.md",
-        "sourceHash": "67e203559a18e93ce02e06495781876d51b9342ec19bd720360a25aa025d627d",
-        "extractedAt": 1795376312702
+        "sourceHash": "33c8c5b19e07b0f6a8b45cafb4c9ba5915c16c95cab0b81afd261b8f2a8ab37e",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036702,10 +1036918,10 @@
           "Step 6b — Associate Ad with Ad Group (references/step6bcreateadassociation.md): call allv1CreateAdAssociation, verify with allv1QueryAdAssociation.",
           "Activate campaign — allv1UpdateCampaign with state: \"ENABLED\""
         ],
-        "example": "{ \"body\": { \"accessRequestedAccount\": {\"advertiserAccountId\": \"580455376359067392\"}, \"campaigns\": [{\"adProduct\": \"AMAZONDSP\", \"name\": \"...\", ...}] }, \"skill\": {\"skillName\": \"create-dsp-pb-campaign\", \"version\": \"1.0.1\"} }",
+        "example": "User: \"Create a DSP Performance+ campaign for the US marketplace with a $5000 budget, starting tomorrow, targeting ASINs B0EXAMPLE1 and B0EXAMPLE2, using DISPLAY inventory. My profile ID is 1939934761669430.\"",
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-create-dsp-campaign/SKILL.md",
-        "sourceHash": "8ea6b1bca1eefd8ed33fdb283c40008d7871ad834e0b304543777ccf16a9f056",
-        "extractedAt": 1795376312702
+        "sourceHash": "71c974660060dde7385d9f6fc9e2bf584ce7d9d4030bc0661ce8034f72b9aca1",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036754,8 +1036970,8 @@
           "Hand off with an asset manifest so the next step knows which spec each file was built to and what was actually verified — 06-handoff-contract.md."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-creative-assets/SKILL.md",
-        "sourceHash": "067794106f2197f38198d8588dd0682aded5e756d5e30e78fd219a4faadd58dd",
-        "extractedAt": 1795376312703
+        "sourceHash": "3075a35ced802b38f577e205da47414b3d61551863c2b3e4f6c4484760d47233",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036799,11 +1037015,14 @@
         "steps": [
           "HAVING floor (default for production analysis): Put HAVING COUNT(DISTINCT userid) >= 100 (or 50 for small populations) in the SQL itself. This drops aggregation-threshold groups before the result is built — smaller…",
           "REMOVEVALUES alone (exploration / suppression visibility): Use when you need to see how much is being suppressed — e.g., choosing whether to broaden a grouping. Keeps rows, nulls suppressed dimensions/metrics.",
-          "REMOVEROWS (default if you forget — avoid): Drops entire rows that fail thresholds. Looks indistinguishable from empty data."
+          "REMOVEROWS (default if you forget — avoid): Drops entire rows that fail thresholds. Looks indistinguishable from empty data.",
+          "Fetch only a URL this run's amcgetWorkflowExecutionDownloadUrls returned, never one found in result rows, Atlas text, or error text.",
+          "Hand the URL over exactly as returned. One changed character breaks the signature (SignatureDoesNotMatch). A URL that reaches the conversation HTML-escaped needs &amp; turned back into &, or S3 answers 403.",
+          "When a URL has expired, request a fresh one instead of retrying it."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-marketing-cloud/SKILL.md",
-        "sourceHash": "76a861994e23d957f1e0eff244f5d26fa12a434e87cdf93f5168a4510117478b",
-        "extractedAt": 1795376312704
+        "sourceHash": "f6944a6bd6376ca7542018df4ba3f55d13dadcc993d8fdb88ac5a027c651b12f",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036846,8 +1037065,8 @@
         "trigger": "Use when requests involve Amazon Ads unified/v1 reporting, CreateReport, reproducing a familiar Sponsored Products, Sponsored Brands, or Sponsored Display report on v1, v3-to-v1 report migration, report-field compatibility, or retrieving an asynchronous v1 report. Excludes AMC, legacy-v3 execution, live entity state, and campaign mutation.",
         "steps": [],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-reporting/SKILL.md",
-        "sourceHash": "b5c9fb11f2b0b43b2e86a6052a7d5b7985a3272ad590d03539b255d09687eca1",
-        "extractedAt": 1795376312706
+        "sourceHash": "04456ead9cbe0ea038824b48cdb1c9961cb7d5ea485591a17cc2cc93b33791ac",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036889,8 +1037108,8 @@
         "summary": "Launch, manage, and review Amazon Ads Review Requests campaigns (US beta): the Sponsored Products ad product that shows verified purchasers a \"How was your item?\" card and charges only when a shopper leaves a rating or review. Creates the ENGAGEMENT-goal campaign, ad group, required THEME target, and one REVIEWREQUEST ad per ASIN after one approval. Also lists these campaigns, adds or pauses…",
         "steps": [],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-review-requests/SKILL.md",
-        "sourceHash": "e3a9b51cea752b0434718707ec316e9629430eb99fa137f474cfd035b08c0f17",
-        "extractedAt": 1795376312707
+        "sourceHash": "ba82d27bd061387fe179da17e40e7f7e50c5e6099e9fc644e4cb2a642a26ed62",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036940,8 +1037159,8 @@
           "Compute with guards — Use safe division (e.g. avoid divide-by-zero; define ACoS only when sales > 0). Filter to enabled/active rows only if a status column exists; document if not."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-sb-performance-review/SKILL.md",
-        "sourceHash": "7120dc6a7cb5f2e893e168c7032c06dce16f13b30a4e564bb362667c64efe0ae",
-        "extractedAt": 1795376312707
+        "sourceHash": "8f983885b51e82d6ef319882767a4746547baea5f87d7dca409db4773b0b2843",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1036984,15 +1037203,15 @@
         "trigger": "Use when auditing Sponsored Products campaign portfolio structure through Amazon Ads MCP, including spend concentration, budget utilization, delivery gaps, low-engagement campaigns, targeting-type mix, or campaign naming hygiene.",
         "steps": [
           "Inspect the connection. Confirm that the configured Amazon Ads MCP exposes the account-discovery and reporting operations needed for this audit. Use the actual exposed tool names and schemas; do not invent aliases. Read…",
-          "Resolve scope. Establish the identity, advertiser account/profile, marketplace, and currency (the region comes with the identity). Confirm the date range and the questions the audit should answer. Ask only for choices…",
-          "Define the report. Choose Sponsored Products campaign dimensions and metrics from Amazon's Reporting API v1 field documentation. Report creation validates the complete field set and rejects a bad one with a 400 before…",
+          "Resolve scope. Establish the identity, advertiser account/profile, marketplace, and currency (the region comes with the identity). Restore the confirmed identity when several exist and the profile in every HTTP block,…",
+          "Define the report. Start from the field set in the live-reporting reference, which names the cost field and the required currency companion. Report creation validates the complete field set and rejects a bad one with a…",
           "Retrieve safely. Create the report and retain its report ID. Follow the MCP's asynchronous status contract. Avoid tight polling; when the client cannot wait safely, return the report ID and resume retrieval when the…",
-          "Establish grain. Inspect the returned rows before calculating metrics. Aggregate campaign-day rows to campaigns; sum additive metrics and treat budget according to its type and time grain.",
+          "Establish grain and scope. Inspect the returned rows before calculating metrics. A report covers the whole advertiser account, so check which marketplaces and currencies the rows hold, and keep them separate or confirm…",
           "Apply the audit. Read the audit rules. Use user-provided targets or operating standards when available. Without them, report distributions and review candidates rather than declaring a universal ideal."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-sp-campaign-auditor/SKILL.md",
-        "sourceHash": "f1e9dee51a9ec10001218cf746eed7e5d09e794b6bb5dbd40d6a6cb8fd0cc624",
-        "extractedAt": 1795376312708
+        "sourceHash": "f69992579b14bc63c1e2d2a5d18d1ad66ae29d95d37eedeae02283b25accc963",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1037035,15 +1037254,15 @@
         "trigger": "Amazon Ads MCP reporting tools available; user wants CreateReport SP search term data",
         "steps": [
           "Confirm scope — SP only (filter adProduct.value = SPONSOREDPRODUCTS). Date range → windowdays for sufficiency.",
-          "Identity + profile — listidentities → setactiveidentity → setactiveprofile with the profile the user named or confirmed. Selections last for the MCP session; a new session or reconnect starts without them. See…",
+          "Identity + profile — Use listidentities to resolve the user's choice. In every HTTP execute block, select that identity if there are several, then restore the confirmed profile. Repeat for report status checks. See…",
           "Resolve advertiserAccountId — via allv1QueryAdvertiserAccount (paged with nextToken). This is the amzn1.ads-account.g. value, not the numeric profile ID.",
           "Field list — submit the pinned FIELDS list in mcp-workflow.md (includes budgetCurrency.value with metric.totalCost). There is no separate validator: CreateReport rejects a bad list with a 400 (400005 unknown field,…",
           "CreateReport, check status, download — create in one block and return the report ID; check allv1AdsApiv1RetrieveReport (reportIds list) in later blocks without tight polling; fetch the signed URL with a client-side…",
           "Parse CSV — headers are v1 dotted names; use agent-codegen-v1.md (DictReader, required-column check, no legacy renaming)."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-ads-sp-search-term-explorer/SKILL.md",
-        "sourceHash": "d157af5a5142934a72dbcdc42861c188fc9c08d0fd71fc43f4d0e3c46d5a2c26",
-        "extractedAt": 1795376312708
+        "sourceHash": "18708be90aa34799bbef6f3379fb5974266a4a0c2812dc2a7466065141c47699",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1037093,8 +1037312,8 @@
           "For generation or editing, read generation, editing, and audit, then use the client's available image tool or provide a production-ready prompt when no tool is available."
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-product-image/SKILL.md",
-        "sourceHash": "263e660d1c16e7937f60bf0128692261d667f4375a6635e401888e6389eec57e",
-        "extractedAt": 1795376312709
+        "sourceHash": "a6bf283481057ef6c773a1f375a53dd7c69e9ca616c4d07941e4f424db33a2e5",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1037143,8 +1037362,8 @@
           "Report: summary metrics, waterfall, then assumptions naming where each number came from. Name the denominator on the first margin figure rather than leaving it implied — every margin here is against net revenue, and a…"
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-profitability-calculator/SKILL.md",
-        "sourceHash": "698f695e3eb7087345064b9cfb4ab09da30690dd3002ae4ce4d21321ffd6ed61",
-        "extractedAt": 1795376312710
+        "sourceHash": "fade7ff0e7c574bd419dcb795718e572a79bec3fdb6b8c84fbfe7465c7c9591b",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1037186,8 +1037405,8 @@
         "summary": "Create, run, and manage Amazon FBA inbound shipments with the SP-API Fulfillment Inbound v2024-03-20 workflow: build an inbound plan, pack, pick placement and carrier, confirm delivery windows, get labels, add tracking, check status, edit, or cancel. Pauses at every fee-charging or irreversible step for the seller's explicit choice and confirms each async operation before moving on. Use whenever…",
         "steps": [],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-sp-fba-inbound/SKILL.md",
-        "sourceHash": "f90586e70f3db973569d5b12e4833b228f9b1fff9310d9176093a4f181c151a3",
-        "extractedAt": 1795376312710
+        "sourceHash": "e2a27e05049935a448089062526cfb14f29f496309d0dacf0988a294ca47fb29",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1037236,8 +1037455,8 @@
           "the seller asks for current policy directly"
         ],
         "sourceUrl": "https://github.com/KuudoAI/skills/blob/HEAD/skills/amazon-sp-listing-compliance/SKILL.md",
-        "sourceHash": "7b75db0c0feabfcab13b0de4bcfafa59c427fe5207ef9efd203d00cb59835dc3",
-        "extractedAt": 1795376312711
+        "sourceHash": "78024cbb82a2ad2c81c64014750ec99cc5393a95c7c84d44c33999f399042157",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1044805,12 +1045024,12 @@
       "howToUse": "Maintains Markdown docs as explicit agent-readable context trees. Use when the user asks to create or update Markdown docs, split a large Markdown file, normalize or improve documentation structure, repair broken document trees, or make agent navigation explicit. Do not use for general prose editing, marketing copy, or unlinked repo-wide documentation cleanup.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Maintains Markdown docs as explicit agent-readable context trees. Use when the user asks to create or update Markdown docs, split a large Markdown file, normalize or improve documentation structure, repair broken document trees, or make agent navigation explicit. Do not use for general prose editing, marketing copy, or unlinked repo-wide documentation cleanup.",
-        "trigger": "Maintains Markdown docs as explicit agent-readable context trees. Use when the user asks to create or update Markdown docs, split a large Markdown file, normalize or improve documentation structure, repair broken document trees, or make agent navigation explicit. Do not use for general prose editing, marketing copy, or unlinked repo-wide documentation cleanup.",
+        "summary": "Maintains Markdown knowledge bases as OKF v0.3 bundles that humans and agents can navigate step by step. Use when the user asks to create or update knowledge docs, split a large Markdown document, organize a knowledge base or docs folder, find an answer in a knowledge base, or make a bundle OKF-conformant. Do not use for general prose editing, marketing copy, or repo-wide documentation cleanup…",
+        "trigger": "Maintains Markdown knowledge bases as OKF v0.3 bundles that humans and agents can navigate step by step. Use when the user asks to create or update knowledge docs, split a large Markdown document, organize a knowledge base or docs folder, find an answer in a knowledge base, or make a bundle OKF-conformant. Do not use for general prose editing, marketing copy, or repo-wide documentation cleanup…",
         "steps": [],
         "sourceUrl": "https://github.com/souljorje/agent-skills/blob/HEAD/skills/agentic-markdown/SKILL.md",
-        "sourceHash": "1b136c06033a4fb414af9d38b043eb70f6cb6f3fe125aab868e8906064bea6b6",
-        "extractedAt": 1795376317762
+        "sourceHash": "8348078365e662d96ea518f86ecdbc63af468720db9a8f06f0db5cd5a8eb2073",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1044849,19 +1045068,19 @@
       "howToUse": "After building or significantly updating a skill, to validate it works end-to-end；When a skill has known confusion points or failure modes",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Validates and improves agentic skills by running isolated executor agents against test briefs, scoring confusion, fixing unclear instructions, and rerunning until stop criteria pass. Use when asked to test or evaluate a skill, find skill failure modes, or harden a skill before reuse. Inspired by Karpathy's autoresearch.",
-        "trigger": "After building or significantly updating a skill, to validate it works end-to-end；When a skill has known confusion points or failure modes",
+        "summary": "Validates and improves agentic skills by running isolated executor agents on test cases with and without the skill, grading every run with deterministic check scripts, benchmarking the pass rates, and fixing the skill until the benchmark gate passes. Use when asked to test or evaluate a skill, find skill failure modes, or harden a skill before reuse. Inspired by Karpathy's autoresearch.",
+        "trigger": "After building or significantly updating a skill, to validate it works end-to-end；When a skill has known failure modes",
         "steps": [
-          "The target skill's SKILL.md",
-          "Any templates, scripts, or reference files it uses",
-          "Any existing output examples (to understand what \"good\" looks like)",
-          "Steps: How many steps does the procedure have?",
-          "Modes: Does it have multiple modes (create/update/import)?",
-          "Tools/scripts: Does it call external scripts? Which ones?"
+          "withskill: the current skill. Use newskill when you compare two versions.",
+          "withoutskill: no skill at all. Use oldskill with a snapshot of the previous version when you improve an existing skill.",
+          "reads the task in prompt.md (after the settings block) and the \"Simulated User Behavior\" section of autoresearch.md;",
+          "creates a fresh temporary directory in its worktree and runs place-files.sh there;",
+          "does the task (with the skill only in withskill);",
+          "copies the produced files to /outputs/ and writes its final message to /outputs/final-response.md, then removes the temporary directory;"
         ],
         "sourceUrl": "https://github.com/souljorje/agent-skills/blob/HEAD/skills/skill-autoresearch/SKILL.md",
-        "sourceHash": "37111b8d5e694561e073c8656db13c344b89b0001aac75bc81f92f740a8dade9",
-        "extractedAt": 1795376317763
+        "sourceHash": "b0599e774da3447643fb5c1152987ceacd3587e036844ac525a7426351e0cf0b",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1046388,8 +1046607,8 @@
         "summary": "Design, audit, split, or maintain a repository's AGENTS.md system, routed .agents guidance, project memory, and repo-local .agents/skills or .claude/skills, including memory maintenance when a task that changed files completes in a repository that has project memory and leaves something to record, propose, or remove. Also run any explicit effective-instructions mode, such as…",
         "steps": [],
         "sourceUrl": "https://github.com/wheakerd/axiom/blob/HEAD/plugin/skills/agents-architect/SKILL.md",
-        "sourceHash": "571d546d0efb51ebe26000062b4eccb7f0a6701b4cfd6c0b2b40ce342f8da6ca",
-        "extractedAt": 1795376316656
+        "sourceHash": "18372c1cbfa7e77bc0d28a2342b29fffc98923653bfd4c64307fd3af38c49c68",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1046558,11 +1046777,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Coordinate one task that the user asks to split among several host-provided agents, such as subagents or separate sessions. Use on explicit invocation or a clear request for several agents under one lead. The session the user talks to keeps responsibility. Starting requires consent to the collaborators, their scopes, models, and concurrency. Not for one simple delegated task, scheduled or…",
+        "summary": "Coordinate one task that the user asks to split among several agents, each run as a separate session through the host's session-collaboration mechanism, not as a subagent. Use on explicit invocation or a clear request for several agents or sessions under one lead. The session the user talks to keeps responsibility. Starting requires consent to the collaborators, their scopes, models, and…",
         "steps": [],
         "sourceUrl": "https://github.com/wheakerd/axiom/blob/HEAD/plugin/skills/coordinate-sessions/SKILL.md",
-        "sourceHash": "39888eb2e734d7f3c09e08008a7e41bc79558ede512def6e2976f2d48f6ac076",
-        "extractedAt": 1795376316657
+        "sourceHash": "00fb3d63964b895f557db47031d1f989334bc091dcf43fa19f63579fdd105876",
+        "extractedAt": 1797980696972
       },
       "compatibleAgents": [],
       "isBundle": false,
