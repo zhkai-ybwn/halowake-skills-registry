@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": 1798206236850,
+  "updatedAt": 1798239174762,
   "description": "Halowake Skills Registry: curated skills and community source pointers",
   "skills": [
     {
@@ -18,11 +18,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/brainstorming",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -40,7 +40,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/brainstorming/SKILL.md",
         "sourceHash": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
-        "extractedAt": 1798206249861
+        "extractedAt": 1798239188769
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -61,11 +61,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/diagnosing-superpowers",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -91,7 +91,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/diagnosing-superpowers/SKILL.md",
         "sourceHash": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
-        "extractedAt": 1798206249862
+        "extractedAt": 1798239188770
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112,11 +112,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/dispatching-parallel-agents",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -135,7 +135,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/dispatching-parallel-agents/SKILL.md",
         "sourceHash": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-        "extractedAt": 1798206249862
+        "extractedAt": 1798239188770
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -156,11 +156,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/executing-plans",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -183,7 +183,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/executing-plans/SKILL.md",
         "sourceHash": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
-        "extractedAt": 1798206249863
+        "extractedAt": 1798239188771
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -204,11 +204,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/finishing-a-development-branch",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -234,7 +234,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/finishing-a-development-branch/SKILL.md",
         "sourceHash": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
-        "extractedAt": 1798206249863
+        "extractedAt": 1798239188772
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -255,11 +255,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/receiving-code-review",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -279,7 +279,7 @@
         "example": "Reviewer: \"Remove legacy code\" ❌ \"You're absolutely right! Let me remove that...\"",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/receiving-code-review/SKILL.md",
         "sourceHash": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
-        "extractedAt": 1798206249864
+        "extractedAt": 1798239188773
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -300,11 +300,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/requesting-code-review",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -323,7 +323,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/requesting-code-review/SKILL.md",
         "sourceHash": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
-        "extractedAt": 1798206249864
+        "extractedAt": 1798239188773
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -344,11 +344,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/subagent-driven-development",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -367,7 +367,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/subagent-driven-development/SKILL.md",
         "sourceHash": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
-        "extractedAt": 1798206249864
+        "extractedAt": 1798239188773
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -387,11 +387,11 @@
         "avatar": "https://github.com/obra.png"
       },
       "gitUrl": "https://github.com/obra/superpowers",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -545,11 +545,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/systematic-debugging",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -575,7 +575,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/systematic-debugging/SKILL.md",
         "sourceHash": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
-        "extractedAt": 1798206249865
+        "extractedAt": 1798239188774
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -596,11 +596,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/test-driven-development",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -620,7 +620,7 @@
         "example": "test('rejects empty email', async () => { const result = await submitForm({ email: '' }); expect(result.error).toBe('Email required'); });",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/test-driven-development/SKILL.md",
         "sourceHash": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
-        "extractedAt": 1798206249865
+        "extractedAt": 1798239188774
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -641,11 +641,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-git-worktrees",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -671,7 +671,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-git-worktrees/SKILL.md",
         "sourceHash": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0",
-        "extractedAt": 1798206249865
+        "extractedAt": 1798239188774
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -692,11 +692,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-superpowers",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -717,7 +717,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-superpowers/SKILL.md",
         "sourceHash": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-        "extractedAt": 1798206249866
+        "extractedAt": 1798239188775
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -738,11 +738,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/verification-before-completion",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -761,7 +761,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/verification-before-completion/SKILL.md",
         "sourceHash": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-        "extractedAt": 1798206249866
+        "extractedAt": 1798239188775
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -782,11 +782,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-plans",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -812,7 +812,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-plans/SKILL.md",
         "sourceHash": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
-        "extractedAt": 1798206249866
+        "extractedAt": 1798239188775
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -833,11 +833,11 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-skills",
-      "stars": 343541,
+      "stars": 343715,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343541,
+        "githubStars": 343715,
         "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
@@ -864,7 +864,7 @@
         "example": "One excellent example beats many mediocre ones",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-skills/SKILL.md",
         "sourceHash": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
-        "extractedAt": 1798206249867
+        "extractedAt": 1798239188776
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -885,13 +885,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/academy-guide",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -907,7 +907,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/academy-guide/SKILL.md",
         "sourceHash": "f27992510c051355dfe68c92394d509af730da5298094ec86834ee40bbd31376",
-        "extractedAt": 1798206248773
+        "extractedAt": 1798239187534
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -928,13 +928,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/algorithmic-art",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -958,7 +958,7 @@
         "example": "\"Organic Turbulence\" Philosophy: Chaos constrained by natural law, order emerging from disorder. Algorithmic expression: Flow fields driven by layered Perlin noise. Thousands of particles following vector forces, their trails accumulating into organic density maps. Multiple noise octaves create turbulent regions and…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/algorithmic-art/SKILL.md",
         "sourceHash": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
-        "extractedAt": 1798206248776
+        "extractedAt": 1798239187537
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -979,13 +979,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/brand-guidelines",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1001,7 +1001,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/brand-guidelines/SKILL.md",
         "sourceHash": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
-        "extractedAt": 1798206248778
+        "extractedAt": 1798239187538
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1022,13 +1022,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/canvas-design",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1049,7 +1049,7 @@
         "example": "\"Concrete Poetry\" Philosophy: Communication through monumental form and bold geometry. Visual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/canvas-design/SKILL.md",
         "sourceHash": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b",
-        "extractedAt": 1798206248779
+        "extractedAt": 1798239187539
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1070,13 +1070,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/claude-api",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1093,7 +1093,7 @@
         "example": "Prefix match. Any byte change anywhere in the prefix invalidates everything after it. Render order is tools -> system -> messages. Keep stable content first (frozen system prompt, deterministic tool list), put volatile content (timestamps, per-request IDs, varying questions) after the last cachecontrol breakpoint.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/claude-api/SKILL.md",
         "sourceHash": "ecd0d4009acbe76cf21ab4653a928760a1ae282daacae22c12ca64e9a3829074",
-        "extractedAt": 1798206248780
+        "extractedAt": 1798239187540
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1114,13 +1114,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/discernment-nudge",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1137,7 +1137,7 @@
         "example": "The nudge is two or three follow-up questions the user could send back to you, each one referencing something concrete from the answer you just gave — a number, a named step, an assumption. Generic prompts (\"Can you verify those facts?\") defeat the purpose; the value is in the specificity.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/discernment-nudge/SKILL.md",
         "sourceHash": "9191177c4a8ef11a20dace786d708506b22d43e748c71287bb823de0dc812dad",
-        "extractedAt": 1798206248782
+        "extractedAt": 1798239187541
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1158,13 +1158,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/doc-coauthoring",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1188,7 +1188,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/doc-coauthoring/SKILL.md",
         "sourceHash": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
-        "extractedAt": 1798206248782
+        "extractedAt": 1798239187541
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1209,13 +1209,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/docx",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1232,7 +1232,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/docx/SKILL.md",
         "sourceHash": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288",
-        "extractedAt": 1798206248784
+        "extractedAt": 1798239187542
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1253,13 +1253,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/frontend-design",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1282,7 +1282,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/frontend-design/SKILL.md",
         "sourceHash": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
-        "extractedAt": 1798206248784
+        "extractedAt": 1798239187543
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1303,13 +1303,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/internal-comms",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1333,7 +1333,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/internal-comms/SKILL.md",
         "sourceHash": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
-        "extractedAt": 1798206248785
+        "extractedAt": 1798239187543
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1354,13 +1354,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/mcp-builder",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1379,7 +1379,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/mcp-builder/SKILL.md",
         "sourceHash": "b483b56d6673134497e45489c317f26ae0f1429c194db0297e43073e17e6748c",
-        "extractedAt": 1798206248785
+        "extractedAt": 1798239187544
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1400,13 +1400,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pdf",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1427,7 +1427,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pdf/SKILL.md",
         "sourceHash": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
-        "extractedAt": 1798206248786
+        "extractedAt": 1798239187544
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1448,13 +1448,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pptx",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1470,7 +1470,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pptx/SKILL.md",
         "sourceHash": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
-        "extractedAt": 1798206248786
+        "extractedAt": 1798239187545
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1491,13 +1491,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/skill-creator",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1521,7 +1521,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md",
         "sourceHash": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
-        "extractedAt": 1798206248787
+        "extractedAt": 1798239187546
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1541,13 +1541,13 @@
         "avatar": "https://github.com/anthropics.png"
       },
       "gitUrl": "https://github.com/anthropics/skills",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1731,13 +1731,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/slack-gif-creator",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1756,7 +1756,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/slack-gif-creator/SKILL.md",
         "sourceHash": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22",
-        "extractedAt": 1798206248788
+        "extractedAt": 1798239187547
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1777,13 +1777,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/theme-factory",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1806,7 +1806,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/theme-factory/SKILL.md",
         "sourceHash": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
-        "extractedAt": 1798206248788
+        "extractedAt": 1798239187547
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1827,13 +1827,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/web-artifacts-builder",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1856,7 +1856,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/web-artifacts-builder/SKILL.md",
         "sourceHash": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
-        "extractedAt": 1798206248789
+        "extractedAt": 1798239187548
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1877,13 +1877,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/webapp-testing",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1900,7 +1900,7 @@
         "example": "python scripts/withserver.py --server \"npm run dev\" --port 5173 -- python yourautomation.py",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/webapp-testing/SKILL.md",
         "sourceHash": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
-        "extractedAt": 1798206248790
+        "extractedAt": 1798239187548
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1921,13 +1921,13 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/xlsx",
-      "stars": 212146,
+      "stars": 212232,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212146,
-        "forks": 24731,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 212232,
+        "forks": 24745,
+        "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -1943,7 +1943,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/xlsx/SKILL.md",
         "sourceHash": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
-        "extractedAt": 1798206248790
+        "extractedAt": 1798239187549
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -74909,8 +74909,8 @@
         "trigger": "Use when adding a bundled app icon to Dozzle for a container image that shows no logo, or when an image resolves to the wrong icon",
         "steps": [],
         "sourceUrl": "https://github.com/amir20/dozzle/blob/HEAD/.claude/skills/add-app-icon/SKILL.md",
-        "sourceHash": "e768acbe48d5414d9c1e9539000930c9ed0419b4208d7bc7ae927b00dd51ddd0",
-        "extractedAt": 1791501639498
+        "sourceHash": "cdd245e1825119944f173a874674e5d95eae17b80cc24e1e6cbe55970d5856b8",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -74953,8 +74953,8 @@
         "trigger": "Use when Dozzle needs to be running in a browser to test a change by hand (clicking the UI, screenshots, driving it with Chrome or Playwright). Starts an instance on a free port derived from this worktree, so several worktrees can each have one at the same time, and never disturbs an instance someone else started.",
         "steps": [],
         "sourceUrl": "https://github.com/amir20/dozzle/blob/HEAD/.claude/skills/run-dev-instance/SKILL.md",
-        "sourceHash": "0694c5442bb7203762b6584de6c7d47d9c28b0ad08e67d30a39c6b62f74eaba6",
-        "extractedAt": 1791501639498
+        "sourceHash": "9336d456af8ff5ded30b9071ddc49c85b0ac53a28413aa7f56e45455e980f1c3",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -74993,12 +74993,12 @@
       "howToUse": "A visual change landed (logo, color, spacing, fonts) and make int will fail on visual.spec.ts until snapshots are regenerated.；A snapshot test reports diffs you've confirmed are intentional.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use when Playwright visual snapshots in e2e/visual.spec.ts-snapshots/ need to be regenerated after a UI change (logo, theme, layout, anything that affects rendered pixels) and the integration suite needs to be rerun via make int",
-        "trigger": "A visual change landed (logo, color, spacing, fonts) and make int will fail on visual.spec.ts until snapshots are regenerated.；A snapshot test reports diffs you've confirmed are intentional.",
+        "summary": "Use when Playwright visual snapshots in e2e/visual.spec.ts-snapshots/ need to be regenerated after a UI change (logo, theme, layout, anything that affects rendered pixels) and the integration suite needs to be rerun via just int",
+        "trigger": "A visual change landed (logo, color, spacing, fonts) and just int will fail on visual.spec.ts until snapshots are regenerated.；A snapshot test reports diffs you've confirmed are intentional.",
         "steps": [],
         "sourceUrl": "https://github.com/amir20/dozzle/blob/HEAD/.claude/skills/update-int-snapshots/SKILL.md",
-        "sourceHash": "c2e0a96cc2b0b0ac8a957850189646cd1ccbd5bb374595dcd3717a4718c3fa1f",
-        "extractedAt": 1791501639499
+        "sourceHash": "b4887589ad8b58514c81b6d6c44ae99ad0ff3f2b1896424d4c00e95c53f0ecff",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -97611,8 +97611,8 @@
         "trigger": "Turn long videos (podcasts, webinars, streams) into vertical 9:16 clips with subtitles, re-cut them, and publish them to TikTok, Instagram, YouTube, Facebook, LinkedIn, Threads and Bluesky via the OpenShorts API or MCP server. Use when the user wants to clip a video into shorts, find the best moments of a video, restyle captions on a clip, re-cut a clip, schedule or post clips to social…",
         "steps": [],
         "sourceUrl": "https://github.com/mutonby/openshorts/blob/HEAD/skills/openshorts/SKILL.md",
-        "sourceHash": "231f190744fc97ddff94d69b7f8f27eee1f6867c3e3e8968dd39c46723eff010",
-        "extractedAt": 1795642852873
+        "sourceHash": "145f8f30d53884920a000219e6f9f16beb54fbfd4b5b5d01846957a225c1d017",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -143486,6 +143486,93 @@
       "sourceId": "tinyplex-tinybase"
     },
     {
+      "id": "chevey339-kelivo-assets-skills-skill-creator",
+      "name": "skill-creator",
+      "titleZh": "skill-creator",
+      "description": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "Chevey339",
+        "url": "https://github.com/Chevey339",
+        "verified": false,
+        "avatar": "https://github.com/Chevey339.png"
+      },
+      "gitUrl": "https://github.com/Chevey339/kelivo",
+      "subPath": "assets/skills/skill-creator",
+      "stars": 5192,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5192,
+        "forks": 615,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 75,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
+        "trigger": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
+        "steps": [],
+        "sourceUrl": "https://github.com/Chevey339/kelivo/blob/HEAD/assets/skills/skill-creator/SKILL.md",
+        "sourceHash": "bf8e0585d60955cab70381da9ebb60ef32c8a87775b280314438b0effa000649",
+        "extractedAt": 1798239193673
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "chevey339-kelivo"
+    },
+    {
+      "id": "chevey339-kelivo-assets-skills-visualize",
+      "name": "visualize",
+      "titleZh": "visualize",
+      "description": "Create a native interactive calculator, conditional form, chart or data table when local input changes help answer the user. Also handles repairs to an existing Kelivo interface.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "Chevey339",
+        "url": "https://github.com/Chevey339",
+        "verified": false,
+        "avatar": "https://github.com/Chevey339.png"
+      },
+      "gitUrl": "https://github.com/Chevey339/kelivo",
+      "subPath": "assets/skills/visualize",
+      "stars": 5192,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5192,
+        "forks": 615,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 75,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create a native interactive calculator, conditional form, chart or data table when local input changes help answer the user. Also handles repairs to an existing Kelivo interface.",
+        "steps": [],
+        "sourceUrl": "https://github.com/Chevey339/kelivo/blob/HEAD/assets/skills/visualize/SKILL.md",
+        "sourceHash": "b22b1a04cfbf070e15b14b43b17518dcd19142b083b417a900bce41b2955007e",
+        "extractedAt": 1798239193674
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "chevey339-kelivo"
+    },
+    {
       "id": "atilaahmettaner-tradingview-mcp-openclaw",
       "name": "tradingview-mcp",
       "titleZh": "tradingview-mcp",
@@ -149000,6 +149087,100 @@
       "sourceId": "zebbern-claude-code-guide"
     },
     {
+      "id": "dexhunter-seedance2-skill-root",
+      "name": "seedance-prompt-en",
+      "titleZh": "seedance-prompt-en",
+      "description": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "dexhunter",
+        "url": "https://github.com/dexhunter",
+        "verified": false,
+        "avatar": "https://github.com/dexhunter.png"
+      },
+      "gitUrl": "https://github.com/dexhunter/seedance2-skill",
+      "stars": 4710,
+      "halowakeScore": 92,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 4710,
+        "forks": 398,
+        "lastCommitDaysAgo": 97,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
+        "trigger": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
+        "steps": [
+          "Clarify the goal: What type of video? (Ad, drama, MV, educational, vlog, etc.)",
+          "Identify available assets: What images, videos, audio does the user have?",
+          "Assign roles: Map each asset to its function (first frame, character ref, camera ref, etc.)",
+          "Structure the prompt:",
+          "Open with subject and scene setup",
+          "Add time-segmented action descriptions for videos > 8s"
+        ],
+        "sourceUrl": "https://github.com/dexhunter/seedance2-skill/blob/HEAD/SKILL.md",
+        "sourceHash": "107dd9fa5ef46f64d3d5183957244fd42f32a91df57e615ba63338c1344cf442",
+        "extractedAt": 1798239192092
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "dexhunter-seedance2-skill"
+    },
+    {
+      "id": "dexhunter-seedance2-skill-zh",
+      "name": "seedance-prompt-zh",
+      "titleZh": "seedance-prompt-zh",
+      "description": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "dexhunter",
+        "url": "https://github.com/dexhunter",
+        "verified": false,
+        "avatar": "https://github.com/dexhunter.png"
+      },
+      "gitUrl": "https://github.com/dexhunter/seedance2-skill",
+      "subPath": "zh",
+      "stars": 4710,
+      "halowakeScore": 92,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 4710,
+        "forks": 398,
+        "lastCommitDaysAgo": 97,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
+        "trigger": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
+        "steps": [],
+        "sourceUrl": "https://github.com/dexhunter/seedance2-skill/blob/HEAD/zh/SKILL.md",
+        "sourceHash": "3ef949443bf7947bd45f53571176602a313df5eec41b7e2a2cb97d54625c6833",
+        "extractedAt": 1798239192092
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "dexhunter-seedance2-skill"
+    },
+    {
       "id": "google-anneal-skills-boundary-audit",
       "name": "boundary-audit",
       "titleZh": "boundary-audit",
@@ -151280,6 +151461,50 @@
       "sourceId": "microsoft-flint-chart"
     },
     {
+      "id": "kunchenguid-gnhf-skills-gnhf",
+      "name": "gnhf",
+      "titleZh": "gnhf",
+      "description": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "kunchenguid",
+        "url": "https://github.com/kunchenguid",
+        "verified": false,
+        "avatar": "https://github.com/kunchenguid.png"
+      },
+      "gitUrl": "https://github.com/kunchenguid/gnhf",
+      "subPath": "skills/gnhf",
+      "stars": 4375,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4375,
+        "forks": 334,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
+        "trigger": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
+        "steps": [],
+        "sourceUrl": "https://github.com/kunchenguid/gnhf/blob/HEAD/skills/gnhf/SKILL.md",
+        "sourceHash": "a8f4f4d7b44134808ad15781b769e7c0d972ef06b095ba94c49208f244e5f9e8",
+        "extractedAt": 1798239194634
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "kunchenguid-gnhf"
+    },
+    {
       "id": "copilotkit-openintelligentui-apps-agent-skills-advanced-visualization",
       "name": "advanced-visualization",
       "titleZh": "advanced-visualization",
@@ -152846,100 +153071,6 @@
       "sourceId": "jimliu-baoyu-design"
     },
     {
-      "id": "dexhunter-seedance2-skill-root",
-      "name": "seedance-prompt-en",
-      "titleZh": "seedance-prompt-en",
-      "description": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "dexhunter",
-        "url": "https://github.com/dexhunter",
-        "verified": false,
-        "avatar": "https://github.com/dexhunter.png"
-      },
-      "gitUrl": "https://github.com/dexhunter/seedance2-skill",
-      "stars": 4245,
-      "halowakeScore": 99,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4245,
-        "forks": 344,
-        "lastCommitDaysAgo": 21,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
-        "trigger": "Write effective prompts for Jimeng Seedance 2.0 multimodal AI video generation. Use when users want to create video prompts using text, images, videos, and audio inputs with the @ reference system. Covers camera movements, effects replication, video extension, editing, music beat-matching, e-commerce ads, short dramas, and educational content.",
-        "steps": [
-          "Clarify the goal: What type of video? (Ad, drama, MV, educational, vlog, etc.)",
-          "Identify available assets: What images, videos, audio does the user have?",
-          "Assign roles: Map each asset to its function (first frame, character ref, camera ref, etc.)",
-          "Structure the prompt:",
-          "Open with subject and scene setup",
-          "Add time-segmented action descriptions for videos > 8s"
-        ],
-        "sourceUrl": "https://github.com/dexhunter/seedance2-skill/blob/HEAD/SKILL.md",
-        "sourceHash": "107dd9fa5ef46f64d3d5183957244fd42f32a91df57e615ba63338c1344cf442",
-        "extractedAt": 1791697539808
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "dexhunter-seedance2-skill"
-    },
-    {
-      "id": "dexhunter-seedance2-skill-zh",
-      "name": "seedance-prompt-zh",
-      "titleZh": "seedance-prompt-zh",
-      "description": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "dexhunter",
-        "url": "https://github.com/dexhunter",
-        "verified": false,
-        "avatar": "https://github.com/dexhunter.png"
-      },
-      "gitUrl": "https://github.com/dexhunter/seedance2-skill",
-      "subPath": "zh",
-      "stars": 4245,
-      "halowakeScore": 99,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4245,
-        "forks": 344,
-        "lastCommitDaysAgo": 21,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
-        "trigger": "为即梦 Seedance 2.0 多模态AI视频生成模型撰写高质量提示词。当用户需要使用文本、图片、视频、音频等多模态输入创作视频提示词时触发。涵盖@引用语法、运镜复刻、特效模仿、视频延长、视频编辑、音乐卡点、电商广告、短剧创作、科普教育等场景。",
-        "steps": [],
-        "sourceUrl": "https://github.com/dexhunter/seedance2-skill/blob/HEAD/zh/SKILL.md",
-        "sourceHash": "3ef949443bf7947bd45f53571176602a313df5eec41b7e2a2cb97d54625c6833",
-        "extractedAt": 1791697539809
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "dexhunter-seedance2-skill"
-    },
-    {
       "id": "corpus-worldwonderer-oh-story-claudecode-skills-story-import-55fbfca3",
       "name": "story-import",
       "titleZh": "story-import",
@@ -153290,94 +153421,6 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "copilotkit-opengenerativeui"
-    },
-    {
-      "id": "chevey339-kelivo-assets-skills-skill-creator",
-      "name": "skill-creator",
-      "titleZh": "skill-creator",
-      "description": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "Chevey339",
-        "url": "https://github.com/Chevey339",
-        "verified": false,
-        "avatar": "https://github.com/Chevey339.png"
-      },
-      "gitUrl": "https://github.com/Chevey339/kelivo",
-      "subPath": "assets/skills/skill-creator",
-      "stars": 4192,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4192,
-        "forks": 470,
-        "lastCommitDaysAgo": 2,
-        "issueCloseRate": 75,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
-        "trigger": "Create or improve skills, turn a conversation into reusable SKILL.md instructions, and validate their behavior. Use when the user asks to build, revise, or test a skill.",
-        "steps": [],
-        "sourceUrl": "https://github.com/Chevey339/kelivo/blob/HEAD/assets/skills/skill-creator/SKILL.md",
-        "sourceHash": "e6dab535a636aafa4f99bc54c33134072ce120a33a060e72d24d155f49324e44",
-        "extractedAt": 1791697540742
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "chevey339-kelivo"
-    },
-    {
-      "id": "kunchenguid-gnhf-skills-gnhf",
-      "name": "gnhf",
-      "titleZh": "gnhf",
-      "description": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "kunchenguid",
-        "url": "https://github.com/kunchenguid",
-        "verified": false,
-        "avatar": "https://github.com/kunchenguid.png"
-      },
-      "gitUrl": "https://github.com/kunchenguid/gnhf",
-      "subPath": "skills/gnhf",
-      "stars": 4185,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4185,
-        "forks": 314,
-        "lastCommitDaysAgo": 7,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
-        "trigger": "Use when the user asks to run GNHF, says they are going to sleep or leaving and wants an agent-managed coding run, asks to supervise, steer, or review an active GNHF run, or gives feedback on GNHF results.",
-        "steps": [],
-        "sourceUrl": "https://github.com/kunchenguid/gnhf/blob/HEAD/skills/gnhf/SKILL.md",
-        "sourceHash": "b385f541fcdd06f8c764c9b9b7bf3e3cd94e0f61fbd42c85067a572936e5a2b3",
-        "extractedAt": 1791697541460
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "kunchenguid-gnhf"
     },
     {
       "id": "kkkkhazix-human-writing-human-writing",
@@ -161566,12 +161609,11 @@
       "howToUse": "Speed up a slow Python, Node.js/TypeScript, Ruby, Java, Go, PHP, C, C++ or C# app by porting its hottest pure functions to Rust and proving each port gives the same results on real recorded calls. Use when the user wants their Python code faster, asks about hot paths or profiling, or says \"rewrite the slow part in Rust\".",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Speed up a slow Python, Node.js/TypeScript, Ruby, Java, Go, PHP, C, C++ or C# app by porting its hottest pure functions to Rust and proving each port gives the same results on real recorded calls. Use when the user wants their Python code faster, asks about hot paths or profiling, or says \"rewrite the slow part in Rust\".",
-        "trigger": "Speed up a slow Python, Node.js/TypeScript, Ruby, Java, Go, PHP, C, C++ or C# app by porting its hottest pure functions to Rust and proving each port gives the same results on real recorded calls. Use when the user wants their Python code faster, asks about hot paths or profiling, or says \"rewrite the slow part in Rust\".",
+        "summary": "Diagnose a slow command, application or local HTTP scenario with Fast Anything. Use to profile a real workload, trace a Git regression or compare likely fixes before editing.",
         "steps": [],
         "sourceUrl": "https://github.com/EL4CTEO/fast-anything/blob/HEAD/skills/fast-anything/SKILL.md",
-        "sourceHash": "86d532ae07d12bc783480bf2ca76506d469a513e518397df3dcfd7edbd7b594f",
-        "extractedAt": 1795642854087
+        "sourceHash": "1e1522be2f1c7a5e622c3c997fdb3bbc6f5dbd7cb492a9f2e2b0f96e8bfb2ad5",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -251255,6 +251297,502 @@
       "sourceId": "olaxbt-ai-market-maker"
     },
     {
+      "id": "jimliu-baoyu-design-artifact-types-data",
+      "name": "data",
+      "titleZh": "data",
+      "description": "Make and change a Data artifact: a dashboard, metrics page, KPI tracker, scorecard, data visualization or recurring report, as a page or scroll story of charts, numbers and tables that works itself out again each time someone opens it, from live queries on the person's MCP connectors, uploaded files and calculations. Its content is the artifact's own document store (small JSON documents under db/), written through ArtifactData under a host or `open-artifacts write-db` locally, never as free-form files. Use for any of those, whatever the data and wherever it comes from, and when someone sends a request from a dashboard's page.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/data",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make and change a Data artifact: a dashboard, metrics page, KPI tracker, scorecard, data visualization or recurring report, as a page or scroll story of charts, numbers and tables that works itself out again each time someone opens it, from live queries on the person's MCP connectors, uploaded files and calculations. Its content is the artifact's own document store (small JSON documents under…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/data/SKILL.md",
+        "sourceHash": "18c56897f19398384c8df88033a5fdda150ad39d911f0cbc039421ee2dbf8633",
+        "extractedAt": 1798239191190
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-design",
+      "name": "design",
+      "titleZh": "design",
+      "description": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and send requests back to the agent. Use when someone asks for UI screens, a landing page or web page design, app mockups, component explorations, diagrams, print pieces or a clickable prototype as an editable canvas, names the Design (canvas) type, or wants to change a folder that holds project/canvas.json. Can install a design system and build with its tokens and real components. Not for a one-off HTML file outside this format or a slide deck.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/design",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and send requests back to the agent. Use when someone asks for UI screens, a landing page or web page…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and send requests back to the agent. Use when someone asks for UI screens, a landing page or web page…",
+        "trigger": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and send requests back to the agent. Use when someone asks for UI screens, a landing page or web page…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/design/SKILL.md",
+        "sourceHash": "1e5e64c032962ef5f196c8a0dfee2bcb9043e8cf43e6eaecceb6e5d231d9beb4",
+        "extractedAt": 1798239191191
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-design-system",
+      "name": "design-system",
+      "titleZh": "design-system",
+      "description": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components and assets. Use when the user asks for a design system or brand kit in this format, built from a code repository, a design tool or scratch, names the Design System type, or wants to revise a folder that holds project/design-system.json. Design and Slides artifacts install these systems. Not for a free-form HTML style guide, UI kit or token page.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/design-system",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components and assets. Use when the user asks for a design system or brand kit in this format, built from a code…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components and assets. Use when the user asks for a design system or brand kit in this format, built from a code…",
+        "trigger": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components and assets. Use when the user asks for a design system or brand kit in this format, built from a code…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/design-system/SKILL.md",
+        "sourceHash": "eb6cc9fd0a09a1dc42d30e19216bd5db2a03fa1354f0c335b1b422fc19f67ed4",
+        "extractedAt": 1798239191191
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-docs",
+      "name": "docs",
+      "titleZh": "docs",
+      "description": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips for dates, @-mentions, links to tabs and dropdowns. This skill's script creates the doc (from markdown or a skeleton), imports a Markdown, Word (.docx) or PDF file as a new doc or a new tab, reads it, edits it in place block by block or as suggestions the person accepts or rejects, and exports it as Markdown, text, Word, PDF or HTML; a local page shows it where people type, comment, react and look back through each tab's versions, shared on the local network by link when asked. Use when someone asks for a document, report, plan, proposal, brief, memo, spec, handbook, guide or meeting notes to keep, share, comment on or revise together (even one they will send as Word or PDF), names the Docs type, or wants to change a folder that holds doc/doc.json. Not for a static HTML page, changing a Word file (.docx) they already have as Word, a slide deck, or an answer read once in chat.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/docs",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips for dates, @-mentions, links to tabs and dropdowns. This skill's script creates the doc (from…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips for dates, @-mentions, links to tabs and dropdowns. This skill's script creates the doc (from…",
+        "trigger": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips for dates, @-mentions, links to tabs and dropdowns. This skill's script creates the doc (from…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/docs/SKILL.md",
+        "sourceHash": "fd15416fe20cb9998333aa2082f4b73db8ea99a93202adcd17339e42a246fd41",
+        "extractedAt": 1798239191192
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-motion",
+      "name": "motion",
+      "titleZh": "motion",
+      "description": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when the person wants keyframes, adjustable controls, several takes or different layouts. Scenes use HTML, CSS and JavaScript to draw at a given time. Store the film through ArtifactData or open-artifacts write-db.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/motion",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when the person wants keyframes, adjustable controls, several takes or different layouts. Scenes use…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when the person wants keyframes, adjustable controls, several takes or different layouts. Scenes use…",
+        "trigger": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when the person wants keyframes, adjustable controls, several takes or different layouts. Scenes use…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/motion/SKILL.md",
+        "sourceHash": "f47a36a4fe9323fafa6ada73906c103e6e88fb4fb84dc3d9225840908607229b",
+        "extractedAt": 1798239191192
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-page",
+      "name": "page",
+      "titleZh": "page",
+      "description": "Make a free page: one complete HTML document you write yourself, kept as index.html in the artifact's folder with any files it needs beside it, opened as a live local page the person can use and comment on. The page can keep a small shared database, store files people add, hand the viewer a file to save, know who is viewing and talk to other open views, through the runtime capabilities you declare with the capabilities argument of Artifact publish. Use for a small interactive thing no other type fits: a widget or tool, a calculator, a mini game, an explainer page, a poll, checklist or sign-up sheet that remembers what people do on it. Use it too for a web page the person gives by URL to translate, rebuild or keep a copy of, carried over with its own markup, stylesheets, pictures, SVGs, fonts and scripts. Not for a slide deck, a design to iterate on, a dashboard from data, a document, a spreadsheet or a film: those have types of their own.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/page",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make a free page: one complete HTML document you write yourself, kept as index.html in the artifact's folder with any files it needs beside it, opened as a live local page the person can use and comment on. The page can keep a small shared database, store files people add, hand the viewer a file to save, know who is viewing and talk to other open views, through the runtime capabilities you…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/page/SKILL.md",
+        "sourceHash": "145e9f0d62e13580f7eb5eef17b67d8ea0143439fa7ffc1a34d90cca8f1cf96b",
+        "extractedAt": 1798239191192
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-sheets",
+      "name": "sheets",
+      "titleZh": "sheets",
+      "description": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a spreadsheet, a workbook, a tracker, a budget, a list of records or a financial model they can edit, or when they send a request from a Sheet's page. Not for a CSV or .xlsx file you are asked to produce, a dashboard page, a document or a slide deck.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/sheets",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a spreadsheet, a workbook, a tracker, a budget, a list of records or a financial model they can edit, or when…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a spreadsheet, a workbook, a tracker, a budget, a list of records or a financial model they can edit, or when…",
+        "trigger": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a spreadsheet, a workbook, a tracker, a budget, a list of records or a financial model they can edit, or when…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/sheets/SKILL.md",
+        "sourceHash": "4b084362528fb17bf825beb004855b71270207c436234941359bb91dfb2108ca",
+        "extractedAt": 1798239191193
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-slides",
+      "name": "slides",
+      "titleZh": "slides",
+      "description": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing project/deck.css or, in older decks, a closed subset of HTML and inline CSS. A local page shows the deck with a slide rail and an overview, lets people retype, move and restyle things, write speaker notes, add builds and transitions, present full screen, export PDF, HTML or PowerPoint and send requests back to the agent. Use when someone asks for a slide deck, presentation, pitch deck, report deck, lecture or talk slides, names the Slides type, or wants to change a folder that holds project/deck.json. Can install a design system and use its colors, type and fonts. Not for a one-off single-file HTML deck, a document, or a free-form HTML page.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/slides",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing project/deck.css or, in older decks, a closed subset of HTML and inline CSS. A local page shows the deck…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing project/deck.css or, in older decks, a closed subset of HTML and inline CSS. A local page shows the deck…",
+        "trigger": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing project/deck.css or, in older decks, a closed subset of HTML and inline CSS. A local page shows the deck…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/slides/SKILL.md",
+        "sourceHash": "4f1136f6c53368f67aa7825685f23e1f9044689673f72e006b1a9bd9072dc619",
+        "extractedAt": 1798239191193
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-artifact-types-whiteboard",
+      "name": "whiteboard",
+      "titleZh": "whiteboard",
+      "description": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON documents under db/), written through ArtifactData under a host or `open-artifacts write-db` locally, never as free-form files. Use when someone asks for a whiteboard, a brainstorm, a flowchart or architecture diagram, a retro or planning board, a mind map, a storyboard or a sketch they can edit, or when they send a request from a board. Not for a slide deck, a document or a pixel-exact UI design.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "artifact-types/whiteboard",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON documents under db/), written through ArtifactData under a host or open-artifacts write-db locally, never…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON documents under db/), written through ArtifactData under a host or open-artifacts write-db locally, never…",
+        "trigger": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON documents under db/), written through ArtifactData under a host or open-artifacts write-db locally, never…",
+        "steps": [],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/artifact-types/whiteboard/SKILL.md",
+        "sourceHash": "97949760800cad590e83cf06a8fc9161f61f4a556e8be4d351b260979b25cf33",
+        "extractedAt": 1798239191194
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-plugins-omp-skills-open-artifacts",
+      "name": "open-artifacts",
+      "titleZh": "open-artifacts",
+      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types `/open-artifacts <type> <what to make>`, or asks for something they will look at closely, keep, change, comment on or present - a presentation, pitch or talk deck; app screens, a mockup, a landing page, a poster, flyer or graphic, or \"a few options\" to look at; a brainstorm or retro board, a flowchart or an architecture sketch; a dashboard, KPI tracker or recurring report from their data; a document, report, proposal, plan, spec, memo or notes to keep, share or comment on; a short animated video, an explainer, a promo or a GIF; a widget or mini game - or asks to keep or share a diagram you drew, or to make an Open Artifacts template or type. Not for answers read once, code, or a file in a format they named.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "plugins/omp/skills/open-artifacts",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types /open-artifacts , or asks for something they will look at closely, keep, change, comment on or…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types /open-artifacts , or asks for something they will look at closely, keep, change, comment on or…",
+        "trigger": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types /open-artifacts , or asks for something they will look at closely, keep, change, comment on or…",
+        "steps": [
+          "Type. Take the type id from the first word after /open-artifacts, or from the request (see above). A type's address in the request (open-artifacts://type/, or open-artifacts://type/@ for a marketplace's template, as the…",
+          "Material. Gather what goes in it before you create it: read the files they gave you, look up what you need. If the request needs things only the person has (the topic, the content, the brand) and the message gives none,…",
+          "Create it: Artifact {action: \"publish\", typeurl: \"open-artifacts://type/\", title: \"\", open: \"afterfirstwrite\"}. If you already have the type URL or the create call, skip quickstart. Open Artifacts chooses the folder and…",
+          "Fill it. The result carries the artifact's url, its root folder, its viewurl and the type's own instructions. Follow those instructions exactly: they say which files to write into root (with your own file tools, or,…",
+          "Show it. With open: \"afterfirstwrite\" (the default) the page opens in the computer's browser once you write. Otherwise, once the content is written — or right after the first playable batch when the type's instructions…",
+          "Tell them in a sentence or two what you made, and that they can comment on the page and press \"Send to OMP\" to send you their comments. Always include viewurl as a link in your final reply so they can open or return to…"
+        ],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/plugins/omp/skills/open-artifacts/SKILL.md",
+        "sourceHash": "58cee3ab4c83eb83efab9338f506e061bd83f27e74d0963f68cccbb607248758",
+        "extractedAt": 1798239191194
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
+      "id": "jimliu-baoyu-design-skills-open-artifacts",
+      "name": "open-artifacts",
+      "titleZh": "open-artifacts",
+      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types `/open-artifacts <type> <what to make>`, or asks for something they will look at closely, keep, change, comment on or present - a presentation, pitch or talk deck; app screens, a mockup, a landing page, a poster, flyer or graphic, or \"a few options\" to look at; a brainstorm or retro board, a flowchart or an architecture sketch; a dashboard, KPI tracker or recurring report from their data; a document, report, proposal, plan, spec, memo or notes to keep, share or comment on; a short animated video, an explainer, a promo or a GIF; a widget or mini game - or asks to keep or share a diagram you drew, or to make an Open Artifacts template or type. Not for answers read once, code, or a file in a format they named.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "JimLiu",
+        "url": "https://github.com/JimLiu",
+        "verified": false,
+        "avatar": "https://github.com/JimLiu.png"
+      },
+      "gitUrl": "https://github.com/JimLiu/baoyu-design",
+      "subPath": "skills/open-artifacts",
+      "stars": 2112,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 2112,
+        "forks": 179,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types /open-artifacts , or asks for something they will look at closely, keep, change, comment on or…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types /open-artifacts , or asks for something they will look at closely, keep, change, comment on or…",
+        "trigger": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types /open-artifacts , or asks for something they will look at closely, keep, change, comment on or…",
+        "steps": [
+          "Type. Take the type id from the first word after /open-artifacts, or from the request (see above). A type's address in the request (open-artifacts://type/, or open-artifacts://type/@ for a marketplace's template, as the…",
+          "Material. Gather what goes in it before you create it: read the files they gave you, look up what you need. If the request needs things only the person has (the topic, the content, the brand) and the message gives none,…",
+          "Create it: Artifact {action: \"publish\", typeurl: \"open-artifacts://type/\", title: \"\", open: \"afterfirstwrite\"}. If you already have the type URL or the create call, skip quickstart. Open Artifacts chooses the folder and…",
+          "Fill it. The result carries the artifact's url, its root folder, its viewurl and the type's own instructions. Follow those instructions exactly: they say which files to write into root (with your own file tools, or,…",
+          "Show it. If the create result says open: \"afterfirstwrite\" (the default when your app shows pages), the page opens by itself in your app once you write. Otherwise, once the content is written — or right after the first…",
+          "Tell them in a sentence or two what you made, and that they can comment on the page and press \"Send to agent\" to send you their comments. Always include viewurl as a link in your final reply so they can open or return…"
+        ],
+        "sourceUrl": "https://github.com/JimLiu/baoyu-design/blob/HEAD/skills/open-artifacts/SKILL.md",
+        "sourceHash": "423280cb1d8f8ff3edf4194b256dd0459943ce2973ca2ebd2c7c66ff0449cc55",
+        "extractedAt": 1798239191195
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jimliu-baoyu-design"
+    },
+    {
       "id": "corpus-k-dense-ai-claude-scientific-writer-claude-skills-poster-presentation-6d134c24",
       "name": "poster-presentation",
       "titleZh": "poster-presentation",
@@ -261732,8 +262270,8 @@
           "When a term is ambiguous, consult the glossary. Do not guess."
         ],
         "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws/blob/HEAD/skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md",
-        "sourceHash": "1bea309186cd0ae609be2fec30db03c79de7d3e67ae79bef58b7eca9c2c57b4b",
-        "extractedAt": 1790660640110
+        "sourceHash": "1f0a08b26a75ac107f5f07bb841fd6a176077eae53b40df23044831b1190cdde",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -261770,18 +262308,18 @@
       "sourceId": "agent-skills-corpus",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Provisions and manages Aurora DSQL clusters, connects via psql or DSQL Connectors, manages schemas, runs queries, migrates from MySQL, diagnoses query plans, and develops apps on serverless distributed SQL. Covers IAM auth, multi-tenant patterns, MySQL-to-DSQL migration, DDL, query plans, and SAFE SQL CONSTRUCTION — tenantid from untrusted input, UUID entityids, caller-supplied sort columns,…",
+        "summary": "Provisions and manages Aurora DSQL clusters, connects via psql or DSQL Connectors, manages schemas, runs queries, migrates from MySQL or PostgreSQL, diagnoses query plans and cluster performance (Database Insights AAS, wait events), sets DPU usage and cost alarms, and develops apps on serverless distributed SQL. Covers IAM auth, multi-tenant patterns, DDL, limits, error codes, foreign keys,…",
         "steps": [
-          "You MUST verify the following tools are available before proceeding: psql (>=14 for SNI support) and the AWS CLI v2 with aws dsql generate-db-connect-auth-token (and generate-db-connect-admin-auth-token for DDL/role…",
-          "You SHOULD also confirm the AWS MCP Server is available when the user's decision depends on a precise service limit; if absent, use the defaults in the table above and note that limits should be verified against DSQL…",
-          "You MUST inform the user about any missing tools with a clear message",
-          "You MUST ask if the user wants to proceed despite missing tools",
-          "You MUST use the scoped (non-admin) IAM auth token for read-only diagnostics whenever the user has a scoped role configured; reserve the IAM admin auth token for cluster setup, role grants, and DDL",
-          "For cluster lifecycle (create / inspect / delete), see Workflow 0a"
+          "Explore: list tables and columns with ./scripts/psql-connect.sh --cluster --user --command \"...\" (--admin until a scoped role exists) against informationschema — see database-tools.md.",
+          "Query: use psql-connect.sh (or the language connector in app code) for SELECT queries. MUST include tenantid in WHERE for multi-tenant apps. MUST build SQL with safequery.build() — see input-validation.md.",
+          "Schema changes: use ./scripts/psql-connect.sh --admin (or the language connector with the IAM admin auth token). One DDL per transaction; CREATE INDEX ASYNC in a separate statement. Use dsql-lint to validate first.…",
+          "Bulk load data: use aurora-dsql-loader for CSV/TSV/Parquet — load data-loading.md for details. Check the inferred schema on a sample load first.",
+          "You MUST verify the tools in the scripts-guide.md prerequisites are available before proceeding: psql/libpq 16 or later (on 14–15, pass --ca-file to psql-connect.sh) and the AWS CLI v2 IAM auth token commands",
+          "You SHOULD also confirm the AWS MCP Server is available when the user's decision depends on a precise service limit; if absent, use the defaults in documentation-tools.md and note that limits should be verified against…"
         ],
         "sourceUrl": "https://github.com/aws/agent-toolkit-for-aws/blob/HEAD/skills/specialized-skills/database-skills/aurora-dsql/SKILL.md",
-        "sourceHash": "c2bee64f8b26f2a96b42802e86b7dd6cd043464eba2139dd34ed04f6c3c8b9da",
-        "extractedAt": 1790660640110
+        "sourceHash": "34b282b2cfddbe3370c5ba065278d837837ace11aa5d545c5e411c770296bed1",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -276259,11 +276797,11 @@
       "usageGuide": {
         "extractorVersion": 3,
         "summary": "Klaviyo from the shell, with local customer-behavior analytics layered on top. Trigger phrases: inspect a Klaviyo profile, deploy a Klaviyo campaign, check Klaviyo flow decay, reconcile Klaviyo campaign revenue.",
-        "trigger": "Use this CLI when an agent needs to inspect or operate Klaviyo without the web UI, especially for profiles, events, campaigns, flows, segments, templates, metrics, and compound growth workflows.",
+        "trigger": "Use this CLI when an agent needs to inspect or operate Klaviyo without the web UI, especially for profiles, events, campaigns, flows, segments, templates, metrics, and compound growth workflows.；Generated with Printing Press 4.35.4 against Klaviyo API revision 2026-10-15. Every request sends revision: 2026-10-15.",
         "steps": [],
         "sourceUrl": "https://github.com/mvanhorn/printing-press-library/blob/HEAD/cli-skills/pp-klaviyo/SKILL.md",
-        "sourceHash": "26f837d1118c5a477cd35aec302deb4e1c718c99adeed081014f5d9469361ce0",
-        "extractedAt": 1794117576991
+        "sourceHash": "cd2f5b4da2fbe3bfb1719e5de03dba97fef275da015dc2c3622f6c249147b840",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -276304,8 +276842,8 @@
         "trigger": "Reach for this CLI when you need joined queries that span issues, cycles, projects, and milestones — questions Linear's UI answers across multiple tabs and the API answers across multiple round-trips. It's the right pick for agents driving Linear over MCP (the orchestration pair plus named intents covers the full…",
         "steps": [],
         "sourceUrl": "https://github.com/mvanhorn/printing-press-library/blob/HEAD/cli-skills/pp-linear/SKILL.md",
-        "sourceHash": "04bc1715b2081fb4fad7312191d066d8a7ab2a344941914fb5492ed71fe0201b",
-        "extractedAt": 1794117576991
+        "sourceHash": "6a984280d696468e7cca4344c934f91d499bc4fd6afb9b846920e3bd779428cc",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -279121,18 +279659,13 @@
       "howToUse": "Run end-to-end OTA verification for examples/v0.85.0 with agent-device. Use when validating iOS or Android release builds, deploying OTA bundles with pnpm hot-updater deploy, checking stable update application, reproducing rollback after a crash bundle, or reading bundle-store metadata and crash history for the v0.85.0 example app.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Agentic end-to-end tests with e2e, the e2e runner. Covers scaffolding e2e.config.ts, picking the Playwright browser engine or the agent-device mobile engine, starting the app under test from the config, driving flows with agent.act, judging with agent.assert, agent.waitFor, and agent.extract, pinning values with screen, app, browser, and expect, shaping the agent (context, system prompt, tools,…",
-        "trigger": "Agentic end-to-end tests with e2e, the e2e runner. Covers scaffolding e2e.config.ts, picking the Playwright browser engine or the agent-device mobile engine, starting the app under test from the config, driving flows with agent.act, judging with agent.assert, agent.waitFor, and agent.extract, pinning values with screen, app, browser, and expect, shaping the agent (context, system prompt, tools,…",
-        "steps": [
-          "Look at what exists: e2e.config.ts or e2e.config.mts, the tests glob (default tests//.e2e.ts), e2e in package.json. Nothing there: follow setup.",
-          "Learn the screens before writing a test: routes, labels, roles, button text. Semantic locators need the accessible names the app renders, so read the components, open the page with --headed, or drive the live app over…",
-          "Write tests/.e2e.ts. Drive the flow with agent.act, one goal per call, and pin each outcome right after with expect or agent.assert. Exact values go through screen: a sign-in form in a setup test, a field that must…",
-          "Run one file: npx e2e run tests/.e2e.ts. Agent steps need a model in the config and that provider's authentication (a saved subscription login, an API key); a local endpoint may need none. Tests without agent steps need…",
-          "Read the failure: the reporter prints the error code, message, and a code frame; .e2e/report.json has every step and artifact path. Fix the locator, the expectation, or the app. Never add a sleep."
-        ],
+        "summary": "Run predefined HotUpdater E2E profiles deterministically — standalone-kysely locally or on PRs (zero secrets, contributor-ready), and managed hosting profiles on .github/workflows/e2e.yml only when the caller has maintainer permissions.",
+        "trigger": "Comment directly on the PR (or use gh pr comment):",
+        "steps": [],
+        "example": "pnpm exec e2e list --target v0.85.0-standalone-kysely-ios pnpm exec e2e run --target v0.85.0-standalone-kysely-ios --grep \"^release-ota-recovery$\"",
         "sourceUrl": "https://github.com/gronxb/hot-updater/blob/HEAD/.agents/skills/e2e/SKILL.md",
-        "sourceHash": "999625810997af4aea101985b2992b987c810f7db520c6da35837a10faf800db",
-        "extractedAt": 1794117576991
+        "sourceHash": "d7fde5353ee5537f48de2d7ac26580481938a6a10b956e2d538724312dbce0a5",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -311787,12 +312320,12 @@
           "connectonion/cli/coai/ — the agent that ships ready to run.",
           "connectonion/usefulskills/, connectonion/usefulplugins/skills.py — what a skill is and where skills can come from.",
           "connectonion/usefultools/ — what is usable on its own.",
-          "connectonion/network/ — hosting, addressing, relay, trust, dashboard delivery.",
+          "connectonion/network/ — hosting, addressing, relay, trust, Control Center delivery.",
           "connectonion/cli/templates/ — what lands on disk at co create."
         ],
         "sourceUrl": "https://github.com/openonion/connectonion/blob/HEAD/connectonion/useful_skills/find-selling-points/SKILL.md",
-        "sourceHash": "f6e9432ef35263bef699c0bc541db5892d8fc74f8766bd7f5267c4acfe7b30ff",
-        "extractedAt": 1790660624306
+        "sourceHash": "f225ce57274878150a858efa640fdbf5d86ab2c49742aa6fa3e0dacf8a3e994e",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -328347,8 +328880,8 @@
         "trigger": "Generate ONE reviewer-defensible, implementable research idea with a concrete method and falsification plan from a stated research direction. Use when the user asks for a research idea, novelty analysis, bottleneck diagnosis, or paper-shape suggestion. Skip code review, debugging, and unconstrained brainstorming without research context.",
         "steps": [],
         "sourceUrl": "https://github.com/microsoft/ResearchStudio/blob/HEAD/ResearchStudio-Idea/skills/idea_spark/SKILL.md",
-        "sourceHash": "faac4554739140da5acae879ac570cc31386a4282f671ba6d99a392d66f9f951",
-        "extractedAt": 1790686331879
+        "sourceHash": "63ebd79141643cb8741fcd61a1498d48edf7bb76cece1e71923f9f1cf9da2e4f",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -336157,8 +336690,8 @@
           "Wenn der Nutzer noch gar nicht weiss, was eigentlich das arbeitsrechtliche Problem ist, starte mit arbeitsrecht-problem-sortieren. Ordne Rolle, Ziel, Fristen, Unterlagen, Konfliktintensitaet und Ausgabeformat, bevor…"
         ],
         "sourceUrl": "https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/HEAD/arbeitsrecht/skills/kaltstart-triage/SKILL.md",
-        "sourceHash": "bc73fc1441594403a5b29064ce8857154be0a7c0a00988657942e8e32dfda195",
-        "extractedAt": 1790686331879
+        "sourceHash": "4a699d2a9fd4538d9a7c5231096f813802de87e3d42abfde389f3c5a99c9ce63",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -336198,8 +336731,8 @@
         "summary": "Für Kaltstart Triage: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: bereicherungs-und-anfechtungsrecht-prüfer.",
         "steps": [],
         "sourceUrl": "https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/HEAD/bereicherungs-und-anfechtungsrecht-pruefer/skills/kaltstart-triage/SKILL.md",
-        "sourceHash": "200b9d5e6fa535fefcd6fb7116c38269b028ae3ca9ab603edc0e98741dcb4c46",
-        "extractedAt": 1790686331879
+        "sourceHash": "e04ed6629355fbd2020153a40ba47bd13759dc60570f87ac9ef7c86848763641",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -336797,8 +337330,8 @@
           "Plugin-Fokus: Plugin für Bürgerinnen und Bürger ohne Anwalt vor dem Amtsgericht. Zuständigkeit, Streitwert, Klageschrift, Erwiderung, Replik, Fristen, Beweise, PKH, Termin, Vergleich, Rechtsprechung, Sanity-Check und…"
         ],
         "sourceUrl": "https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/HEAD/selbstvertreter-amtsgericht/skills/kaltstart-triage/SKILL.md",
-        "sourceHash": "657fe56448a658913fd8bf59110eef8fe1004397c9b980e8b43f379f77e129ae",
-        "extractedAt": 1790686331879
+        "sourceHash": "6a8cefd809960ae16fc662d5e9e222dcc5a07045cfe6ebbbd198db9336208da5",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -336838,8 +337371,8 @@
         "summary": "Für Kaltstart Triage: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Steuerrecht – Steuerberater und Anwälte.",
         "steps": [],
         "sourceUrl": "https://github.com/Klotzkette/claude-fuer-deutsches-recht/blob/HEAD/steuerrecht-anwalt-und-berater/skills/kaltstart-triage/SKILL.md",
-        "sourceHash": "bfcbb8da3d21d02eb915909b7d965e308fef91f088c249faed56d4e3ccc5ad20",
-        "extractedAt": 1790686331879
+        "sourceHash": "e427439736e34225b21cebfc4d0c3b4656ffec7838271c4d29a4e3b1fc2ed3b5",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -367935,6 +368468,55 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "spielewoy-autoprompt-skill"
+    },
+    {
+      "id": "adaptyteam-paywall-expert-root",
+      "name": "paywall-expert",
+      "titleZh": "paywall-expert",
+      "description": "Decides what to do with an app's paywall, price or offer: SHIP, HOLD, ROLL BACK or FIX FIRST, with the money at stake. Reads A/B and before/after tests, checks price rises against break-even and CPI, finds the weakest funnel step, audits paywall screenshots, flags App Review rejection risks, writes replacement copy, builds new paywalls and remembers past decisions. Use for \"did this test win\", \"should I raise the price\", \"is my conversion good\", \"what should I test next\", \"roast my paywall\", \"will Apple reject this\", trials, weekly vs annual, hard vs soft paywalls, discounts, second offers, subscription benchmarks.\n",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "adaptyteam",
+        "url": "https://github.com/adaptyteam",
+        "verified": false,
+        "avatar": "https://github.com/adaptyteam.png"
+      },
+      "gitUrl": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1198,
+      "halowakeScore": 98,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 1198,
+        "forks": 71,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "History. For a decision about a named app, run pw.py log list --app NAME, so nothing already settled is suggested again.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Decides what to do with an app's paywall, price or offer: SHIP, HOLD, ROLL BACK or FIX FIRST, with the money at stake. Reads A/B and before/after tests, checks price rises against break-even and CPI, finds the weakest funnel step, audits paywall screenshots, flags App Review rejection risks, writes replacement copy, builds new paywalls and remembers past decisions. Use for \"did this test win\",…",
+        "steps": [
+          "History. For a decision about a named app, run pw.py log list --app NAME, so nothing already settled is suggested again.",
+          "Own numbers. Take them from the message, then the project, then a connected analytics tool. Read only. Never change a live paywall, price or config unless asked.",
+          "Check the data before trusting it, and mention only checks that matter here: have all trials finished and had 30 days to pay; do the buyers come from the same people counted as viewers or trials; did both groups have…",
+          "Work it out with the table below. Every percentile, probability, sample size and break-even comes from the script.",
+          "Money. When users and net value are known, turn the gap into money per month with pw.py worth.",
+          "Verdict, in the format below."
+        ],
+        "sourceUrl": "https://github.com/adaptyteam/paywall-expert/blob/HEAD/SKILL.md",
+        "sourceHash": "b15bd2b33583ec2fd93e82715f0d4675316411ec83474804b1c300080c8df7de",
+        "extractedAt": 1798239195496
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "adaptyteam-paywall-expert"
     },
     {
       "id": "chrisbanes-skills--agents-skills-model-guidance-watch",
@@ -708387,19 +708969,15 @@
       "usageGuide": {
         "extractorVersion": 3,
         "summary": "Unified orchestrator for all development tasks. ALWAYS execute when invoked — never skip for 'straightforward' tasks. Phases adapt based on detected task characteristics rather than predetermined types. Use for any development work that modifies code.",
-        "trigger": "Use for all development tasks: bug fixes, enhancements, new features, and any work that modifies code.；DO NOT use for: Performance optimization, security remediation, migrations, documentation-only, pure refactoring (use specialized orchestrators).",
         "steps": [
-          "../orchestrator-framework/references/orchestrator-patterns.md - Delegation rules, interactive mode, state schema, initialization, context passing, issue resolution",
-          "Auto-detect research folder, extract task description from researchcontext.researchquestion",
-          "Read research artifacts (see Research-Based Development section below)",
-          "Set researchreference in state automatically",
-          "Read research artifacts from specified path",
-          "Copy to analysis/research-context/"
+          "Before doing anything else, settle this policy now and do not re-litigate it at any gate:",
+          "→ MANDATORY GATE markers fire regardless of session-reminders, permission mode, or prior approval patterns. Auto / acceptEdits / bypassPermissions modes, reminders saying \"work without stopping\" / \"continue without…",
+          "If you find yourself reasoning \"the user has been approving everything, so I can skip this gate\" or \"auto-mode is on, so I should minimize questions\" — that reasoning IS the failure mode. STOP and fire the gate.",
+          "Full framework rule: ../orchestrator-framework/references/orchestrator-patterns.md § 2 and § 2.1. The questions this workflow asks inside a phase follow the same driver: § 2.2 states what a non-terminal run takes…"
         ],
-        "example": "Verification Plan: Obligatory (always run): ✓ Completeness check ✓ Test suite (skipped when it passed during implementation — re-enabled after fixes; otherwise runs) Recommended (adjustable): ✓ Code review — quality and security analysis ✓ Pragmatic review — detects over-engineering ✓ Reality check — validates work solves the problem ✓ Production readiness — deployment readiness checks Conditional: [✓/—] E2E browser testing — [reason] [✓/—] User documentation — [reason]",
         "sourceUrl": "https://github.com/SkillPanel/maister/blob/HEAD/plugins/maister/skills/development/SKILL.md",
-        "sourceHash": "e1fbea6b634b5420db45f9fb9b08330fa7a531b8d4f818937afcc59a0e4953d6",
-        "extractedAt": 1790860400001
+        "sourceHash": "f1409d373a00c8141be715a4823765d188f3607bab4d48b24ccc79a14714eb8b",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -708436,19 +709014,16 @@
       "sourceId": "agent-skills-corpus",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Interactive product/feature design orchestrator. Transforms fuzzy ideas into structured product briefs through collaborative exploration, iterative refinement, and visual prototyping. Adaptive phases detect design complexity and adjust depth.",
-        "trigger": "Use for product and feature design: defining what to build before building it. Greenfield products, new features, enhancements, API designs, workflow designs.；DO NOT use for: Implementation tasks (use /maister:development), pure research (use /maister:research), bug fixes, performance optimization, migrations.",
+        "summary": "Turns a fuzzy product or feature idea into a brief to build from. It explores the project, proposes the scope, decides each choice with sketches, and writes a brief with the final screens for the development workflow. Use it to decide what to build before building it.",
         "steps": [
-          "../orchestrator-framework/references/orchestrator-patterns.md - Delegation rules, interactive mode, state schema, initialization, context passing, issue resolution",
-          "This is a resume — read orchestrator-state.yml from that path",
-          "Determine current phase from completedphases and resume from next phase",
-          "If --from=PHASE provided, resume from that specific phase",
-          "Read research artifacts from specified path (report, synthesis, solution exploration)",
-          "Copy relevant context to context/research-context/"
+          "Before doing anything else, settle this policy now and do not re-litigate it at any gate:",
+          "→ MANDATORY GATE markers fire regardless of session-reminders, permission mode, or prior approval patterns. Auto / acceptEdits / bypassPermissions modes, reminders saying \"work without stopping\" / \"continue without…",
+          "If you find yourself reasoning \"the user has been approving everything, so I can skip this gate\" or \"auto-mode is on, so I should minimize questions\" — that reasoning IS the failure mode. STOP and fire the gate.",
+          "Full framework rule: ../orchestrator-framework/references/orchestrator-patterns.md § 2 and § 2.1. The questions this workflow asks inside a phase follow the same driver: § 2.2 states what a non-terminal run takes…"
         ],
         "sourceUrl": "https://github.com/SkillPanel/maister/blob/HEAD/plugins/maister/skills/product-design/SKILL.md",
-        "sourceHash": "204e71645a8afa4c48830a3e21ef670365343d41b51672e6e72f1c026d1ab83d",
-        "extractedAt": 1790860400001
+        "sourceHash": "c13707bd356a9ce6157df68154b55a3b181c5ec58b00522e7c1c64578d4b0272",
+        "extractedAt": 1798239196930
       }
     },
     {
@@ -886462,6 +887037,622 @@
       "sourceId": "fantuan-lab-animated-sticker-studio"
     },
     {
+      "id": "jdadahan-soonos-dj-skills-skills-dj-crate-cleanup",
+      "name": "dj-crate-cleanup",
+      "titleZh": "dj-crate-cleanup",
+      "description": "Audit a pasted DJ library or Rekordbox text export for likely duplicates, alternate versions and missing metadata. Optionally personalize with SOONOS when requested.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/dj-crate-cleanup",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Audit a pasted DJ library or Rekordbox text export for likely duplicates, alternate versions and missing metadata. Optionally personalize with SOONOS when requested.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/dj-crate-cleanup/SKILL.md",
+        "sourceHash": "96f2ef082f33b9237e8a37a5360a992977cbc7de39a0031113aa242b2849c898",
+        "extractedAt": 1798239196893
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-dj-digging",
+      "name": "dj-digging",
+      "titleZh": "dj-digging",
+      "description": "Build a crate-digging brief from reference tracks, labels and the musical gap a DJ needs to fill. Optionally personalize with SOONOS when requested.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/dj-digging",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Build a crate-digging brief from reference tracks, labels and the musical gap a DJ needs to fill. Optionally personalize with SOONOS when requested.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/dj-digging/SKILL.md",
+        "sourceHash": "f9a7be624527e4542dcafde8e588ec70efd2be9cba91654ff1d7ad2f85e6d8ea",
+        "extractedAt": 1798239196893
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-dj-mix-review",
+      "name": "dj-mix-review",
+      "titleZh": "dj-mix-review",
+      "description": "Turn timestamped listening notes or an existing DJ mix report into a focused practice plan and a retest. Optionally personalize with SOONOS when requested.",
+      "stage": "testing",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/dj-mix-review",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Turn timestamped listening notes or an existing DJ mix report into a focused practice plan and a retest. Optionally personalize with SOONOS when requested.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/dj-mix-review/SKILL.md",
+        "sourceHash": "25b1d68494d8bc8cfb395230895595a0ec8b78942673c0a5af964b38b8fb30c0",
+        "extractedAt": 1798239196893
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-dj-set-planner",
+      "name": "dj-set-planner",
+      "titleZh": "dj-set-planner",
+      "description": "Plan a DJ set from a tracklist, slot length and handover brief. Use for warm-ups, peak sets or closing slots. Optionally personalize with SOONOS when requested.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/dj-set-planner",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Plan a DJ set from a tracklist, slot length and handover brief. Use for warm-ups, peak sets or closing slots. Optionally personalize with SOONOS when requested.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/dj-set-planner/SKILL.md",
+        "sourceHash": "0ef10f8d3239a4865fa17ff049620ca81d51ece84272b7872bd8d12919111088",
+        "extractedAt": 1798239196893
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-dj-transition-coach",
+      "name": "dj-transition-coach",
+      "titleZh": "dj-transition-coach",
+      "description": "Rehearse the blend between two DJ tracks using phrase lengths, cue points, tempo and vocal boundaries. Optionally personalize with SOONOS when requested.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/dj-transition-coach",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Rehearse the blend between two DJ tracks using phrase lengths, cue points, tempo and vocal boundaries. Optionally personalize with SOONOS when requested.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/dj-transition-coach/SKILL.md",
+        "sourceHash": "bb4d7945063ad4f47dd0c7dae48069a895eb949f0ea5bbb9dc7af3b31e10edb0",
+        "extractedAt": 1798239196894
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-build-set",
+      "name": "rekordbox-build-set",
+      "titleZh": "rekordbox-build-set",
+      "description": "Sequence a timed set using only supplied Rekordbox TrackIDs and prepare an ordered handoff for XML export.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-build-set",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Sequence a timed set using only supplied Rekordbox TrackIDs and prepare an ordered handoff for XML export.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-build-set/SKILL.md",
+        "sourceHash": "22660d8acb7edc3aadfaaf1b8e5f00645b0bde605e6e10cccb59faa2c805bbf4",
+        "extractedAt": 1798239196894
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-clean",
+      "name": "rekordbox-clean",
+      "titleZh": "rekordbox-clean",
+      "description": "Review Rekordbox XML track identities, broken playlist references and missing metadata without editing the database.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-clean",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Review Rekordbox XML track identities, broken playlist references and missing metadata without editing the database.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-clean/SKILL.md",
+        "sourceHash": "f7964cedc61f7241f4b430eec42291005745a09c795ef9410cd0332bd749ca6e",
+        "extractedAt": 1798239196894
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-dig",
+      "name": "rekordbox-dig",
+      "titleZh": "rekordbox-dig",
+      "description": "Find overlooked Rekordbox tracks using play counts, dates and a reference track from the DJ’s collection.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-dig",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Find overlooked Rekordbox tracks using play counts, dates and a reference track from the DJ’s collection.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-dig/SKILL.md",
+        "sourceHash": "87cdb9330df0d706f9e12dcc40af18be2c300a1ebcabe979670fa3833d9a5322",
+        "extractedAt": 1798239196894
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-discovery",
+      "name": "rekordbox-discovery",
+      "titleZh": "rekordbox-discovery",
+      "description": "Find new releases related to a Rekordbox playlist and screen them against existing versions.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-discovery",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Find new releases related to a Rekordbox playlist and screen them against existing versions.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-discovery/SKILL.md",
+        "sourceHash": "26df03e01b117e54b2ef29df1b0769a71b44a2a4e859e3a508c8c1ab62a45d3c",
+        "extractedAt": 1798239196894
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-export",
+      "name": "rekordbox-export",
+      "titleZh": "rekordbox-export",
+      "description": "Create a separate XML playlist file locally from an original Rekordbox collection XML and ordered TrackIDs.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-export",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Create a separate XML playlist file locally from an original Rekordbox collection XML and ordered TrackIDs.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-export/SKILL.md",
+        "sourceHash": "3170d431f40042636edadb327d6f112a9c6ad8d2eae2b74ae9c36c8c1b800d1a",
+        "extractedAt": 1798239196895
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-harmonic",
+      "name": "rekordbox-harmonic",
+      "titleZh": "rekordbox-harmonic",
+      "description": "Audit a Rekordbox playlist for key compatibility, tempo changes and possible bridge tracks.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-harmonic",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Audit a Rekordbox playlist for key compatibility, tempo changes and possible bridge tracks.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-harmonic/SKILL.md",
+        "sourceHash": "efd7eb69d9aa8c612f9059c70b211ce431b2e3e9614baef71b61004aba664471",
+        "extractedAt": 1798239196895
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-rekordbox-sync",
+      "name": "rekordbox-sync",
+      "titleZh": "rekordbox-sync",
+      "description": "Compare a Rekordbox export with a SOONOS snapshot or a second export to diagnose missing tracks and playlist drift.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/rekordbox-sync",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Compare a Rekordbox export with a SOONOS snapshot or a second export to diagnose missing tracks and playlist drift.",
+        "steps": [],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/rekordbox-sync/SKILL.md",
+        "sourceHash": "136ada8b1bde91e5636414979d242437ca7838fcb9e03589d715ac22ba746990",
+        "extractedAt": 1798239196895
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-soonos-artist-identity",
+      "name": "soonos-artist-identity",
+      "titleZh": "soonos-artist-identity",
+      "description": "Understand your SOONOS DJ Signature, artistic identity, influences and evolution; turn evidence-backed observations into concrete creative next steps. Free skill; free SOONOS account and authenticated connector required for personalized use.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/soonos-artist-identity",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Clarify the desired outcome: articulate an identity, understand stylistic strengths, compare evolution or choose a practice focus.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Understand your SOONOS DJ Signature, artistic identity, influences and evolution; turn evidence-backed observations into concrete creative next steps. Free skill; free SOONOS account and authenticated connector required for personalized use.",
+        "steps": [
+          "Clarify the desired outcome: articulate an identity, understand stylistic strengths, compare evolution or choose a practice focus.",
+          "Read getdjsignature once for the latest archetype, traits, stage and supporting mix count. Read getdjprofile only when profile or declared genres/tempo are relevant. If the DJ asks about evolution, read getprogression…",
+          "Separate documented traits and stated influences from interpretation. Do not infer specific artistic influences from genres alone; ask for references. Report sample size and period when available, and avoid causal…",
+          "Describe a concise artistic identity in the DJ's own language: musical territory, recognizable energy/selection features, strengths, and a creative direction. Make each substantive claim traceable to its source or label…",
+          "Propose three concrete next steps: one selection experiment, one set or transition experiment, and one listening/review task. For each, state a practical success criterion. Do not promise a better score or booking…",
+          "If asked for a bio, produce a draft grounded in verified facts and explicitly declared goals; do not invent gigs, labels, awards, discography or affiliations. Allow the DJ to correct the wording."
+        ],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/soonos-artist-identity/SKILL.md",
+        "sourceHash": "3c8acf680d99aa9dcdb11f20ceb8d34918dd5492d418df898e2a144f655c4c31",
+        "extractedAt": 1798239196895
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
+      "id": "jdadahan-soonos-dj-skills-skills-soonos-musical-brain",
+      "name": "soonos-musical-brain",
+      "titleZh": "soonos-musical-brain",
+      "description": "Connect your SOONOS musical context to a compatible AI assistant for evidence-based musical direction, discovery briefs and set preparation. Free skill; free SOONOS account and authenticated connector required for personalized use.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "jdadahan",
+        "url": "https://github.com/jdadahan",
+        "verified": false,
+        "avatar": "https://github.com/jdadahan.png"
+      },
+      "gitUrl": "https://github.com/jdadahan/soonos-dj-skills",
+      "subPath": "skills/soonos-musical-brain",
+      "stars": 70,
+      "halowakeScore": 89,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 70,
+        "forks": 3,
+        "lastCommitDaysAgo": 3,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Clarify the goal: discovery, musical direction or preparing a set. Ask only for missing constraints (slot, occasion, tempo, energy, or examples).",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Connect your SOONOS musical context to a compatible AI assistant for evidence-based musical direction, discovery briefs and set preparation. Free skill; free SOONOS account and authenticated connector required for personalized use.",
+        "steps": [
+          "Clarify the goal: discovery, musical direction or preparing a set. Ask only for missing constraints (slot, occasion, tempo, energy, or examples).",
+          "Read getdjprofile once for available genres, tempo range and set context. Read getdjsignature only when stylistic personalization is needed. If the user asks to reference a previous set, use listmixes (limit: 1 for the…",
+          "Identify anchors and contrasts: style, rhythmic character, energy, arrangement, context and verified evidence. Separate SOONOS observations from hypotheses and user-supplied details.",
+          "For discovery, create three targeted search paths (artist/label, related scene, musical characteristic). If no verified catalog or library tool is available, provide search queries, not invented track results or claims…",
+          "For set preparation, give a directional arc and selection criteria; if track metadata is supplied, propose a sequence with explicit constraints. Unknown tracks, artist relationships, BPM, keys, availability and release…",
+          "Return the result in four sections: Your musical context (source and available evidence), Recommended direction, Next actions, What is missing. Do not fabricate library history, graph relationships or artist preferences."
+        ],
+        "sourceUrl": "https://github.com/jdadahan/soonos-dj-skills/blob/HEAD/skills/soonos-musical-brain/SKILL.md",
+        "sourceHash": "fb1bfe60d41df77bfd3a8536b9acb9ab02e0db2202b074b7b8457f1d08232244",
+        "extractedAt": 1798239196895
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "jdadahan-soonos-dj-skills"
+    },
+    {
       "id": "liyupi-vibefather-skills-vibefather",
       "name": "vibefather",
       "titleZh": "vibefather",
@@ -914322,11 +915513,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "与用户携带材料进行高认知摩擦力（cognitive friction）研讨：先对齐目标与方向，再用横向挑衅（PO）、概念混成与奥卡姆剃刀击穿隐性假设、涌现底层洞察（Aha! Moment），以思维树（thought tree）追踪多轮思路演化。用于业务难题研讨、多源资料找思路、方案核心观点打磨或需要认知破局的对话。",
+        "summary": "携带材料进行高认知摩擦力（cognitive friction）研讨，击穿隐性假设、用思维树追踪思路演化。用于业务难题破局或方案观点打磨。",
         "steps": [],
         "sourceUrl": "https://github.com/thePlannerIvan/sparkling/blob/HEAD/SKILL.md",
-        "sourceHash": "9a2979ffd0bcf9b1eaecc8fe565083608d8b9453f28f35324173e4b44450a990",
-        "extractedAt": 1795642855019
+        "sourceHash": "d2b6a8c74b5c92e530e9ee723ae7b16b8ebb3c38593d1fdde58fe77dfccf9aa2",
+        "extractedAt": 1798239196930
       },
       "compatibleAgents": [],
       "isBundle": false,
