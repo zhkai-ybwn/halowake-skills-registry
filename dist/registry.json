@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": 1798178273598,
+  "updatedAt": 1798206236850,
   "description": "Halowake Skills Registry: curated skills and community source pointers",
   "skills": [
     {
@@ -18,12 +18,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/brainstorming",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -40,7 +40,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/brainstorming/SKILL.md",
         "sourceHash": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
-        "extractedAt": 1798178285824
+        "extractedAt": 1798206249861
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -61,12 +61,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/diagnosing-superpowers",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -91,7 +91,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/diagnosing-superpowers/SKILL.md",
         "sourceHash": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
-        "extractedAt": 1798178285825
+        "extractedAt": 1798206249862
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112,12 +112,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/dispatching-parallel-agents",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -135,7 +135,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/dispatching-parallel-agents/SKILL.md",
         "sourceHash": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-        "extractedAt": 1798178285826
+        "extractedAt": 1798206249862
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -156,12 +156,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/executing-plans",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -183,7 +183,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/executing-plans/SKILL.md",
         "sourceHash": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
-        "extractedAt": 1798178285826
+        "extractedAt": 1798206249863
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -204,12 +204,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/finishing-a-development-branch",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -234,7 +234,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/finishing-a-development-branch/SKILL.md",
         "sourceHash": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
-        "extractedAt": 1798178285827
+        "extractedAt": 1798206249863
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -255,12 +255,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/receiving-code-review",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -279,7 +279,7 @@
         "example": "Reviewer: \"Remove legacy code\" ❌ \"You're absolutely right! Let me remove that...\"",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/receiving-code-review/SKILL.md",
         "sourceHash": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
-        "extractedAt": 1798178285827
+        "extractedAt": 1798206249864
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -300,12 +300,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/requesting-code-review",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -323,7 +323,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/requesting-code-review/SKILL.md",
         "sourceHash": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
-        "extractedAt": 1798178285828
+        "extractedAt": 1798206249864
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -344,12 +344,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/subagent-driven-development",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -367,7 +367,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/subagent-driven-development/SKILL.md",
         "sourceHash": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
-        "extractedAt": 1798178285828
+        "extractedAt": 1798206249864
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -387,12 +387,12 @@
         "avatar": "https://github.com/obra.png"
       },
       "gitUrl": "https://github.com/obra/superpowers",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -545,12 +545,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/systematic-debugging",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -575,7 +575,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/systematic-debugging/SKILL.md",
         "sourceHash": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
-        "extractedAt": 1798178285829
+        "extractedAt": 1798206249865
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -596,12 +596,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/test-driven-development",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -620,7 +620,7 @@
         "example": "test('rejects empty email', async () => { const result = await submitForm({ email: '' }); expect(result.error).toBe('Email required'); });",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/test-driven-development/SKILL.md",
         "sourceHash": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
-        "extractedAt": 1798178285829
+        "extractedAt": 1798206249865
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -641,12 +641,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-git-worktrees",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -671,7 +671,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-git-worktrees/SKILL.md",
         "sourceHash": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0",
-        "extractedAt": 1798178285829
+        "extractedAt": 1798206249865
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -692,12 +692,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-superpowers",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -717,7 +717,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-superpowers/SKILL.md",
         "sourceHash": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-        "extractedAt": 1798178285830
+        "extractedAt": 1798206249866
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -738,12 +738,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/verification-before-completion",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -761,7 +761,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/verification-before-completion/SKILL.md",
         "sourceHash": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-        "extractedAt": 1798178285830
+        "extractedAt": 1798206249866
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -782,12 +782,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-plans",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -812,7 +812,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-plans/SKILL.md",
         "sourceHash": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
-        "extractedAt": 1798178285831
+        "extractedAt": 1798206249866
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -833,12 +833,12 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-skills",
-      "stars": 343404,
+      "stars": 343541,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343404,
-        "forks": 30408,
+        "githubStars": 343541,
+        "forks": 30426,
         "lastCommitDaysAgo": 13,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -864,7 +864,7 @@
         "example": "One excellent example beats many mediocre ones",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-skills/SKILL.md",
         "sourceHash": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
-        "extractedAt": 1798178285831
+        "extractedAt": 1798206249867
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -885,12 +885,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/academy-guide",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -907,7 +907,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/academy-guide/SKILL.md",
         "sourceHash": "f27992510c051355dfe68c92394d509af730da5298094ec86834ee40bbd31376",
-        "extractedAt": 1798178284890
+        "extractedAt": 1798206248773
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -928,12 +928,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/algorithmic-art",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -958,7 +958,7 @@
         "example": "\"Organic Turbulence\" Philosophy: Chaos constrained by natural law, order emerging from disorder. Algorithmic expression: Flow fields driven by layered Perlin noise. Thousands of particles following vector forces, their trails accumulating into organic density maps. Multiple noise octaves create turbulent regions and…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/algorithmic-art/SKILL.md",
         "sourceHash": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
-        "extractedAt": 1798178284894
+        "extractedAt": 1798206248776
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -979,12 +979,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/brand-guidelines",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1001,7 +1001,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/brand-guidelines/SKILL.md",
         "sourceHash": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
-        "extractedAt": 1798178284896
+        "extractedAt": 1798206248778
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1022,12 +1022,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/canvas-design",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1049,7 +1049,7 @@
         "example": "\"Concrete Poetry\" Philosophy: Communication through monumental form and bold geometry. Visual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/canvas-design/SKILL.md",
         "sourceHash": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b",
-        "extractedAt": 1798178284896
+        "extractedAt": 1798206248779
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1070,12 +1070,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/claude-api",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1093,7 +1093,7 @@
         "example": "Prefix match. Any byte change anywhere in the prefix invalidates everything after it. Render order is tools -> system -> messages. Keep stable content first (frozen system prompt, deterministic tool list), put volatile content (timestamps, per-request IDs, varying questions) after the last cachecontrol breakpoint.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/claude-api/SKILL.md",
         "sourceHash": "ecd0d4009acbe76cf21ab4653a928760a1ae282daacae22c12ca64e9a3829074",
-        "extractedAt": 1798178284898
+        "extractedAt": 1798206248780
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1114,12 +1114,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/discernment-nudge",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1137,7 +1137,7 @@
         "example": "The nudge is two or three follow-up questions the user could send back to you, each one referencing something concrete from the answer you just gave — a number, a named step, an assumption. Generic prompts (\"Can you verify those facts?\") defeat the purpose; the value is in the specificity.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/discernment-nudge/SKILL.md",
         "sourceHash": "9191177c4a8ef11a20dace786d708506b22d43e748c71287bb823de0dc812dad",
-        "extractedAt": 1798178284898
+        "extractedAt": 1798206248782
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1158,12 +1158,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/doc-coauthoring",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1188,7 +1188,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/doc-coauthoring/SKILL.md",
         "sourceHash": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
-        "extractedAt": 1798178284899
+        "extractedAt": 1798206248782
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1209,12 +1209,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/docx",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1232,7 +1232,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/docx/SKILL.md",
         "sourceHash": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288",
-        "extractedAt": 1798178284900
+        "extractedAt": 1798206248784
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1253,12 +1253,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/frontend-design",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1282,7 +1282,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/frontend-design/SKILL.md",
         "sourceHash": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
-        "extractedAt": 1798178284901
+        "extractedAt": 1798206248784
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1303,12 +1303,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/internal-comms",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1333,7 +1333,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/internal-comms/SKILL.md",
         "sourceHash": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
-        "extractedAt": 1798178284901
+        "extractedAt": 1798206248785
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1354,12 +1354,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/mcp-builder",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1379,7 +1379,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/mcp-builder/SKILL.md",
         "sourceHash": "b483b56d6673134497e45489c317f26ae0f1429c194db0297e43073e17e6748c",
-        "extractedAt": 1798178284902
+        "extractedAt": 1798206248785
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1400,12 +1400,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pdf",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1427,7 +1427,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pdf/SKILL.md",
         "sourceHash": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
-        "extractedAt": 1798178284903
+        "extractedAt": 1798206248786
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1448,12 +1448,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pptx",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1470,7 +1470,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pptx/SKILL.md",
         "sourceHash": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
-        "extractedAt": 1798178284903
+        "extractedAt": 1798206248786
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1491,12 +1491,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/skill-creator",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1521,7 +1521,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md",
         "sourceHash": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
-        "extractedAt": 1798178284904
+        "extractedAt": 1798206248787
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1541,12 +1541,12 @@
         "avatar": "https://github.com/anthropics.png"
       },
       "gitUrl": "https://github.com/anthropics/skills",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1731,12 +1731,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/slack-gif-creator",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1756,7 +1756,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/slack-gif-creator/SKILL.md",
         "sourceHash": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22",
-        "extractedAt": 1798178284905
+        "extractedAt": 1798206248788
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1777,12 +1777,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/theme-factory",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1806,7 +1806,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/theme-factory/SKILL.md",
         "sourceHash": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
-        "extractedAt": 1798178284906
+        "extractedAt": 1798206248788
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1827,12 +1827,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/web-artifacts-builder",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1856,7 +1856,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/web-artifacts-builder/SKILL.md",
         "sourceHash": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
-        "extractedAt": 1798178284906
+        "extractedAt": 1798206248789
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1877,12 +1877,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/webapp-testing",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1900,7 +1900,7 @@
         "example": "python scripts/withserver.py --server \"npm run dev\" --port 5173 -- python yourautomation.py",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/webapp-testing/SKILL.md",
         "sourceHash": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
-        "extractedAt": 1798178284907
+        "extractedAt": 1798206248790
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1921,12 +1921,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/xlsx",
-      "stars": 212001,
+      "stars": 212146,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212001,
-        "forks": 24712,
+        "githubStars": 212146,
+        "forks": 24731,
         "lastCommitDaysAgo": 2,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1943,7 +1943,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/xlsx/SKILL.md",
         "sourceHash": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
-        "extractedAt": 1798178284907
+        "extractedAt": 1798206248790
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -4400,7 +4400,7 @@
       "howToUse": "Brand identity, voice, assets；Design system tokens and specs",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo,…",
+        "summary": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo,…",
         "trigger": "Brand identity, voice, assets；Design system tokens and specs",
         "steps": [
           "Gather requirements via AskUserQuestion — purpose, platform, content, brand, style, quantity",
@@ -4411,8 +4411,8 @@
           "Orchestrate — Track the steps below with the runtime's native task list; parallel subagents for independent work"
         ],
         "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/HEAD/.claude/skills/design/SKILL.md",
-        "sourceHash": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
-        "extractedAt": 1795595465172
+        "sourceHash": "b7ac835b324ecdf8f21ce790e61b6fc9bd11ca793cb130eacd3d4d10bdd16b32",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -4591,15 +4591,15 @@
         "steps": [
           "Product type: SaaS, e-commerce, portfolio, dashboard, entertainment, tool, productivity, or hybrid",
           "Target audience & context: age group, usage context (commute, leisure, work)",
-          "Style keywords: playful, vibrant, minimal, dark mode, content-first, immersive, etc.",
+          "Style keywords: visual tone or layout terms matched against data/styles.csv via --domain style (e.g., minimal, dark mode, glassmorphism, brutalism, bento, claymorphism, aurora, playful, vibrant, or immersive)",
           "Stack: detect from the project — check package.json deps (react/next/vue/svelte/nuxt/@angular), pubspec.yaml (Flutter), .xcodeproj/Package.swift (SwiftUI), composer.json (Laravel), or React Native markers (app.json +…",
           "design-system//MASTER.md — Global Source of Truth",
           "design-system//pages/ — Folder for page-specific overrides"
         ],
         "example": "User request: \"Make an AI search homepage.\" (stack detected as Next.js from package.json)",
         "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/HEAD/.claude/skills/ui-ux-pro-max/SKILL.md",
-        "sourceHash": "d99f9475eaff0522549bc71843b6b2a8563253329d99ad7c0236275a039c2659",
-        "extractedAt": 1795595465174
+        "sourceHash": "da9076af213b8cf93043cd80501dc45845713e9ba83dec2c1b4bdf797188e6df",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -4736,7 +4736,7 @@
       "howToUse": "Brand identity, voice, assets；Design system tokens and specs",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo,…",
+        "summary": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo,…",
         "trigger": "Brand identity, voice, assets；Design system tokens and specs",
         "steps": [
           "Gather requirements via AskUserQuestion — purpose, platform, content, brand, style, quantity",
@@ -4747,8 +4747,8 @@
           "Orchestrate — Track the steps below with the runtime's native task list; parallel subagents for independent work"
         ],
         "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/HEAD/cli/assets/skills/design/SKILL.md",
-        "sourceHash": "ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
-        "extractedAt": 1795595465176
+        "sourceHash": "b7ac835b324ecdf8f21ce790e61b6fc9bd11ca793cb130eacd3d4d10bdd16b32",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -11565,8 +11565,8 @@
         "trigger": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, 45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained — fonts, background, lexicon, and scripts ship in this skill.",
         "steps": [],
         "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/HEAD/.agents/skills/changelog-video/SKILL.md",
-        "sourceHash": "b0626741e60f7a296a1f1c4f4f5205920e24e6b12c7c7f8738b82f8ff9f917a2",
-        "extractedAt": 1795595466852
+        "sourceHash": "44c97c2e6b3d75db59ae7d4131b8ff6d6f143e82f90c418b414e26529f70c99e",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -11608,8 +11608,8 @@
         "summary": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase group slides). Covers partial-travel (12% of frame) velocity matching via mirrored power4 eases,…",
         "steps": [],
         "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/HEAD/.agents/skills/cut-the-curve/SKILL.md",
-        "sourceHash": "c97df202caea16949a54afdcbc7007c60063028f73bb56ffeaec630ccb0d5145",
-        "extractedAt": 1795595466852
+        "sourceHash": "542ec8ca6bd798556aa25d61f60e8bbf79e6b883918d47578e60f8f03a6a8a8a",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -11824,8 +11824,8 @@
         "trigger": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, 45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained — fonts, background, lexicon, and scripts ship in this skill.",
         "steps": [],
         "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/HEAD/.claude/skills/changelog-video/SKILL.md",
-        "sourceHash": "b0626741e60f7a296a1f1c4f4f5205920e24e6b12c7c7f8738b82f8ff9f917a2",
-        "extractedAt": 1795595466854
+        "sourceHash": "44c97c2e6b3d75db59ae7d4131b8ff6d6f143e82f90c418b414e26529f70c99e",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -11867,8 +11867,8 @@
         "summary": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase group slides). Covers partial-travel (12% of frame) velocity matching via mirrored power4 eases,…",
         "steps": [],
         "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/HEAD/.claude/skills/cut-the-curve/SKILL.md",
-        "sourceHash": "c97df202caea16949a54afdcbc7007c60063028f73bb56ffeaec630ccb0d5145",
-        "extractedAt": 1795595466854
+        "sourceHash": "542ec8ca6bd798556aa25d61f60e8bbf79e6b883918d47578e60f8f03a6a8a8a",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -16070,8 +16070,8 @@
         "summary": "审查 dailystockanalysis 仓库的 GitHub PR，基于完整 diff 输出前因后果、函数级改动、改前改后行为、14 维影响面清单（环境变量/配置/API/Web/桌面/报告/通知等）、描述与实现差异、问题清单与合入判定。用户给出 PR 号或链接并要求分析、审查、评估能否合入时使用。",
         "steps": [],
         "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/.agents/skills/analyze-pr/SKILL.md",
-        "sourceHash": "4a37352b739a5f8174039789bf1cc71816dbd08807daa42d036d9fb08cd250e7",
-        "extractedAt": 1795595467905
+        "sourceHash": "a8160e18d712740100ad4f5aac2f1e86092cc44bdc5e06c4c4e2f6d66c408ff7",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -16117,11 +16117,11 @@
           "优先复用现有模块、配置入口、脚本和测试，不新增平行实现。",
           "保持默认行为向后兼容，避免破坏 fallback / fail-open。",
           "检查同语义涉及的所有入口（CLI / API / Bot / Web / Desktop / Docs / Tests），不打局部补丁。",
-          "若涉及用户可见能力、配置项、CLI/API、通知或报告变化，按 AGENTS.md §1 同步 .env.example、相关 docs/.md 与 docs/CHANGELOG.md（[Unreleased] 扁平格式）。"
+          "若涉及用户可见能力、配置项、CLI/API、通知或报告变化，按 AGENTS.md §1 同步 .env.example 与相关 docs/.md。"
         ],
         "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/.agents/skills/fix-issue/SKILL.md",
-        "sourceHash": "e976b53aa1c5021c7c3cc96175210702445665bf3beb9841b437d69b3d5e5b8e",
-        "extractedAt": 1795595467905
+        "sourceHash": "4b010c7da940feeae9c03f94db879b655a7e9e7c004ee644223744fa5d702445",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -16211,8 +16211,8 @@
         "summary": "审查 dailystockanalysis 仓库的 GitHub PR，基于完整 diff 输出前因后果、函数级改动、改前改后行为、14 维影响面清单（环境变量/配置/API/Web/桌面/报告/通知等）、描述与实现差异、问题清单与合入判定。用户给出 PR 号或链接并要求分析、审查、评估能否合入时使用。",
         "steps": [],
         "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/.claude/skills/analyze-pr/SKILL.md",
-        "sourceHash": "4a37352b739a5f8174039789bf1cc71816dbd08807daa42d036d9fb08cd250e7",
-        "extractedAt": 1795595467906
+        "sourceHash": "a8160e18d712740100ad4f5aac2f1e86092cc44bdc5e06c4c4e2f6d66c408ff7",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -16258,11 +16258,11 @@
           "优先复用现有模块、配置入口、脚本和测试，不新增平行实现。",
           "保持默认行为向后兼容，避免破坏 fallback / fail-open。",
           "检查同语义涉及的所有入口（CLI / API / Bot / Web / Desktop / Docs / Tests），不打局部补丁。",
-          "若涉及用户可见能力、配置项、CLI/API、通知或报告变化，按 AGENTS.md §1 同步 .env.example、相关 docs/.md 与 docs/CHANGELOG.md（[Unreleased] 扁平格式）。"
+          "若涉及用户可见能力、配置项、CLI/API、通知或报告变化，按 AGENTS.md §1 同步 .env.example 与相关 docs/.md。"
         ],
         "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/.claude/skills/fix-issue/SKILL.md",
-        "sourceHash": "e976b53aa1c5021c7c3cc96175210702445665bf3beb9841b437d69b3d5e5b8e",
-        "extractedAt": 1795595467906
+        "sourceHash": "4b010c7da940feeae9c03f94db879b655a7e9e7c004ee644223744fa5d702445",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -16301,11 +16301,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "分析股票和市场。当用户想要分析单个或多个股票，或进行市场复盘时调用。",
+        "summary": "分析个股或大盘，查询 DSA 异步任务进度及历史报告。",
         "steps": [],
         "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/plugin/skills/stock_analyzer/SKILL.md",
-        "sourceHash": "b2bb85f663a96c7451503e6c24ea84ef60df243f93861dd40fd7b7b08e6ea3ee",
-        "extractedAt": 1795595467907
+        "sourceHash": "f2061ab2cad382f0351cb15ea7fc7352e0b5c35b3575101f1ee29cfa073eab48",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -16343,11 +16343,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "分析股票和市场。当用户想要分析单个或多个股票，或进行市场复盘时调用。",
+        "summary": "分析个股或大盘，查询 DSA 异步任务进度及历史报告。",
         "steps": [],
         "sourceUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/HEAD/SKILL.md",
-        "sourceHash": "b2bb85f663a96c7451503e6c24ea84ef60df243f93861dd40fd7b7b08e6ea3ee",
-        "extractedAt": 1795595467907
+        "sourceHash": "f2061ab2cad382f0351cb15ea7fc7352e0b5c35b3575101f1ee29cfa073eab48",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81125,8 +81125,8 @@
           "Run npm run validate for EVERY .tsx file in src/components/ and src/pages/ to report component validity."
         ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-build/skills/react-components/SKILL.md",
-        "sourceHash": "a978bf8fb135c69f944432dfa4166d6a88903c524ed4be51899a226f7daa223e",
-        "extractedAt": 1795595463745
+        "sourceHash": "40f321c73f9604a449d696f4d8893939d260eb83f9f405d1893a432f279f844c",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81175,8 +81175,8 @@
           "Quality check (Optional - Ask User first):"
         ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-build/skills/react-native/SKILL.md",
-        "sourceHash": "fb83197d834142b89459d883c5029716387e73fb6441d32019f4f8ad3b8b3784",
-        "extractedAt": 1795595463745
+        "sourceHash": "0cb599f3c9950946679ce4769d7d6048378a0251f8ecb722a75451115fbbc070",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81217,16 +81217,16 @@
         "extractorVersion": 3,
         "summary": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem).",
         "steps": [
-          "Discover MCP prefix — run listtools, note the Stitch prefix (e.g. stitch:).",
-          "Fetch screen — [prefix]:getscreen with project and screen IDs.",
-          "Download assets — persist HTML/screenshot under .stitch/designs/{screen}.html and .png.",
+          "Discover MCP prefix & version — run listtools, note the Stitch prefix (e.g. stitch:) and whether the server exposes V2 (canvaslist, fileget) or V1 (getscreen, downloadfile).",
+          "Fetch screen metadata — V2 (/mcp/v2): call [prefix]:canvaslist ({\"projectId\": \"\"}) or [prefix]:canvasshow to get each node's sourceUri (if canvaslist rejects a legacy non-DESIGNV2 project, tell the user to open…",
+          "Download assets — V2 (/mcp/v2): call [prefix]:fileget ({\"projectId\": \"\", \"paths\": [\"\", \"DESIGN.md\"]}) and write each entry's content to .stitch/designs/{screen}.html; V1 (/mcp/v1): call [prefix]:downloadfile with…",
           "Read DESIGN.md — map colors., typography., spacing. to CSS variables in src/index.css.",
           "Generate components — split into src/components/, src/pages/, src/hooks/.",
           "Wire data — use TanStack Query for async fetches; keep presentational components pure."
         ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-build/skills/react-vite-dashboard/SKILL.md",
-        "sourceHash": "87b624265ad4509ce8a3d31e7394749bce088a44f92498bfb65f096afb98701b",
-        "extractedAt": 1795595463746
+        "sourceHash": "56d34e44c11c0e2d5aeeaae94f3be3c961a3ce2aa6de58e4f82e0ab204c8226d",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81270,14 +81270,14 @@
           "Stitch MCP: Look for stitch: or mcpstitch: prefix",
           "Remotion MCP: Look for remotion: or mcpremotion: prefix",
           "Project lookup (if Project ID is not provided):",
-          "Call [stitchprefix]:listprojects with filter: \"view=owned\"",
+          "Call [stitchprefix]:projectlist (V1: listprojects) with filter: \"view=owned\"",
           "Identify target project by title (e.g., \"Calculator App\")",
           "Extract Project ID from name field (e.g., projects/13534454087919359824)"
         ],
         "example": "Look up the screens in my Stitch project \"Calculator App\" and build a remotion video that shows a walkthrough of the screens.",
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-build/skills/remotion/SKILL.md",
-        "sourceHash": "7147fc5a627081fceb7b6ab6191426643747e738bb857587de1d3c1b6eecd755",
-        "extractedAt": 1795595463746
+        "sourceHash": "d167a67af610b02c59a06740abddfcd64c1123e947cd723ede16120f1b296b9b",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81320,8 +81320,8 @@
         "steps": [],
         "example": "See the examples/ directory for:",
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-build/skills/shadcn-ui/SKILL.md",
-        "sourceHash": "2ddfe599ac2ba631ca019f7b6e37ee5df9cd34f83fc016f6ea9d4ba5bbfa0304",
-        "extractedAt": 1795595463747
+        "sourceHash": "847e0801f0b1c1e537b07185efb4ab38ea2c4c9cbc0c1f91818796b11f394f80",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81365,8 +81365,8 @@
           "Follow these steps to convert your existing code."
         ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-design/skills/code-to-design/SKILL.md",
-        "sourceHash": "1daafb1d89d6e18574edc33818b992b7af59aaeb2960134dfc818ea0f53b2455",
-        "extractedAt": 1795595463747
+        "sourceHash": "3640806d86366341cc2558cd84816a875021601d30a34d266b57f7c1ab003a64",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81460,8 +81460,8 @@
           "Navigate using a browser subagent."
         ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-design/skills/extract-static-html/SKILL.md",
-        "sourceHash": "87ebabb29c37f903541bb6c32ee5f2c84e322d140d6b83bb3a0872943ebc1356",
-        "extractedAt": 1795595463748
+        "sourceHash": "e35a7688b3da2ccf067f5a6168e155ab25c6fbf32de7fa0b9a4b6ba472007a1a",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81504,8 +81504,8 @@
         "steps": [],
         "example": "Before calling any Stitch generation or editing tool, you MUST enhance the user's prompt.",
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-design/skills/generate-design/SKILL.md",
-        "sourceHash": "d03d2de3a0cefbde2ca7b8cdc2c96e8164a8b9400fe3a9b97a3aa6ce37ee638d",
-        "extractedAt": 1795595463749
+        "sourceHash": "caabe2724b9e1b3187e1482b5982e4f46724017c8ebe90855f0fceeae6e011b0",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81545,10 +81545,15 @@
       "usageGuide": {
         "extractorVersion": 3,
         "summary": "Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems in Stitch, and applying them to screens.",
-        "steps": [],
+        "steps": [
+          "Upload DESIGN.md:",
+          "Option A (Recommended - Uploader Script): Use the upload-to-stitch Python script which natively handles .md files. It base64-encodes the markdown file in-process and sends it to the…",
+          "Option B (Direct MCP Tool): If the DESIGN.md is small (under 5KB), you can call the uploaddesignmd MCP tool directly, passing the base64-encoded design markdown content as designMdBase64.",
+          "Create Design System: Call the createdesignsystemfromdesignmd tool immediately after the upload, passing the projectId and the selectedScreenInstance (containing the id and sourceScreen returned from the upload step)."
+        ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-design/skills/manage-design-system/SKILL.md",
-        "sourceHash": "5ce0b8adb5261e8a926fc0942d679cda0421ac29e8159a6ee38e5d940bc9658e",
-        "extractedAt": 1795595463750
+        "sourceHash": "aa062c0f36079fc845ebf0ca651c13f7fdc601172064c4d8d02947f033785eb7",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81590,8 +81595,8 @@
         "summary": "Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. ALWAYS use this skill when you need to upload visual assets, HTML pages, or design docs to Stitch, particularly when direct MCP tool calls fail or truncate due to base64 token limits.",
         "steps": [],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-design/skills/upload-to-stitch/SKILL.md",
-        "sourceHash": "e8ddf11677a916e6a4ccf608fafcf0f2a03d548677763c0ca7de6671799c0f99",
-        "extractedAt": 1795595463750
+        "sourceHash": "83a542da88598c7a09b57ad4e0db981519c3a07466830b8496cf9a204e98f5b5",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81641,8 +81646,8 @@
         ],
         "example": "Use the Stitch MCP Server to get the Furniture Collection project",
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-utilities/skills/design-md/SKILL.md",
-        "sourceHash": "eb15f44646528f3a087ce023329ae699c1b6e803662af68338e1eb1c0406b59b",
-        "extractedAt": 1795595463751
+        "sourceHash": "e152f827e350308f8fe3288229b4bdb059c1fb3079aca20b3d92e0d94c589a62",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -81781,11 +81786,11 @@
           "Section 4 (Sitemap) — Do NOT recreate pages that already exist",
           "Section 5 (Roadmap) — Pick tasks from here if backlog exists",
           "Section 6 (Creative Freedom) — Ideas for new pages if roadmap is empty",
-          "Discover namespace: Run listtools to find the Stitch MCP prefix"
+          "Discover namespace & version: Run listtools to find the Stitch MCP prefix and check whether the server exposes V2 (projectcreate, projectget, canvaslist, fileget, conversationsendmessage) or V1 (createproject,…"
         ],
         "sourceUrl": "https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-utilities/skills/stitch-loop/SKILL.md",
-        "sourceHash": "05f39ecf81b0664872e6f3d6be01c53cf8c1f8b9ef14c741fe01d1ac424ce634",
-        "extractedAt": 1795595463752
+        "sourceHash": "d4f552be2aeef76ae370f903dda478238fdc1b9afd836d6f5640049cd2f2a6bf",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -108818,6 +108823,358 @@
       }
     },
     {
+      "id": "eternityspring-shuohao-skills-skills-character-refs",
+      "name": "character-refs",
+      "titleZh": "character-refs",
+      "description": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）：\n一段话描述角色，拆成分层字段、补全后确认，\n先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点，\n按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。\n支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。\n产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。\n只要提示词、不出图的话使用 novel-characters。\nUse when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。\n",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/character-refs",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）： 一段话描述角色，拆成分层字段、补全后确认， 先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点， 按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。 支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。 产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。 只要提示词、不出图的话使用 novel-characters。 Use when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）： 一段话描述角色，拆成分层字段、补全后确认， 先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点， 按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。 支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。 产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。 只要提示词、不出图的话使用 novel-characters。 Use when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。",
+        "trigger": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）： 一段话描述角色，拆成分层字段、补全后确认， 先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点， 按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。 支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。 产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。 只要提示词、不出图的话使用 novel-characters。 Use when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。",
+        "steps": [
+          "主图（锚点）使用哪个模型：",
+          "qwen —— Qwen Image 2.1，走自己的 ComfyUI 服务器。快（每张 25–45 秒）、尺寸精确、不吃订阅额度。 需要 COMFYURL（可选 COMFYUSER / COMFYPASS），放环境变量或一个 .env 文件",
+          "codex —— codex 内置出图（GPT）。不要 API key，但吃 ChatGPT 订阅额度（Plus 约 25 张会触顶，几小时后恢复），每张 80–160 秒",
+          "openai —— OpenAI Images API，默认 gpt-image-2。按量计费，要 OPENAIAPIKEY；也能指到兼容接口（--openai-base-url）",
+          "custom: —— 用户自己的出图命令，见 references/models.md",
+          "派生图使用哪个模型：默认与主图相同。可以分开（比如锚点 GPT、派生 Qwen）"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/character-refs/SKILL.md",
+        "sourceHash": "8427f3fd8a472b57130d5a6277db1f537028a2d0f656a867b7bea61c56f2dcbf",
+        "extractedAt": 1798206253105
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
+      "id": "eternityspring-shuohao-skills-skills-novel-art",
+      "name": "novel-art",
+      "titleZh": "novel-art",
+      "description": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、\n空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。\n产出 art.json + Markdown + 单页评审报告（含导出 JSON）。\n为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案；\n10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。\n有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。\n零依赖、零 API key、不出图——交付的是提示词，出图在下游。\nUse when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/novel-art",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、 空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。 产出 art.json + Markdown + 单页评审报告（含导出 JSON）。 为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案； 10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。 有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。 零依赖、零 API key、不出图——交付的是提示词，出图在下游。 Use when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、 空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。 产出 art.json + Markdown + 单页评审报告（含导出 JSON）。 为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案； 10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。 有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。 零依赖、零 API key、不出图——交付的是提示词，出图在下游。 Use when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。",
+        "trigger": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、 空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。 产出 art.json + Markdown + 单页评审报告（含导出 JSON）。 为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案； 10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。 有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。 零依赖、零 API key、不出图——交付的是提示词，出图在下游。 Use when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。",
+        "steps": [
+          "outline.json（novel-outline 的产出）——最优，场景清单、出现集、承载爽点、复用方案都是现成的",
+          "小说原文——自己归纳场景清单（主舞台优先，参考 novel-outline 的主场景上限思路：别贪多）",
+          "{baseDir}/references/scene-pass.md 和 {baseDir}/references/schema.md（读它们，照着做）",
+          "该场景的骨架 + 原文/大纲里关于这个空间的全部信息",
+          "同批其他场景的名字（空间气质要区分开，别都写成同一种破旧）"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-art/SKILL.md",
+        "sourceHash": "688116bcb868ad68f0bfbe5d029f1d65b2f1ce2918b98734f653cea0216a1377",
+        "extractedAt": 1798206253110
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
+      "id": "eternityspring-shuohao-skills-skills-novel-characters",
+      "name": "novel-characters",
+      "titleZh": "novel-characters",
+      "description": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词，\n其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条），\n产出 JSON + Markdown + 可交互的 report.html。\n报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。\nUse when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/novel-characters",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词， 其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条）， 产出 JSON + Markdown + 可交互的 report.html。 报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。 Use when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词， 其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条）， 产出 JSON + Markdown + 可交互的 report.html。 报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。 Use when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。",
+        "trigger": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词， 其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条）， 产出 JSON + Markdown + 可交互的 report.html。 报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。 Use when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。",
+        "steps": [
+          "zh / en / ja —— 内置，不用管",
+          "其他任何语言 —— 你要现场翻一份。跑",
+          "大纲定的分档不要推翻。谁重要是改编阶段拍板的事，这一层只负责把定下来的人做深。真觉得分档不对，回去改大纲，别在这里悄悄改一个不一样的",
+          "主角组内部可以细分。outline 的 lead 是「男女主 + 主反派」一整组，对应 protagonist 与 major 两档，seed 一律给 protagonist；照 seedNote 里的定位把主角之外的改成 major，这不算推翻分档",
+          "N == 1：跳过 Step 3，直接在当前会话读原文做第一趟，结果自己写成 /roster-00.json",
+          "N > 1：进 Step 3"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-characters/SKILL.md",
+        "sourceHash": "6bbbeb7f487db5842e0d9d2e587e62f0f2b5d99c358692d05a1d24f22a1733bd",
+        "extractedAt": 1798206253111
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
+      "id": "eternityspring-shuohao-skills-skills-novel-outline",
+      "name": "novel-outline",
+      "titleZh": "novel-outline",
+      "description": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单，\n产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。\n14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉；\n支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。\n零依赖、零 API key，用当前会话额度。\nUse when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/novel-outline",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单， 产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。 14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉； 支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。 零依赖、零 API key，用当前会话额度。 Use when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单， 产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。 14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉； 支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。 零依赖、零 API key，用当前会话额度。 Use when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。",
+        "trigger": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单， 产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。 14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉； 支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。 零依赖、零 API key，用当前会话额度。 Use when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。",
+        "steps": [
+          "全文分卷摘要（Step 2）",
+          "当前会话已经通读过原文——不用再压缩一遍，也不用事后补档"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-outline/SKILL.md",
+        "sourceHash": "c402017ad0d7d9cf80872bf36fd0e763a38402c0bd703dfd9e3a205fc7b4800c",
+        "extractedAt": 1798206253111
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
+      "id": "eternityspring-shuohao-skills-skills-novel-script",
+      "name": "novel-script",
+      "titleZh": "novel-script",
+      "description": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替），\n台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告\n（时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。\n剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。\n10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、\n钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、\n角色/场景/光照/道具对账上游……）。\n有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。\n零依赖、零 API key，用当前会话额度。\nUse when asked to 写剧本、出剧本、台词、场次、写戏、screenwriting for AI short drama。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/novel-script",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替）， 台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告 （时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。 剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。 10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、 钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、 角色/场景/光照/道具对账上游……）。 有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。 零依赖、零 API…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替）， 台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告 （时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。 剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。 10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、 钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、 角色/场景/光照/道具对账上游……）。 有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。 零依赖、零 API…",
+        "trigger": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替）， 台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告 （时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。 剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。 10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、 钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、 角色/场景/光照/道具对账上游……）。 有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。 零依赖、零 API…",
+        "steps": [
+          "outline：角色引用对账 + 爽点认领检查 + 报告里 C01 显示成人名",
+          "art：场景/光照状态/道具对账 + 报告里 S01 显示成场景名",
+          "{baseDir}/references/script-pass.md 和 {baseDir}/references/schema.md（读它们，照着做）",
+          "该集的 seed 骨架 + 大纲里这一集的梗概/爽点/人群方案",
+          "该集用到的场景卡（art.json 里的锚点、光照状态）与角色信息（性情、说话方式——有 cast.json 更好）",
+          "前一集的结尾悬念（这一集的开场要接得上）"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-script/SKILL.md",
+        "sourceHash": "689e28a0824dafad65eec3b0948fd9ffa12e369d74a2e07eeeb946ada711da58",
+        "extractedAt": 1798206253113
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
+      "id": "eternityspring-shuohao-skills-skills-novel-staging",
+      "name": "novel-staging",
+      "titleZh": "novel-staging",
+      "description": "给 AI 短剧的每一场排开场站位：先从场景图里认出能站能坐的东西（推算到俯视平面上），\n再按剧本给每一场排谁在哪件东西的哪一侧、坐还是站、面朝哪、有没有群演，\n程序写出每一场的开场走位句，分镜这一场第一段照抄它。\n默认交付能拖动调整站位的 HTML 工具报告，页面内可导出 staging.json；JSON 同时作为工作数据保存，Markdown 按需导出。\n8 道质量门全部由脚本确定性检查（认图件数、东西在图上、出场人物不多不少、在场的人落在认出来的东西上、\n同一侧不叠人、群演写明在哪……）。吃 novel-script 的 script.json 和 novel-art 的 art.json 预填骨架。\n零依赖、零 API key。\nUse when asked to 站位、开场站位、群戏站位、谁坐在哪、排座位、走位、blocking、staging for AI short drama。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/novel-staging",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "给 AI 短剧的每一场排开场站位：先从场景图里认出能站能坐的东西（推算到俯视平面上）， 再按剧本给每一场排谁在哪件东西的哪一侧、坐还是站、面朝哪、有没有群演， 程序写出每一场的开场走位句，分镜这一场第一段照抄它。 默认交付能拖动调整站位的 HTML 工具报告，页面内可导出 staging.json；JSON 同时作为工作数据保存，Markdown 按需导出。 8 道质量门全部由脚本确定性检查（认图件数、东西在图上、出场人物不多不少、在场的人落在认出来的东西上、 同一侧不叠人、群演写明在哪……）。吃 novel-script 的 script.json 和 novel-art 的 art.json 预填骨架。 零依赖、零 API key。 Use when asked to 站位、开场站位、群戏站位、谁坐在哪、排座位、走位、blocking、staging for AI short…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "给 AI 短剧的每一场排开场站位：先从场景图里认出能站能坐的东西（推算到俯视平面上）， 再按剧本给每一场排谁在哪件东西的哪一侧、坐还是站、面朝哪、有没有群演， 程序写出每一场的开场走位句，分镜这一场第一段照抄它。 默认交付能拖动调整站位的 HTML 工具报告，页面内可导出 staging.json；JSON 同时作为工作数据保存，Markdown 按需导出。 8 道质量门全部由脚本确定性检查（认图件数、东西在图上、出场人物不多不少、在场的人落在认出来的东西上、 同一侧不叠人、群演写明在哪……）。吃 novel-script 的 script.json 和 novel-art 的 art.json 预填骨架。 零依赖、零 API key。 Use when asked to 站位、开场站位、群戏站位、谁坐在哪、排座位、走位、blocking、staging for AI short…",
+        "trigger": "给 AI 短剧的每一场排开场站位：先从场景图里认出能站能坐的东西（推算到俯视平面上）， 再按剧本给每一场排谁在哪件东西的哪一侧、坐还是站、面朝哪、有没有群演， 程序写出每一场的开场走位句，分镜这一场第一段照抄它。 默认交付能拖动调整站位的 HTML 工具报告，页面内可导出 staging.json；JSON 同时作为工作数据保存，Markdown 按需导出。 8 道质量门全部由脚本确定性检查（认图件数、东西在图上、出场人物不多不少、在场的人落在认出来的东西上、 同一侧不叠人、群演写明在哪……）。吃 novel-script 的 script.json 和 novel-art 的 art.json 预填骨架。 零依赖、零 API key。 Use when asked to 站位、开场站位、群戏站位、谁坐在哪、排座位、走位、blocking、staging for AI short…",
+        "steps": [
+          "script.json（novel-script 的产出）——硬前提：有哪几场、每场在哪个地点、谁出场、剧本怎么写的",
+          "art.json（novel-art 的产出）——地点的名字；还没有图时，按它的锚点和主视角提示词推算",
+          "outline.json（novel-outline 的产出）——人物编号对应的名字（C01 → 沈知微）",
+          "场景图——每个地点一张，放在 images/-sheet.png（novel-art 的设定图版面，主视角在左上）。最好有：站位要落在图上真有的东西旁。没有图也能先排，但只是草稿（见 Step 2）",
+          "拖动一个人换位置，松手时落在最近那件东西最近的一侧；拖回下面的托盘就是开场不在，从托盘拖进来就是在场",
+          "点一下一个人，调整坐着／站着、朝向（八个方位）"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-staging/SKILL.md",
+        "sourceHash": "0afc3ade75ee6b01323eec1c274c24a4df15c1fdb75e3209018dad1efc658288",
+        "extractedAt": 1798206253114
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
+      "id": "eternityspring-shuohao-skills-skills-novel-storyboard",
+      "name": "novel-storyboard",
+      "titleZh": "novel-storyboard",
+      "description": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍）\n→ 分镜图（每切一条关键帧提示词，出不出图由下游决定）。\n每段自带一条 MiniMax H3 视频提示词，默认全能参考格式（Ref2VA）：只挂场景、人物、道具的设定图，\n官方六段英文结构，主体编号、出场镜头和 [Shot k] 切点时刻由分镜推导、逐字对账，台词逐字进 <d> 块；\n已经出了分镜图时可改用多图对齐格式（两份写法规范都内化在 references/，不依赖外部 skill）。\n产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 /\n配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。\n18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe 可选：挂上 shot-recipes 卡库才查，不挂就明说跳过）；\nexport 一键导出 H3 投产包（每段提示词 + 按 Picture 序拷好的设定图附件）。零依赖、零 API key，用当前会话额度。\nUse when asked to 分镜、出分镜、镜头表、切镜、storyboard for AI short drama。\n",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "eternityspring",
+        "url": "https://github.com/eternityspring",
+        "verified": false,
+        "avatar": "https://github.com/eternityspring.png"
+      },
+      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
+      "subPath": "skills/novel-storyboard",
+      "stars": 8012,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 8012,
+        "forks": 1135,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍） → 分镜图（每切一条关键帧提示词，出不出图由下游决定）。 每段自带一条 MiniMax H3 视频提示词，默认全能参考格式（Ref2VA）：只挂场景、人物、道具的设定图， 官方六段英文结构，主体编号、出场镜头和 [Shot k] 切点时刻由分镜推导、逐字对账，台词逐字进 块； 已经出了分镜图时可改用多图对齐格式（两份写法规范都内化在 references/，不依赖外部 skill）。 产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 / 配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。 18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍） → 分镜图（每切一条关键帧提示词，出不出图由下游决定）。 每段自带一条 MiniMax H3 视频提示词，默认全能参考格式（Ref2VA）：只挂场景、人物、道具的设定图， 官方六段英文结构，主体编号、出场镜头和 [Shot k] 切点时刻由分镜推导、逐字对账，台词逐字进 块； 已经出了分镜图时可改用多图对齐格式（两份写法规范都内化在 references/，不依赖外部 skill）。 产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 / 配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。 18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe…",
+        "trigger": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍） → 分镜图（每切一条关键帧提示词，出不出图由下游决定）。 每段自带一条 MiniMax H3 视频提示词，默认全能参考格式（Ref2VA）：只挂场景、人物、道具的设定图， 官方六段英文结构，主体编号、出场镜头和 [Shot k] 切点时刻由分镜推导、逐字对账，台词逐字进 块； 已经出了分镜图时可改用多图对齐格式（两份写法规范都内化在 references/，不依赖外部 skill）。 产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 / 配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。 18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe…",
+        "steps": [
+          "outline / --cast：提示词禁人名检查 + 报告里 C01 显示成人名",
+          "art：报告里 S01 显示成场景名 + 批次单嵌场景设定图",
+          "shots ：可选挂载 shot-recipes 的镜头配方卡库（指向 shot-recipes/references/cards，只接受目录不接受导出的 JSON），开第 18 道 shot-recipe 门。没装 shot-recipes 就别给——本 skill 自包含，不依赖它",
+          "{baseDir}/references/storyboard-pass.md 和 {baseDir}/references/schema.md（读它们，照着做）",
+          "该集的 seedScenes 底稿 + 场景卡与道具卡（art.json 的锚点与光照提示词）+ 角色卡（cast.json 的形象要点）。H3 全能参考的主体特征就从这几张卡的英文 image.prompt 摘录",
+          "主体编号按「场景 → 画内人物（按出场顺序）→ 画内道具（按出场顺序）」排， 就是第 N 张设定图；retentionanalysis 每行的出场镜头和 [Shot k] 切点时刻由分镜推导，一个字符都不许漂（validate 逐字对账）"
+        ],
+        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-storyboard/SKILL.md",
+        "sourceHash": "951815f432df685def7e2b295a56440e5b19cd9c07282a08a83d66e5057095bf",
+        "extractedAt": 1798206253115
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "eternityspring-shuohao-skills"
+    },
+    {
       "id": "rich-harris-degit-skills-degit",
       "name": "degit",
       "titleZh": "degit",
@@ -117734,6 +118091,222 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "tw93-waza"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge-skills-codeart2d",
+      "name": "codeart2d",
+      "titleZh": "codeart2d",
+      "description": "Explicit-only last resort. Draws game art from code, with no image model - pixel sprites from a PixelSpec, flat vector props, UI and icons from portable SVG, rigged characters with planted feet, FX with a JS runtime, seam-proven autotiles, playable top-down layouts with collision, stylized parallax and ambient plate motion - palette-exact, with QA and review sheets. Use only when the user explicitly asks for code-drawn art, or when generate2dmedia route_media.py finds no image or video route (no-route, exit 3). Never the default - image generation (generate2dsprite, generate2dmap, video2dsprite) comes first for characters, props, maps and FX. Not for painterly, detailed or likeness art, HD-2D plates or realistic fire, smoke or water. Always disclose the result as code-drawn.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "0x0funky",
+        "url": "https://github.com/0x0funky",
+        "verified": false,
+        "avatar": "https://github.com/0x0funky.png"
+      },
+      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "subPath": "skills/codeart2d",
+      "stars": 7218,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 7218,
+        "forks": 723,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Explicit-only last resort. Draws game art from code, with no image model - pixel sprites from a PixelSpec, flat vector props, UI and icons from portable SVG, rigged characters with planted feet, FX with a JS runtime, seam-proven autotiles, playable top-down layouts with collision, stylized parallax and ambient plate motion - palette-exact, with QA and review sheets. Use only when the user…",
+        "steps": [],
+        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/codeart2d/SKILL.md",
+        "sourceHash": "4b4fb0866866a6686dcae8fcd0158979c01bb02c1a7d25b08ebb06ffdc37b48b",
+        "extractedAt": 1798206250898
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "0x0funky-agent-sprite-forge"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge-skills-generate2dmap",
+      "name": "generate2dmap",
+      "titleZh": "generate2dmap",
+      "description": "Plan and build 2D game maps and scenes - top-down and side-scrolling levels, tilemaps, prop packs, parallax backgrounds, HD-2D plates; living maps from above with wind, water and lamps, side views with real depth and HD-2D battles on a lit stage (pictures, film, a page to play) - with collision and reachability checks, environment motion, a playable HTML preview and export to Tiled, Godot 4 or LDtk. Map art (terrain, tiles, props, plates, parallax layers) is image generation by default, through generate2dmedia route_media.py (the API when a key is configured, else the local Codex, Antigravity or Grok CLI); map data (layout, collision, exits, spawns) is written as data. Use for any map, level, room, scene, background, terrain or prop-kit request. Not for characters, creatures, items or FX (generate2dsprite), character animation (video2dsprite), code-drawn tiles or maps (codeart2d, only on request) or calling an image or video API by itself (generate2dmedia).",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "0x0funky",
+        "url": "https://github.com/0x0funky",
+        "verified": false,
+        "avatar": "https://github.com/0x0funky.png"
+      },
+      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "subPath": "skills/generate2dmap",
+      "stars": 7218,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 7218,
+        "forks": 723,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Plan and build 2D game maps and scenes - top-down and side-scrolling levels, tilemaps, prop packs, parallax backgrounds, HD-2D plates; living maps from above with wind, water and lamps, side views with real depth and HD-2D battles on a lit stage (pictures, film, a page to play) - with collision and reachability checks, environment motion, a playable HTML preview and export to Tiled, Godot 4 or…",
+        "steps": [],
+        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/generate2dmap/SKILL.md",
+        "sourceHash": "c7f9433652c8a7dcfaaf32fa0a023975cbef2884da51648cdfc23732c5fe3455",
+        "extractedAt": 1798206250898
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "0x0funky-agent-sprite-forge"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge-skills-generate2dmedia",
+      "name": "generate2dmedia",
+      "titleZh": "generate2dmedia",
+      "description": "The art-route layer of the Forge skills. route_media.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex, Antigravity or Grok CLI - and prints one JSON line with the route, artifact, sha256 and cost estimate; with no route it answers no-route (codeart2d is then the last resort). Also the capability check (forge_doctor), API key configuration, the spend ledger, resume and Codex image adoption. Use when a Forge skill sends a generation here, for the capability check, or when the user asks about keys, routes or spend. Not for planning, processing or QA of sprites, video frames or maps (generate2dsprite, video2dsprite, generate2dmap) or for code-drawn art (codeart2d).",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "0x0funky",
+        "url": "https://github.com/0x0funky",
+        "verified": false,
+        "avatar": "https://github.com/0x0funky.png"
+      },
+      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "subPath": "skills/generate2dmedia",
+      "stars": 7218,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 7218,
+        "forks": 723,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "The art-route layer of the Forge skills. routemedia.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex, Antigravity or Grok CLI - and prints one JSON line with the route,…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "The art-route layer of the Forge skills. routemedia.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex, Antigravity or Grok CLI - and prints one JSON line with the route,…",
+        "trigger": "The art-route layer of the Forge skills. routemedia.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex, Antigravity or Grok CLI - and prints one JSON line with the route,…",
+        "steps": [],
+        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/generate2dmedia/SKILL.md",
+        "sourceHash": "afd26f5f96528469df7a2a9f3a8c35a94973525c671e4219a36333f22ec94b21",
+        "extractedAt": 1798206250899
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "0x0funky-agent-sprite-forge"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge-skills-generate2dsprite",
+      "name": "generate2dsprite",
+      "titleZh": "generate2dsprite",
+      "description": "Make game-ready 2D characters, creatures, bosses with parts that break off, props, icons and FX as master stills, sprite sheets or animation clips. Plan size, motion and finish; generate the art (image generation is the default, through generate2dmedia route_media.py - the API when a key is configured, else the local Codex, Antigravity or Grok CLI); approve one master still per character; then key, slice, register, scale, palette, QA and export frames for a game engine (Aseprite JSON, Godot SpriteFrames or Sprite3D). HD finish by default, pixel finish on request. Character animation is one image-to-video clip per action from the master (video2dsprite); sheets are for FX, icons and props. Use for sprites, masters, sheets, frame-by-frame animation and packaging frames from any source. Not for maps, tiles or backgrounds (generate2dmap), video clips (video2dsprite), code-drawn art (codeart2d, only on request) or calling an image or video API by itself (generate2dmedia).",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "0x0funky",
+        "url": "https://github.com/0x0funky",
+        "verified": false,
+        "avatar": "https://github.com/0x0funky.png"
+      },
+      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "subPath": "skills/generate2dsprite",
+      "stars": 7218,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 7218,
+        "forks": 723,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Make game-ready 2D characters, creatures, bosses with parts that break off, props, icons and FX as master stills, sprite sheets or animation clips. Plan size, motion and finish; generate the art (image generation is the default, through generate2dmedia routemedia.py - the API when a key is configured, else the local Codex, Antigravity or Grok CLI); approve one master still per character; then…",
+        "steps": [],
+        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/generate2dsprite/SKILL.md",
+        "sourceHash": "948387949a042ec1ed77465c1679ab1a27a099b722a2d0082083f85b9ab74afe",
+        "extractedAt": 1798206250899
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "0x0funky-agent-sprite-forge"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge-skills-video2dsprite",
+      "name": "video2dsprite",
+      "titleZh": "video2dsprite",
+      "description": "Turn one approved master still into a character's whole animated sprite set - one image-to-video clip per action (idle, walk, run, attack, jump, hurt, cast and so on), all from that still, generated through generate2dmedia route_media.py (the xAI API when a key is configured, else the local Grok CLI) - then gate each take, key it with a soft matte, register it to the master, pick loops or retime actions, finish (HD by default, pixel on request) and package fixed-canvas frames, alpha WebM, packed MP4 for iPhone and a PNG fallback with engine metadata and a JS runtime. Also processes a supplied clip. Use for character and creature animation, fluid motion and any video-to-sprite work. Not for FX, icon or prop sheets (generate2dsprite), maps or plate loops (generate2dmap), code-drawn animation (codeart2d, only on request) or calling a video API by itself (generate2dmedia).",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "0x0funky",
+        "url": "https://github.com/0x0funky",
+        "verified": false,
+        "avatar": "https://github.com/0x0funky.png"
+      },
+      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
+      "subPath": "skills/video2dsprite",
+      "stars": 7218,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 7218,
+        "forks": 723,
+        "lastCommitDaysAgo": 1,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Turn one approved master still into a character's whole animated sprite set - one image-to-video clip per action (idle, walk, run, attack, jump, hurt, cast and so on), all from that still, generated through generate2dmedia routemedia.py (the xAI API when a key is configured, else the local Grok CLI) - then gate each take, key it with a soft matte, register it to the master, pick loops or retime…",
+        "steps": [],
+        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/video2dsprite/SKILL.md",
+        "sourceHash": "950926ba3580f71c4ea13583c11afbb6aee85967d57f129207a861d90f5467cc",
+        "extractedAt": 1798206250899
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "0x0funky-agent-sprite-forge"
     },
     {
       "id": "deanpeters-product-manager-skills-skills-acquisition-channel-advisor",
@@ -136204,6 +136777,450 @@
       }
     },
     {
+      "id": "mcncarl-yichen-skills-plugins-yichen-grok-consult-skills-yichen-grok-consult",
+      "name": "yichen-grok-consult",
+      "titleZh": "yichen-grok-consult",
+      "description": "Consult Grok for an explicitly requested second opinion, review or challenge. Only search public X posts when the user explicitly asks to use Grok for that search. 普通 X 搜索、查推文、搜索失败均不触发 Grok。",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "plugins/yichen-grok-consult/skills/yichen-grok-consult",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Consult Grok for an explicitly requested second opinion, review or challenge. Only search public X posts when the user explicitly asks to use Grok for that search. 普通 X 搜索、查推文、搜索失败均不触发 Grok。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Consult Grok for an explicitly requested second opinion, review or challenge. Only search public X posts when the user explicitly asks to use Grok for that search. 普通 X 搜索、查推文、搜索失败均不触发 Grok。",
+        "trigger": "Consult Grok for an explicitly requested second opinion, review or challenge. Only search public X posts when the user explicitly asks to use Grok for that search. 普通 X 搜索、查推文、搜索失败均不触发 Grok。",
+        "steps": [
+          "Call a Grok tool only when the user explicitly asks for Grok. A request for a second opinion does not authorize X search.",
+          "All four tools use the official Grok CLI at /.grok/bin/grok (or GROKCONSULTCLI) with account OAuth completed through grok login. X-only authenticated fallbacks additionally require OpenCLI and xreach to have usable…",
+          "For a fixed day, pass date as YYYY-MM-DD and pass an IANA timezone, normally Asia/Shanghai. For a rolling search, omit date and pass hours.",
+          "Use one bounded search per approved query. Do not expand one request into several quota-consuming searches.",
+          "Read first. On the official CLI route, require .verified: true and xsearchcompletedcallcount >= 1. On FxTwitter/OpenCLI/xreach routes, require .readonly: true and remember that no second-model opinion was produced.",
+          "Then read . Use only its matched array for the requested window. Treat createdatutc and createdatlocal as deterministic timestamps encoded in status IDs, not independent proof that X issued or currently serves those IDs."
+        ],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/plugins/yichen-grok-consult/skills/yichen-grok-consult/SKILL.md",
+        "sourceHash": "50ce0418e7193f40c0673d3856fcf289f6ddf210a5a34f8b8f0bf774c676a6d2",
+        "extractedAt": 1798206252076
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-agent-memory",
+      "name": "yichen-agent-memory",
+      "titleZh": "yichen-agent-memory",
+      "description": "安装、升级、检索或维护 Mote 共享记忆系统；用于明确的记忆系统任务。普通业务的历史回忆按 Vault 入口读取，不启动安装或维护流程。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-agent-memory",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "安装、升级、检索或维护 Mote 共享记忆系统；用于明确的记忆系统任务。普通业务的历史回忆按 Vault 入口读取，不启动安装或维护流程。",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-agent-memory/SKILL.md",
+        "sourceHash": "29be8b96ce85f326d0aa039cc99a5497a26a0ddee8db7a0a62cc25bfaba307a4",
+        "extractedAt": 1798206252077
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-asr",
+      "name": "yichen-asr",
+      "titleZh": "yichen-asr",
+      "description": "把电脑上的音频、视频转成文字、逐字时间戳或 SRT 字幕，也能做口播粗剪和转写前体检。可选 StepFun、豆包（火山引擎）或本机免费的 Whisper，没选过时先问一次。适用于已下载的音视频、会议录音和长音频重新识别。用户说转文字、出字幕、用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription, timestamps or subtitles, or when the user names $yichen-asr, $step-asr or $volc-asr.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-asr",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "把电脑上的音频、视频转成文字、逐字时间戳或 SRT 字幕，也能做口播粗剪和转写前体检。可选 StepFun、豆包（火山引擎）或本机免费的 Whisper，没选过时先问一次。适用于已下载的音视频、会议录音和长音频重新识别。用户说转文字、出字幕、用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription, timestamps or subtitles, or when the user names $yichen-asr, $step-asr or $volc-asr.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "把电脑上的音频、视频转成文字、逐字时间戳或 SRT 字幕，也能做口播粗剪和转写前体检。可选 StepFun、豆包（火山引擎）或本机免费的 Whisper，没选过时先问一次。适用于已下载的音视频、会议录音和长音频重新识别。用户说转文字、出字幕、用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription, timestamps or subtitles, or when the user names $yichen-asr, $step-asr or $volc-asr.",
+        "trigger": "把电脑上的音频、视频转成文字、逐字时间戳或 SRT 字幕，也能做口播粗剪和转写前体检。可选 StepFun、豆包（火山引擎）或本机免费的 Whisper，没选过时先问一次。适用于已下载的音视频、会议录音和长音频重新识别。用户说转文字、出字幕、用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription, timestamps or subtitles, or when the user names $yichen-asr, $step-asr or $volc-asr.",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-asr/SKILL.md",
+        "sourceHash": "d20e467d187ff5c8f62e426e21feee9140c5442dea2aae2b7d966560f86e2475",
+        "extractedAt": 1798206252077
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-bookmarks-export",
+      "name": "yichen-bookmarks-export",
+      "titleZh": "yichen-bookmarks-export",
+      "description": "把用户自己的抖音收藏、小红书收藏或 X 书签导出成一份本地链接清单。用户当轮点名平台后，在已登录的浏览器里打开收藏页，往下滚动并记下链接，全程只读。用户说导出我的收藏、备份书签、把收藏夹整理成链接时使用。不下载内容，不搜索，不分析收藏。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-bookmarks-export",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "把用户自己的抖音收藏、小红书收藏或 X 书签导出成一份本地链接清单。用户当轮点名平台后，在已登录的浏览器里打开收藏页，往下滚动并记下链接，全程只读。用户说导出我的收藏、备份书签、把收藏夹整理成链接时使用。不下载内容，不搜索，不分析收藏。",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-bookmarks-export/SKILL.md",
+        "sourceHash": "5070c2c71fa00dab562f4d5490f4983c1334672faba2e454f7fc6f695c37c5a7",
+        "extractedAt": 1798206252077
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-content-archive",
+      "name": "yichen-content-archive",
+      "titleZh": "yichen-content-archive",
+      "description": "把用户指定的公开链接或已导出的链接清单存到本地资料库，保存文字、图片、视频和文字稿，并在资料库中搜索和总结。支持抖音、小红书、X、公众号、微博、B 站、快手、TikTok、Instagram、Threads 的单条公开内容。不负责导出私人收藏、关键词发现或账号历史采集。",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-content-archive",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "把用户指定的公开链接或已导出的链接清单存到本地资料库，保存文字、图片、视频和文字稿，并在资料库中搜索和总结。支持抖音、小红书、X、公众号、微博、B 站、快手、TikTok、Instagram、Threads 的单条公开内容。不负责导出私人收藏、关键词发现或账号历史采集。",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-content-archive/SKILL.md",
+        "sourceHash": "dedaed4b186ebb243a99806c6feadc76bfa372dc1474bc3f05ae3476c0fcc9d0",
+        "extractedAt": 1798206252077
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-qq-local-vault",
+      "name": "yichen-qq-local-vault",
+      "titleZh": "yichen-qq-local-vault",
+      "description": "Read, decrypt, query, search, summarize, and export local macOS QQ (NTQQ architecture) desktop databases offline into a private read-only vault, and map message images, files, voice, and video to the client's local nt_data cache. Use when the user asks to parse QQ本地数据、QQ聊天记录、NTQQ数据库、QQ群聊日报、QQ群聊/私聊搜索或导出 on macOS without controlling the QQ app.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-qq-local-vault",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Read, decrypt, query, search, summarize, and export local macOS QQ (NTQQ architecture) desktop databases offline into a private read-only vault, and map message images, files, voice, and video to the client's local ntdata cache. Use when the user asks to parse QQ本地数据、QQ聊天记录、NTQQ数据库、QQ群聊日报、QQ群聊/私聊搜索或导出 on macOS without controlling the QQ app.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Read, decrypt, query, search, summarize, and export local macOS QQ (NTQQ architecture) desktop databases offline into a private read-only vault, and map message images, files, voice, and video to the client's local ntdata cache. Use when the user asks to parse QQ本地数据、QQ聊天记录、NTQQ数据库、QQ群聊日报、QQ群聊/私聊搜索或导出 on macOS without controlling the QQ app.",
+        "trigger": "Read, decrypt, query, search, summarize, and export local macOS QQ (NTQQ architecture) desktop databases offline into a private read-only vault, and map message images, files, voice, and video to the client's local ntdata cache. Use when the user asks to parse QQ本地数据、QQ聊天记录、NTQQ数据库、QQ群聊日报、QQ群聊/私聊搜索或导出 on macOS without controlling the QQ app.",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-qq-local-vault/SKILL.md",
+        "sourceHash": "ea2130ffee76a53bc07ee7835a3c82a9226db3200020dc3f7e3f5311ec7f0e8b",
+        "extractedAt": 1798206252078
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-wechat-local-vault",
+      "name": "yichen-wechat-local-vault",
+      "titleZh": "yichen-wechat-local-vault",
+      "description": "微信本地数字资产库：支持 macOS 与 Windows 的本地全量/增量解析及对齐的查询工作流，包括全库采集、认证解密、会话/未读/新增消息、联系人与群成员、聊天记录读取/全局搜索/统计/导出、收藏与朋友圈正文、漏看/待回复检查、转账多币种汇总、群聊摘要素材包及图片附件定位解码。Mac 默认微信1，微信2须明确指定。Windows 本机采集走 windows（支持 --scope chat|all 与 --mode full|incremental），离线与快照分析走 snapshot，不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 实机验证范围及功能边界见本机采集参考。\n",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-wechat-local-vault",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "微信本地数字资产库：支持 macOS 与 Windows 的本地全量/增量解析及对齐的查询工作流，包括全库采集、认证解密、会话/未读/新增消息、联系人与群成员、聊天记录读取/全局搜索/统计/导出、收藏与朋友圈正文、漏看/待回复检查、转账多币种汇总、群聊摘要素材包及图片附件定位解码。Mac 默认微信1，微信2须明确指定。Windows 本机采集走 windows（支持 --scope chat|all 与 --mode full|incremental），离线与快照分析走 snapshot，不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 实机验证范围及功能边界见本机采集参考。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "微信本地数字资产库：支持 macOS 与 Windows 的本地全量/增量解析及对齐的查询工作流，包括全库采集、认证解密、会话/未读/新增消息、联系人与群成员、聊天记录读取/全局搜索/统计/导出、收藏与朋友圈正文、漏看/待回复检查、转账多币种汇总、群聊摘要素材包及图片附件定位解码。Mac 默认微信1，微信2须明确指定。Windows 本机采集走 windows（支持 --scope chat|all 与 --mode full|incremental），离线与快照分析走 snapshot，不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 实机验证范围及功能边界见本机采集参考。",
+        "trigger": "微信本地数字资产库：支持 macOS 与 Windows 的本地全量/增量解析及对齐的查询工作流，包括全库采集、认证解密、会话/未读/新增消息、联系人与群成员、聊天记录读取/全局搜索/统计/导出、收藏与朋友圈正文、漏看/待回复检查、转账多币种汇总、群聊摘要素材包及图片附件定位解码。Mac 默认微信1，微信2须明确指定。Windows 本机采集走 windows（支持 --scope chat|all 与 --mode full|incremental），离线与快照分析走 snapshot，不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 实机验证范围及功能边界见本机采集参考。",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-wechat-local-vault/SKILL.md",
+        "sourceHash": "69119f21b72540ca6828f63e8d99d7d9056cd0f14a131abc0facc7e96175d3c2",
+        "extractedAt": 1798206252078
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-wechat-reader",
+      "name": "yichen-wechat-reader",
+      "titleZh": "yichen-wechat-reader",
+      "description": "Read one public WeChat Official Account article or image post from a supplied mp.weixin.qq.com URL. 可将单篇公众号文章保存为 Markdown，按需下载配图。适用于公开单篇，不适用于聊天记录或整号归档。",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-wechat-reader",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Read one public WeChat Official Account article or image post from a supplied mp.weixin.qq.com URL. 可将单篇公众号文章保存为 Markdown，按需下载配图。适用于公开单篇，不适用于聊天记录或整号归档。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Read one public WeChat Official Account article or image post from a supplied mp.weixin.qq.com URL. 可将单篇公众号文章保存为 Markdown，按需下载配图。适用于公开单篇，不适用于聊天记录或整号归档。",
+        "trigger": "Read one public WeChat Official Account article or image post from a supplied mp.weixin.qq.com URL. 可将单篇公众号文章保存为 Markdown，按需下载配图。适用于公开单篇，不适用于聊天记录或整号归档。",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-wechat-reader/SKILL.md",
+        "sourceHash": "4aec37a1f0ecaa60c12c170cf3af84b2a6a458013f0664669cdf0464444eb41a",
+        "extractedAt": 1798206252078
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-wecom-local-vault",
+      "name": "yichen-wecom-local-vault",
+      "titleZh": "yichen-wecom-local-vault",
+      "description": "Read, decrypt, query, search, and export local WeCom/企业微信 5.x desktop databases on macOS into a private read-only vault, and match message images, files, voice and video to the client's local cache. Use when the user asks to parse 企业微信本地数据、企微聊天记录、企微图片/文件/原图、WeCom/WXWork contacts, sessions, groups, customers, message history, local database backup, structured export, or a Mac enterprise-WeChat data analysis workflow.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-wecom-local-vault",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Read, decrypt, query, search, and export local WeCom/企业微信 5.x desktop databases on macOS into a private read-only vault, and match message images, files, voice and video to the client's local cache. Use when the user asks to parse 企业微信本地数据、企微聊天记录、企微图片/文件/原图、WeCom/WXWork contacts, sessions, groups, customers, message history, local database backup, structured export, or a Mac enterprise-WeChat…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Read, decrypt, query, search, and export local WeCom/企业微信 5.x desktop databases on macOS into a private read-only vault, and match message images, files, voice and video to the client's local cache. Use when the user asks to parse 企业微信本地数据、企微聊天记录、企微图片/文件/原图、WeCom/WXWork contacts, sessions, groups, customers, message history, local database backup, structured export, or a Mac enterprise-WeChat…",
+        "trigger": "Read, decrypt, query, search, and export local WeCom/企业微信 5.x desktop databases on macOS into a private read-only vault, and match message images, files, voice and video to the client's local cache. Use when the user asks to parse 企业微信本地数据、企微聊天记录、企微图片/文件/原图、WeCom/WXWork contacts, sessions, groups, customers, message history, local database backup, structured export, or a Mac enterprise-WeChat…",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-wecom-local-vault/SKILL.md",
+        "sourceHash": "91ca99bb30c3525268a0a5c1941106a0c0219ab0fdf92ff286059bce7bbc249e",
+        "extractedAt": 1798206252078
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
+      "id": "mcncarl-yichen-skills-yichen-x-article-draft-uploader",
+      "name": "x-article-draft-uploader",
+      "titleZh": "x-article-draft-uploader",
+      "description": "将 Obsidian 或本地 Markdown 文章上传到 X/Twitter Articles 草稿；支持 Markdown pipe 表格转成 X 原生表格块；如果文章最上方有图片，则按当前 X 界面提示的 5:2 封面图上传；如果没有封面图，则跳过封面区域，直接上传标题、正文、表格和正文图片，完成后提醒用户补一张 5:2 封面。X Article 当前实测正文最多 25 个媒体项，封面单独上传且不占正文名额；表格尺寸选择器当前最大 10 x 10。适用于用户要求上传、发布、保存 Markdown 到 X Article，尤其是需要复用 Chrome 登录态、使用独立 Playwright 浏览器、不接管用户当前浏览器，或旧脚本出现缺图、错位、MPH_MARKER、表格变纯文本等问题时。",
+      "stage": "testing",
+      "category": "Community",
+      "author": {
+        "name": "mcncarl",
+        "url": "https://github.com/mcncarl",
+        "verified": false,
+        "avatar": "https://github.com/mcncarl.png"
+      },
+      "gitUrl": "https://github.com/mcncarl/yichen-skills",
+      "subPath": "yichen-x-article-draft-uploader",
+      "stars": 5601,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5601,
+        "forks": 3030,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "将 Obsidian 或本地 Markdown 文章上传到 X/Twitter Articles 草稿；支持 Markdown pipe 表格转成 X 原生表格块；如果文章最上方有图片，则按当前 X 界面提示的 5:2 封面图上传；如果没有封面图，则跳过封面区域，直接上传标题、正文、表格和正文图片，完成后提醒用户补一张 5:2 封面。X Article 当前实测正文最多 25 个媒体项，封面单独上传且不占正文名额；表格尺寸选择器当前最大 10 x 10。适用于用户要求上传、发布、保存 Markdown 到 X Article，尤其是需要复用 Chrome 登录态、使用独立 Playwright 浏览器、不接管用户当前浏览器，或旧脚本出现缺图、错位、MPHMARKER、表格变纯文本等问题时。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "将 Obsidian 或本地 Markdown 文章上传到 X/Twitter Articles 草稿；支持 Markdown pipe 表格转成 X 原生表格块；如果文章最上方有图片，则按当前 X 界面提示的 5:2 封面图上传；如果没有封面图，则跳过封面区域，直接上传标题、正文、表格和正文图片，完成后提醒用户补一张 5:2 封面。X Article 当前实测正文最多 25 个媒体项，封面单独上传且不占正文名额；表格尺寸选择器当前最大 10 x 10。适用于用户要求上传、发布、保存 Markdown 到 X Article，尤其是需要复用 Chrome 登录态、使用独立 Playwright 浏览器、不接管用户当前浏览器，或旧脚本出现缺图、错位、MPHMARKER、表格变纯文本等问题时。",
+        "trigger": "将 Obsidian 或本地 Markdown 文章上传到 X/Twitter Articles 草稿；支持 Markdown pipe 表格转成 X 原生表格块；如果文章最上方有图片，则按当前 X 界面提示的 5:2 封面图上传；如果没有封面图，则跳过封面区域，直接上传标题、正文、表格和正文图片，完成后提醒用户补一张 5:2 封面。X Article 当前实测正文最多 25 个媒体项，封面单独上传且不占正文名额；表格尺寸选择器当前最大 10 x 10。适用于用户要求上传、发布、保存 Markdown 到 X Article，尤其是需要复用 Chrome 登录态、使用独立 Playwright 浏览器、不接管用户当前浏览器，或旧脚本出现缺图、错位、MPHMARKER、表格变纯文本等问题时。",
+        "steps": [],
+        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-x-article-draft-uploader/SKILL.md",
+        "sourceHash": "7ae9fea3ea4337051b63b43dc087ef8897f0e68748e44ad375a728e3412c2554",
+        "extractedAt": 1798206252079
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "mcncarl-yichen-skills"
+    },
+    {
       "id": "corpus-netease-youdao-lobsterai-skills-skill-creator-efc2366c",
       "name": "skill-creator",
       "titleZh": "skill-creator",
@@ -150263,222 +151280,6 @@
       "sourceId": "microsoft-flint-chart"
     },
     {
-      "id": "0x0funky-agent-sprite-forge-skills-codeart2d",
-      "name": "codeart2d",
-      "titleZh": "codeart2d",
-      "description": "Explicit-only last resort. Draws game art from code, with no image model - pixel sprites from a PixelSpec, flat vector props, UI and icons from portable SVG, rigged characters with planted feet, FX with a JS runtime, seam-proven autotiles, playable top-down layouts with collision, stylized parallax and ambient plate motion - palette-exact, with QA and review sheets. Use only when the user explicitly asks for code-drawn art, or when generate2dmedia route_media.py finds no image or video route (no-route, exit 3). Never the default - image generation (generate2dsprite, generate2dmap, video2dsprite) comes first for characters, props, maps and FX. Not for painterly, detailed or likeness art, HD-2D plates or realistic fire, smoke or water. Always disclose the result as code-drawn.",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "0x0funky",
-        "url": "https://github.com/0x0funky",
-        "verified": false,
-        "avatar": "https://github.com/0x0funky.png"
-      },
-      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
-      "subPath": "skills/codeart2d",
-      "stars": 4380,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4380,
-        "forks": 431,
-        "lastCommitDaysAgo": 4,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Explicit-only last resort. Draws game art from code, with no image model - pixel sprites from a PixelSpec, flat vector props, UI and icons from portable SVG, rigged characters with planted feet, FX with a JS runtime, seam-proven autotiles, playable top-down layouts with collision, stylized parallax and ambient plate motion - palette-exact, with QA and review sheets. Use only when the user…",
-        "steps": [],
-        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/codeart2d/SKILL.md",
-        "sourceHash": "6d00b1e35d29549e1772cb80737fb169f9483de739a7d7900dbf65c37da69ed8",
-        "extractedAt": 1791697535247
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "0x0funky-agent-sprite-forge"
-    },
-    {
-      "id": "0x0funky-agent-sprite-forge-skills-generate2dmap",
-      "name": "generate2dmap",
-      "titleZh": "generate2dmap",
-      "description": "Plan and build 2D game maps and scenes - top-down and side-scrolling levels, tilemaps, prop packs, parallax backgrounds and HD-2D battle or story plates - with collision, navigation and reachability checks, environment motion, a playable HTML preview and export to Tiled, Godot 4 or LDtk. Map art (terrain, tiles, props, plates, parallax layers) is image generation by default, through generate2dmedia route_media.py (the API when a key is configured, else the local Codex or Grok CLI); map data (layout, collision, exits, spawns) is written as data. Use for any map, level, room, scene, background, terrain or prop-kit request. Not for characters, creatures, items or FX (generate2dsprite), character animation (video2dsprite), code-drawn tiles or maps (codeart2d, only on request) or calling an image or video API by itself (generate2dmedia).",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "0x0funky",
-        "url": "https://github.com/0x0funky",
-        "verified": false,
-        "avatar": "https://github.com/0x0funky.png"
-      },
-      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
-      "subPath": "skills/generate2dmap",
-      "stars": 4380,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4380,
-        "forks": 431,
-        "lastCommitDaysAgo": 4,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Plan and build 2D game maps and scenes - top-down and side-scrolling levels, tilemaps, prop packs, parallax backgrounds and HD-2D battle or story plates - with collision, navigation and reachability checks, environment motion, a playable HTML preview and export to Tiled, Godot 4 or LDtk. Map art (terrain, tiles, props, plates, parallax layers) is image generation by default, through…",
-        "steps": [],
-        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/generate2dmap/SKILL.md",
-        "sourceHash": "f5610b1ff12afeac30c05b50100dcdf91facbe7d8255307a9c5115cc4550fe00",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "0x0funky-agent-sprite-forge"
-    },
-    {
-      "id": "0x0funky-agent-sprite-forge-skills-generate2dmedia",
-      "name": "generate2dmedia",
-      "titleZh": "generate2dmedia",
-      "description": "The art-route layer of the Forge skills. route_media.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex or Grok CLI - and prints one JSON line with the route, artifact, sha256 and cost estimate; with no route it answers no-route (codeart2d is then the last resort). Also the capability check (forge_doctor), API key configuration, the spend ledger, resume and Codex image adoption. Use when a Forge skill sends a generation here, for the capability check, or when the user asks about keys, routes or spend. Not for planning, processing or QA of sprites, video frames or maps (generate2dsprite, video2dsprite, generate2dmap) or for code-drawn art (codeart2d).",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "0x0funky",
-        "url": "https://github.com/0x0funky",
-        "verified": false,
-        "avatar": "https://github.com/0x0funky.png"
-      },
-      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
-      "subPath": "skills/generate2dmedia",
-      "stars": 4380,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4380,
-        "forks": 431,
-        "lastCommitDaysAgo": 4,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "The art-route layer of the Forge skills. routemedia.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex or Grok CLI - and prints one JSON line with the route, artifact,…",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "The art-route layer of the Forge skills. routemedia.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex or Grok CLI - and prints one JSON line with the route, artifact,…",
-        "trigger": "The art-route layer of the Forge skills. routemedia.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through the user's own signed-in Codex or Grok CLI - and prints one JSON line with the route, artifact,…",
-        "steps": [],
-        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/generate2dmedia/SKILL.md",
-        "sourceHash": "26f8c9fef202c7bb25ddee1197f164b439aea3d32b815842bcc4ff2a2559ada2",
-        "extractedAt": 1791697535248
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "0x0funky-agent-sprite-forge"
-    },
-    {
-      "id": "0x0funky-agent-sprite-forge-skills-generate2dsprite",
-      "name": "generate2dsprite",
-      "titleZh": "generate2dsprite",
-      "description": "Make game-ready 2D characters, creatures, props, icons and FX as master stills, sprite sheets or animation clips. Plan size, motion and finish; generate the art (image generation is the default, through generate2dmedia route_media.py - the API when a key is configured, else the local Codex or Grok CLI); approve one master still per character; then key, slice, register, scale, palette, QA and export frames for a game engine (Aseprite JSON, Godot SpriteFrames or Sprite3D). HD finish by default, pixel finish on request. Character animation is one image-to-video clip per action from the master (video2dsprite); sheets are for FX, icons and props. Use for sprites, masters, sheets, frame-by-frame animation and packaging frames from any source. Not for maps, tiles or backgrounds (generate2dmap), video clips (video2dsprite), code-drawn art (codeart2d, only on request) or calling an image or video API by itself (generate2dmedia).",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "0x0funky",
-        "url": "https://github.com/0x0funky",
-        "verified": false,
-        "avatar": "https://github.com/0x0funky.png"
-      },
-      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
-      "subPath": "skills/generate2dsprite",
-      "stars": 4380,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4380,
-        "forks": 431,
-        "lastCommitDaysAgo": 4,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Make game-ready 2D characters, creatures, props, icons and FX as master stills, sprite sheets or animation clips. Plan size, motion and finish; generate the art (image generation is the default, through generate2dmedia routemedia.py - the API when a key is configured, else the local Codex or Grok CLI); approve one master still per character; then key, slice, register, scale, palette, QA and…",
-        "steps": [],
-        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/generate2dsprite/SKILL.md",
-        "sourceHash": "6691015ee8e736837919fc19907214400ae481564e79755225d3091b6657367a",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "0x0funky-agent-sprite-forge"
-    },
-    {
-      "id": "0x0funky-agent-sprite-forge-skills-video2dsprite",
-      "name": "video2dsprite",
-      "titleZh": "video2dsprite",
-      "description": "Turn one approved master still into a character's whole animated sprite set - one image-to-video clip per action (idle, walk, run, attack, jump, hurt, cast and so on), all from that still, generated through generate2dmedia route_media.py (the xAI API when a key is configured, else the local Grok CLI) - then gate each take, key it with a soft matte, register it to the master, pick loops or retime actions, finish (HD by default, pixel on request) and package fixed-canvas frames, alpha WebM, packed MP4 for iPhone and a PNG fallback with engine metadata and a JS runtime. Also processes a supplied clip. Use for character and creature animation, fluid motion and any video-to-sprite work. Not for FX, icon or prop sheets (generate2dsprite), maps or plate loops (generate2dmap), code-drawn animation (codeart2d, only on request) or calling a video API by itself (generate2dmedia).",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "0x0funky",
-        "url": "https://github.com/0x0funky",
-        "verified": false,
-        "avatar": "https://github.com/0x0funky.png"
-      },
-      "gitUrl": "https://github.com/0x0funky/agent-sprite-forge",
-      "subPath": "skills/video2dsprite",
-      "stars": 4380,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4380,
-        "forks": 431,
-        "lastCommitDaysAgo": 4,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Turn one approved master still into a character's whole animated sprite set - one image-to-video clip per action (idle, walk, run, attack, jump, hurt, cast and so on), all from that still, generated through generate2dmedia routemedia.py (the xAI API when a key is configured, else the local Grok CLI) - then gate each take, key it with a soft matte, register it to the master, pick loops or retime…",
-        "steps": [],
-        "sourceUrl": "https://github.com/0x0funky/agent-sprite-forge/blob/HEAD/skills/video2dsprite/SKILL.md",
-        "sourceHash": "61ef9c30d429e1902141d9975c3133111afff0849c418d90dacd313db8c8c74d",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "0x0funky-agent-sprite-forge"
-    },
-    {
       "id": "copilotkit-openintelligentui-apps-agent-skills-advanced-visualization",
       "name": "advanced-visualization",
       "titleZh": "advanced-visualization",
@@ -150609,187 +151410,6 @@
       "sourceId": "copilotkit-openintelligentui"
     },
     {
-      "id": "mcncarl-yichen-skills-plugins-yichen-grok-consult-skills-yichen-grok-consult",
-      "name": "yichen-grok-consult",
-      "titleZh": "yichen-grok-consult",
-      "description": "Consult or search with xAI Grok from a GPT-led Codex conversation without switching the main model. Use when the user asks Grok to answer, review, challenge, compare, provide a second opinion, search the web, search X/Twitter, find recent or fixed-date posts, decode timestamps embedded in X status IDs, research current topics, or invoke Grok while staying in the current GPT conversation.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "mcncarl",
-        "url": "https://github.com/mcncarl",
-        "verified": false,
-        "avatar": "https://github.com/mcncarl.png"
-      },
-      "gitUrl": "https://github.com/mcncarl/yichen-skills",
-      "subPath": "plugins/yichen-grok-consult/skills/yichen-grok-consult",
-      "stars": 4369,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4369,
-        "forks": 1874,
-        "lastCommitDaysAgo": 6,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Consult or search with xAI Grok from a GPT-led Codex conversation without switching the main model. Use when the user asks Grok to answer, review, challenge, compare, provide a second opinion, search the web, search X/Twitter, find recent or fixed-date posts, decode timestamps embedded in X status IDs, research current topics, or invoke Grok while staying in the current GPT conversation.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Consult or search with xAI Grok from a GPT-led Codex conversation without switching the main model. Use when the user asks Grok to answer, review, challenge, compare, provide a second opinion, search the web, search X/Twitter, find recent or fixed-date posts, decode timestamps embedded in X status IDs, research current topics, or invoke Grok while staying in the current GPT conversation.",
-        "trigger": "Consult or search with xAI Grok from a GPT-led Codex conversation without switching the main model. Use when the user asks Grok to answer, review, challenge, compare, provide a second opinion, search the web, search X/Twitter, find recent or fixed-date posts, decode timestamps embedded in X status IDs, research current topics, or invoke Grok while staying in the current GPT conversation.",
-        "steps": [
-          "Call a Grok tool when the user explicitly asks for Grok or when a high-impact decision materially benefits from an independent adversarial check.",
-          "All four tools use the official Grok CLI at /.grok/bin/grok (or GROKCONSULTCLI) with account OAuth completed through grok login. X-only authenticated fallbacks additionally require OpenCLI and xreach to have usable…",
-          "For a fixed day, pass date as YYYY-MM-DD and pass an IANA timezone, normally Asia/Shanghai. For a rolling search, omit date and pass hours.",
-          "For a broad request such as 20 AI/technology posts, call searchxwithgrok several times with disjoint buckets such as major labs/models, agents/coding tools, chips/robotics, security, and product/industry news. Reuse the…",
-          "Read first. On the official CLI route, require .verified: true and xsearchcompletedcallcount >= 1. On FxTwitter/OpenCLI/xreach routes, require .readonly: true and remember that no second-model opinion was produced.",
-          "Then read . Use only its matched array for the requested window. Treat createdatutc and createdatlocal as deterministic timestamps encoded in status IDs, not independent proof that X issued or currently serves those IDs."
-        ],
-        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/plugins/yichen-grok-consult/skills/yichen-grok-consult/SKILL.md",
-        "sourceHash": "b57e29e1df0123fa92ccf4acaae797f0f7d6baccfdfc48bf51ca11897609dd91",
-        "extractedAt": 1791697536390
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "mcncarl-yichen-skills"
-    },
-    {
-      "id": "mcncarl-yichen-skills-yichen-agent-memory",
-      "name": "yichen-agent-memory",
-      "titleZh": "yichen-agent-memory",
-      "description": "安装、升级、检索或维护 Agent Memory Vault 共享记忆系统；用于明确的记忆系统任务。普通业务的历史回忆按 Vault 入口读取，不启动安装或维护流程。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "mcncarl",
-        "url": "https://github.com/mcncarl",
-        "verified": false,
-        "avatar": "https://github.com/mcncarl.png"
-      },
-      "gitUrl": "https://github.com/mcncarl/yichen-skills",
-      "subPath": "yichen-agent-memory",
-      "stars": 4369,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4369,
-        "forks": 1874,
-        "lastCommitDaysAgo": 6,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "安装、升级、检索或维护 Agent Memory Vault 共享记忆系统；用于明确的记忆系统任务。普通业务的历史回忆按 Vault 入口读取，不启动安装或维护流程。",
-        "steps": [],
-        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-agent-memory/SKILL.md",
-        "sourceHash": "cd5644b3894987b2d42b81597693687104b551825d4ffbf01395553f3f8dcb13",
-        "extractedAt": 1791697536391
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "mcncarl-yichen-skills"
-    },
-    {
-      "id": "mcncarl-yichen-skills-yichen-asr",
-      "name": "yichen-asr",
-      "titleZh": "yichen-asr",
-      "description": "逸尘自用的统一音视频转写入口，在 StepFun Step ASR 与火山引擎豆包 ASR 之间按输出需求、安全边界和可用状态路由。用于本地音频或视频的纯文本转写、时间戳、SRT 字幕、口播粗剪，以及转写前体检；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription and the correct ASR backend is unclear, or when the user explicitly invokes $yichen-asr.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "mcncarl",
-        "url": "https://github.com/mcncarl",
-        "verified": false,
-        "avatar": "https://github.com/mcncarl.png"
-      },
-      "gitUrl": "https://github.com/mcncarl/yichen-skills",
-      "subPath": "yichen-asr",
-      "stars": 4369,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4369,
-        "forks": 1874,
-        "lastCommitDaysAgo": 6,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "逸尘自用的统一音视频转写入口，在 StepFun Step ASR 与火山引擎豆包 ASR 之间按输出需求、安全边界和可用状态路由。用于本地音频或视频的纯文本转写、时间戳、SRT 字幕、口播粗剪，以及转写前体检；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription and the correct ASR backend is unclear, or when the user explicitly invokes $yichen-asr.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "逸尘自用的唯一音视频转写入口，统一管理 StepFun Step ASR、火山引擎豆包 ASR 与本地 Whisper 三个后端：纯文本转写按参数、已保存的引擎偏好、默认 StepFun 的顺序选择引擎并处理首次选择提示；时间戳、SRT 字幕与口播粗剪转写在 Step 国内站与豆包之间按输出需求、安全边界和可用状态路由；另含转写前体检。适用于本地音频或视频，包括小宇宙、B 站等已下载的音视频、会议录音和长音频重新识别。用户说用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription,…",
-        "trigger": "逸尘自用的唯一音视频转写入口，统一管理 StepFun Step ASR、火山引擎豆包 ASR 与本地 Whisper 三个后端：纯文本转写按参数、已保存的引擎偏好、默认 StepFun 的顺序选择引擎并处理首次选择提示；时间戳、SRT 字幕与口播粗剪转写在 Step 国内站与豆包之间按输出需求、安全边界和可用状态路由；另含转写前体检。适用于本地音频或视频，包括小宇宙、B 站等已下载的音视频、会议录音和长音频重新识别。用户说用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs transcription,…",
-        "steps": [],
-        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-asr/SKILL.md",
-        "sourceHash": "90e2932b42809929ab5ec4c9189b2611b74a6bdb79489594938d344f6d7f1474",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "mcncarl-yichen-skills"
-    },
-    {
-      "id": "mcncarl-yichen-skills-yichen-bookmarks-export",
-      "name": "yichen-bookmarks-export",
-      "titleZh": "yichen-bookmarks-export",
-      "description": "在用户当轮明确授权后，只读导出其小红书收藏、抖音收藏或 X/Twitter 书签为本地链接文件；本 Skill 直接完成收藏页滚动、链接提取、去重、数量核验、Field Theory GraphQL-only 导出和抽样验证。用于“导出/备份/同步我的收藏或书签链接”等私人数据导出任务；不得用于公开搜索、收藏内容分析、媒体下载、正文归档、推荐发现或未获当轮授权的私人读取。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "mcncarl",
-        "url": "https://github.com/mcncarl",
-        "verified": false,
-        "avatar": "https://github.com/mcncarl.png"
-      },
-      "gitUrl": "https://github.com/mcncarl/yichen-skills",
-      "subPath": "yichen-bookmarks-export",
-      "stars": 4369,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4369,
-        "forks": 1874,
-        "lastCommitDaysAgo": 6,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "在用户当轮明确授权后，只读导出其小红书收藏、抖音收藏或 X/Twitter 书签为本地链接文件；本 Skill 直接完成收藏页滚动、链接提取、去重、数量核验、Field Theory GraphQL-only 导出和抽样验证。用于“导出/备份/同步我的收藏或书签链接”等私人数据导出任务；不得用于公开搜索、收藏内容分析、媒体下载、正文归档、推荐发现或未获当轮授权的私人读取。",
-        "steps": [],
-        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-bookmarks-export/SKILL.md",
-        "sourceHash": "fb07b2ab605eafc0a3667177420e5e13794dc6ba989bf2d23d9ba33c625df818",
-        "extractedAt": 1791697536391
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "mcncarl-yichen-skills"
-    },
-    {
       "id": "mcncarl-yichen-skills-yichen-chatgpt-web-research",
       "name": "yichen-chatgpt-web-research",
       "titleZh": "yichen-chatgpt-web-research",
@@ -150878,49 +151498,6 @@
         "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-codex-chatgpt/SKILL.md",
         "sourceHash": "74de9c4582146eba16175f9897a06ac16011b265a881ca29a879e53767bafdcf",
         "extractedAt": 1791697536393
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "mcncarl-yichen-skills"
-    },
-    {
-      "id": "mcncarl-yichen-skills-yichen-content-archive",
-      "name": "yichen-content-archive",
-      "titleZh": "yichen-content-archive",
-      "description": "按用户当轮要求读取、下载或归档已知网页/社交媒体链接、URL 清单、已确认候选或明确的有限容器。支持显式有界站点归档；不用于关键词发现、推荐扩展或私人收藏导出。",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "mcncarl",
-        "url": "https://github.com/mcncarl",
-        "verified": false,
-        "avatar": "https://github.com/mcncarl.png"
-      },
-      "gitUrl": "https://github.com/mcncarl/yichen-skills",
-      "subPath": "yichen-content-archive",
-      "stars": 4369,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4369,
-        "forks": 1874,
-        "lastCommitDaysAgo": 6,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "按用户当轮要求读取、下载或归档已知网页/社交媒体链接、URL 清单、已确认候选或明确的有限容器。支持显式有界站点归档；不用于关键词发现、推荐扩展或私人收藏导出。",
-        "steps": [],
-        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-content-archive/SKILL.md",
-        "sourceHash": "ae43df1688bdfae6adda52584026c503534ea8d8dc2211f7555557f0e26392b8",
-        "extractedAt": 1794294985988
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -151152,50 +151729,6 @@
       "sourceId": "mcncarl-yichen-skills"
     },
     {
-      "id": "mcncarl-yichen-skills-yichen-wechat-local-vault",
-      "name": "yichen-wechat-local-vault",
-      "titleZh": "yichen-wechat-local-vault",
-      "description": "微信本地数字资产库：Mac 4.x 全量/增量解析，以及实验性的 Windows 已解密离线快照查询。Windows 快照必须走 snapshot 子命令，不触发 Mac 增量刷新。Mac 模式用于本机微信聊天记录、联系人、群聊、朋友圈、收藏夹、语音/附件索引的密钥提取、全量解密、增量刷新、指定联系人/群聊导出、关系复盘、客户跟进和内容沉淀。触发词：微信解析、微信全量、微信增量、聊天记录、导出聊天、朋友圈解析、收藏夹解析、客户跟进、yichen-wechat-local-vault。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "mcncarl",
-        "url": "https://github.com/mcncarl",
-        "verified": false,
-        "avatar": "https://github.com/mcncarl.png"
-      },
-      "gitUrl": "https://github.com/mcncarl/yichen-skills",
-      "subPath": "yichen-wechat-local-vault",
-      "stars": 4369,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4369,
-        "forks": 1874,
-        "lastCommitDaysAgo": 6,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "微信本地数字资产库：Mac 4.x 全量/增量解析，以及实验性的 Windows 已解密离线快照查询。Windows 快照必须走 snapshot 子命令，不触发 Mac 增量刷新。Mac 模式用于本机微信聊天记录、联系人、群聊、朋友圈、收藏夹、语音/附件索引的密钥提取、全量解密、增量刷新、指定联系人/群聊导出、关系复盘、客户跟进和内容沉淀。触发词：微信解析、微信全量、微信增量、聊天记录、导出聊天、朋友圈解析、收藏夹解析、客户跟进、yichen-wechat-local-vault。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "微信本地数字资产库：支持 macOS 与已实测 Windows 环境的本地全量解析，包括全库采集、认证解密、聊天记录读取/搜索/导出，以及朋友圈和收藏正文解析。Mac 另支持增量刷新和漏看/待回复检查，默认微信1，微信2须明确指定。Windows 本机采集走 windows，离线聊天查询走 snapshot，朋友圈/收藏复用包内纯函数工作流；不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 版本及功能边界见本机采集参考。",
-        "trigger": "微信本地数字资产库：支持 macOS 与已实测 Windows 环境的本地全量解析，包括全库采集、认证解密、聊天记录读取/搜索/导出，以及朋友圈和收藏正文解析。Mac 另支持增量刷新和漏看/待回复检查，默认微信1，微信2须明确指定。Windows 本机采集走 windows，离线聊天查询走 snapshot，朋友圈/收藏复用包内纯函数工作流；不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 版本及功能边界见本机采集参考。",
-        "steps": [],
-        "sourceUrl": "https://github.com/mcncarl/yichen-skills/blob/HEAD/yichen-wechat-local-vault/SKILL.md",
-        "sourceHash": "65dedbd0053cfd2c49382542a7f21f20103fef93d2baa39ddee912d18f056940",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "mcncarl-yichen-skills"
-    },
-    {
       "id": "mcncarl-yichen-skills-yichen-wechat-mp-batch-exporter",
       "name": "yichen-wechat-mp-batch-exporter",
       "titleZh": "yichen-wechat-mp-batch-exporter",
@@ -151287,27 +151820,27 @@
       "sourceId": "mcncarl-yichen-skills"
     },
     {
-      "id": "eternityspring-shuohao-skills-skills-character-refs",
-      "name": "character-refs",
-      "titleZh": "character-refs",
-      "description": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）：\n一段话描述角色，拆成分层字段、补全后确认，\n先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点，\n按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。\n支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。\n产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。\n只要提示词、不出图的话使用 novel-characters。\nUse when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。\n",
+      "id": "composio-community-open-claude-cowork--claude-skills-brand-guidelines",
+      "name": "brand-guidelines",
+      "titleZh": "brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
       "stage": "design",
       "category": "Community",
       "author": {
-        "name": "eternityspring",
-        "url": "https://github.com/eternityspring",
+        "name": "composio-community",
+        "url": "https://github.com/composio-community",
         "verified": false,
-        "avatar": "https://github.com/eternityspring.png"
+        "avatar": "https://github.com/composio-community.png"
       },
-      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
-      "subPath": "skills/character-refs",
-      "stars": 4364,
-      "halowakeScore": 100,
-      "badge": "trending",
+      "gitUrl": "https://github.com/composio-community/open-claude-cowork",
+      "subPath": ".claude/skills/brand-guidelines",
+      "stars": 4330,
+      "halowakeScore": 87,
+      "badge": "security",
       "metrics": {
-        "githubStars": 4364,
-        "forks": 595,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 4330,
+        "forks": 702,
+        "lastCommitDaysAgo": 235,
         "issueCloseRate": 95,
         "securityAuditPassed": true
       },
@@ -151316,49 +151849,41 @@
         "skill"
       ],
       "recommendedWith": [],
-      "howToUse": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）： 一段话描述角色，拆成分层字段、补全后确认， 先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点， 按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。 支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。 产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。 只要提示词、不出图的话使用 novel-characters。 Use when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。",
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）： 一段话描述角色，拆成分层字段、补全后确认， 先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点， 按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。 支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。 产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。 只要提示词、不出图的话使用 novel-characters。 Use when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。",
-        "trigger": "给任何故事里的角色真出参考图（小说改编、自己原创的故事、单独设计一个角色都行，不需要小说原文）： 一段话描述角色，拆成分层字段、补全后确认， 先出一张正面全身锚点，其余视图（大头照、90° 侧面、背面、细节、45° 大头照）都只参考这张锚点， 按需分档出图。每张图带标识、可单独重出，重出后自动标出哪些图过期。 支持 Qwen Image（ComfyUI）、codex 内置出图、OpenAI Images API（GPT Image 2）和自定义命令，主图与派生图可以使用不同模型。 产出 asset.json + 一组 PNG + 双击就能开的报告。零依赖。 只要提示词、不出图的话使用 novel-characters。 Use when asked to 出角色图、做角色参考图、给我的角色出图、定妆照、真出三视图、character reference images。",
-        "steps": [
-          "主图（锚点）使用哪个模型：",
-          "qwen —— Qwen Image 2.1，走自己的 ComfyUI 服务器。快（每张 25–45 秒）、尺寸精确、不吃订阅额度。 需要 COMFYURL（可选 COMFYUSER / COMFYPASS），放环境变量或一个 .env 文件",
-          "codex —— codex 内置出图（GPT）。不要 API key，但吃 ChatGPT 订阅额度（Plus 约 25 张会触顶，几小时后恢复），每张 80–160 秒",
-          "openai —— OpenAI Images API，默认 gpt-image-2。按量计费，要 OPENAIAPIKEY；也能指到兼容接口（--openai-base-url）",
-          "custom: —— 用户自己的出图命令，见 references/models.md",
-          "派生图使用哪个模型：默认与主图相同。可以分开（比如锚点 GPT、派生 Qwen）"
-        ],
-        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/character-refs/SKILL.md",
-        "sourceHash": "16f39d589dbf727b90ef5d218447e1de5469bbd892e0b1a025340c5e050bc448",
-        "extractedAt": 1794294985988
+        "summary": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+        "steps": [],
+        "sourceUrl": "https://github.com/composio-community/open-claude-cowork/blob/HEAD/.claude/skills/brand-guidelines/SKILL.md",
+        "sourceHash": "0ef5365ce4ee2233acfb6c6fc0c3227a6944a44f8889400f5e1300611bcfb940",
+        "extractedAt": 1798206254336
       },
       "compatibleAgents": [],
       "isBundle": false,
-      "sourceId": "eternityspring-shuohao-skills"
+      "sourceId": "composio-community-open-claude-cowork"
     },
     {
-      "id": "eternityspring-shuohao-skills-skills-novel-art",
-      "name": "novel-art",
-      "titleZh": "novel-art",
-      "description": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、\n空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。\n产出 art.json + Markdown + 单页评审报告（含导出 JSON）。\n为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案；\n10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。\n有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。\n零依赖、零 API key、不出图——交付的是提示词，出图在下游。\nUse when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。\n",
+      "id": "composio-community-open-claude-cowork--claude-skills-remotion-best-practices",
+      "name": "Remotion Best Practices",
+      "titleZh": "Remotion Best Practices",
+      "description": "Use this skill when the user asks about creating videos with React, Remotion framework, programmatic video generation, video animations, or needs help with Remotion projects",
       "stage": "coding",
       "category": "Community",
       "author": {
-        "name": "eternityspring",
-        "url": "https://github.com/eternityspring",
+        "name": "composio-community",
+        "url": "https://github.com/composio-community",
         "verified": false,
-        "avatar": "https://github.com/eternityspring.png"
+        "avatar": "https://github.com/composio-community.png"
       },
-      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
-      "subPath": "skills/novel-art",
-      "stars": 4364,
-      "halowakeScore": 100,
-      "badge": "trending",
+      "gitUrl": "https://github.com/composio-community/open-claude-cowork",
+      "subPath": ".claude/skills/remotion-best-practices",
+      "stars": 4330,
+      "halowakeScore": 87,
+      "badge": "security",
       "metrics": {
-        "githubStars": 4364,
-        "forks": 595,
-        "lastCommitDaysAgo": 2,
+        "githubStars": 4330,
+        "forks": 702,
+        "lastCommitDaysAgo": 235,
         "issueCloseRate": 95,
         "securityAuditPassed": true
       },
@@ -151367,224 +151892,19 @@
         "skill"
       ],
       "recommendedWith": [],
-      "howToUse": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、 空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。 产出 art.json + Markdown + 单页评审报告（含导出 JSON）。 为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案； 10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。 有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。 零依赖、零 API key、不出图——交付的是提示词，出图在下游。 Use when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。",
+      "howToUse": "User asks about creating videos with code；User mentions Remotion or programmatic video generation",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、 空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。 产出 art.json + Markdown + 单页评审报告（含导出 JSON）。 为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案； 10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。 有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。 零依赖、零 API key、不出图——交付的是提示词，出图在下游。 Use when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。",
-        "trigger": "给 AI 短剧出美术设定集（场景 + 叙事道具）：场景的设计意图、一致性锚点、光照时段变体、 空景提示词；道具的戏剧功能、状态变体、尺度参照、白底无手提示词。 产出 art.json + Markdown + 单页评审报告（含导出 JSON）。 为 AI 生成而设计，不是实拍——环境和道具都是生成资产，交付的是让它们跨集长一样的一致性方案； 10 道质量门全部由脚本确定性检查（锚点 3–5、无人无手、白底可抠、尺度短语、提示词英文……）。 有 novel-outline 的 outline.json 就用 seed 预填场景清单与出现集。 零依赖、零 API key、不出图——交付的是提示词，出图在下游。 Use when asked to 场景设定、出场景、环境设定集、场景一致性、scene bibles for AI short drama。",
-        "steps": [
-          "outline.json（novel-outline 的产出）——最优，场景清单、出现集、承载爽点、复用方案都是现成的",
-          "小说原文——自己归纳场景清单（主舞台优先，参考 novel-outline 的主场景上限思路：别贪多）",
-          "{baseDir}/references/scene-pass.md 和 {baseDir}/references/schema.md（读它们，照着做）",
-          "该场景的骨架 + 原文/大纲里关于这个空间的全部信息",
-          "同批其他场景的名字（空间气质要区分开，别都写成同一种破旧）"
-        ],
-        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-art/SKILL.md",
-        "sourceHash": "688116bcb868ad68f0bfbe5d029f1d65b2f1ce2918b98734f653cea0216a1377",
-        "extractedAt": 1791697537268
+        "summary": "Use this skill when the user asks about creating videos with React, Remotion framework, programmatic video generation, video animations, or needs help with Remotion projects",
+        "trigger": "User asks about creating videos with code；User mentions Remotion or programmatic video generation",
+        "steps": [],
+        "sourceUrl": "https://github.com/composio-community/open-claude-cowork/blob/HEAD/.claude/skills/remotion-best-practices/SKILL.md",
+        "sourceHash": "8a6b33e5d974f8f7f98ee0f87e3d5be7e94856467de51e846eedef00119f562d",
+        "extractedAt": 1798206254337
       },
       "compatibleAgents": [],
       "isBundle": false,
-      "sourceId": "eternityspring-shuohao-skills"
-    },
-    {
-      "id": "eternityspring-shuohao-skills-skills-novel-characters",
-      "name": "novel-characters",
-      "titleZh": "novel-characters",
-      "description": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词，\n其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条），\n产出 JSON + Markdown + 可交互的 report.html。\n报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。\nUse when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "eternityspring",
-        "url": "https://github.com/eternityspring",
-        "verified": false,
-        "avatar": "https://github.com/eternityspring.png"
-      },
-      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
-      "subPath": "skills/novel-characters",
-      "stars": 4364,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4364,
-        "forks": 595,
-        "lastCommitDaysAgo": 2,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词， 其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条）， 产出 JSON + Markdown + 可交互的 report.html。 报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。 Use when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词， 其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条）， 产出 JSON + Markdown + 可交互的 report.html。 报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。 Use when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。",
-        "trigger": "从小说或短故事里拆出角色表、人物画像、形象提示词、音色提示词， 其中形象提示词含一张角色设定图的完整版面指令（左半身像 + 右全身三视图 + 细节条）， 产出 JSON + Markdown + 可交互的 report.html。 报告语言可指定（--lang），默认中文，任意语言都支持；零依赖、零 API key、不出图。 Use when asked to 拆小说角色、分析人物、生成角色卡、character sheets from a novel。",
-        "steps": [
-          "zh / en / ja —— 内置，不用管",
-          "其他任何语言 —— 你要现场翻一份。跑",
-          "大纲定的分档不要推翻。谁重要是改编阶段拍板的事，这一层只负责把定下来的人做深。真觉得分档不对，回去改大纲，别在这里悄悄改一个不一样的",
-          "主角组内部可以细分。outline 的 lead 是「男女主 + 主反派」一整组，对应 protagonist 与 major 两档，seed 一律给 protagonist；照 seedNote 里的定位把主角之外的改成 major，这不算推翻分档",
-          "N == 1：跳过 Step 3，直接在当前会话读原文做第一趟，结果自己写成 /roster-00.json",
-          "N > 1：进 Step 3"
-        ],
-        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-characters/SKILL.md",
-        "sourceHash": "cda2bc652a24548a68f4ae632f47380b7d275134769a9495feb7891b0ed5ab44",
-        "extractedAt": 1791697537269
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "eternityspring-shuohao-skills"
-    },
-    {
-      "id": "eternityspring-shuohao-skills-skills-novel-outline",
-      "name": "novel-outline",
-      "titleZh": "novel-outline",
-      "description": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单，\n产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。\n14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉；\n支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。\n零依赖、零 API key，用当前会话额度。\nUse when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "eternityspring",
-        "url": "https://github.com/eternityspring",
-        "verified": false,
-        "avatar": "https://github.com/eternityspring.png"
-      },
-      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
-      "subPath": "skills/novel-outline",
-      "stars": 4364,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4364,
-        "forks": 595,
-        "lastCommitDaysAgo": 2,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单， 产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。 14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉； 支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。 零依赖、零 API key，用当前会话额度。 Use when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单， 产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。 14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉； 支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。 零依赖、零 API key，用当前会话额度。 Use when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。",
-        "trigger": "把一本小说改编成短剧大纲五件套：改编说明、人物表、爽点表、分集梗概、资产清单， 产出 outline.json + Markdown + 单页评审报告（KPI 带、关键决策、爽点时间轴、调度矩阵、场景概览、质量门）。 14 道质量门全部由脚本确定性检查（角色分档上限、主场景上限随集数动态、爽点间隔≤3集、每集钩子悬念必填……），不靠模型自觉； 支持体检模式：贴一份现成大纲进来，只跑质量门给诊断。 零依赖、零 API key，用当前会话额度。 Use when asked to 改编大纲、短剧大纲、拆大纲、小说转短剧、adaptation outline。",
-        "steps": [
-          "全文分卷摘要（Step 2）",
-          "当前会话已经通读过原文——不用再压缩一遍，也不用事后补档"
-        ],
-        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-outline/SKILL.md",
-        "sourceHash": "055e2fb2ad76462635cc82fe78a68ab65f613e68cd8b88a9570c9880ff522427",
-        "extractedAt": 1791697537270
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "eternityspring-shuohao-skills"
-    },
-    {
-      "id": "eternityspring-shuohao-skills-skills-novel-script",
-      "name": "novel-script",
-      "titleZh": "novel-script",
-      "description": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替），\n台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告\n（时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。\n剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。\n10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、\n钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、\n角色/场景/光照/道具对账上游……）。\n有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。\n零依赖、零 API key，用当前会话额度。\nUse when asked to 写剧本、出剧本、台词、场次、写戏、screenwriting for AI short drama。\n",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "eternityspring",
-        "url": "https://github.com/eternityspring",
-        "verified": false,
-        "avatar": "https://github.com/eternityspring.png"
-      },
-      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
-      "subPath": "skills/novel-script",
-      "stars": 4364,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4364,
-        "forks": 595,
-        "lastCommitDaysAgo": 2,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替）， 台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告 （时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。 剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。 10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、 钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、 角色/场景/光照/道具对账上游……）。 有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。 零依赖、零 API…",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替）， 台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告 （时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。 剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。 10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、 钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、 角色/场景/光照/道具对账上游……）。 有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。 零依赖、零 API…",
-        "trigger": "给 AI 短剧写剧本：把 novel-outline 的分集梗概落成结构化的场次 + 节拍流（动作节拍与台词行交替）， 台词逐句带说话人与语气，时长逐集按语速确定性折算。产出 script.json + Markdown + 单页评审报告 （时长仪表 / 分集剧本 / 场次总表 / 按角色聚合的台词本，含导出 JSON）。 剧本管戏，分镜管拍——本 skill 不分镜头、无镜号、不写生成提示词，那些是下一层分镜 skill 的活。 10 道质量门全部由脚本确定性检查（每集时长 ±15%、单句 ≤35 字、说话人合法、钩子悬念落纸、 钩子具象前 3 拍内兑现（hookBeat 认领冷开场）、每场至少一个动作节拍、爽点认领、 角色/场景/光照/道具对账上游……）。 有 outline.json 就用 seed 预填每集骨架；给 --art 连光照状态一起对账。 零依赖、零 API…",
-        "steps": [
-          "outline：角色引用对账 + 爽点认领检查 + 报告里 C01 显示成人名",
-          "art：场景/光照状态/道具对账 + 报告里 S01 显示成场景名",
-          "{baseDir}/references/script-pass.md 和 {baseDir}/references/schema.md（读它们，照着做）",
-          "该集的 seed 骨架 + 大纲里这一集的梗概/爽点/人群方案",
-          "该集用到的场景卡（art.json 里的锚点、光照状态）与角色信息（性情、说话方式——有 cast.json 更好）",
-          "前一集的结尾悬念（这一集的开场要接得上）"
-        ],
-        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-script/SKILL.md",
-        "sourceHash": "689e28a0824dafad65eec3b0948fd9ffa12e369d74a2e07eeeb946ada711da58",
-        "extractedAt": 1791697537271
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "eternityspring-shuohao-skills"
-    },
-    {
-      "id": "eternityspring-shuohao-skills-skills-novel-storyboard",
-      "name": "novel-storyboard",
-      "titleZh": "novel-storyboard",
-      "description": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍）\n→ 分镜图（每切一张关键帧：主分镜图钉 0.00 秒，子分镜图钉各自切点）。\n每段自带一条 MiniMax H3 视频提示词（官方口径默认英文、逐镜换行，promptLang 可切中文）：对齐指令和\n[Shot k] 切点时刻由分镜结构推导、逐字对账，台词逐字进 <d> 块（写法规范已内化为\nreferences/h3-prompt.md，不依赖外部 skill）。\n产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 /\n配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。\n18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe 可选：挂上 shot-recipes 卡库才查，不挂就明说跳过）；\nexport 一键导出 H3 投产包（每段提示词 + 按 Picture 序的分镜图清单）。零依赖、零 API key，用当前会话额度。\nUse when asked to 分镜、出分镜、镜头表、切镜、storyboard for AI short drama。\n",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "eternityspring",
-        "url": "https://github.com/eternityspring",
-        "verified": false,
-        "avatar": "https://github.com/eternityspring.png"
-      },
-      "gitUrl": "https://github.com/eternityspring/shuohao-skills",
-      "subPath": "skills/novel-storyboard",
-      "stars": 4364,
-      "halowakeScore": 100,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4364,
-        "forks": 595,
-        "lastCommitDaysAgo": 2,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍） → 分镜图（每切一张关键帧：主分镜图钉 0.00 秒，子分镜图钉各自切点）。 每段自带一条 MiniMax H3 视频提示词（官方口径默认英文、逐镜换行，promptLang 可切中文）：对齐指令和 [Shot k] 切点时刻由分镜结构推导、逐字对账，台词逐字进 块（写法规范已内化为 references/h3-prompt.md，不依赖外部 skill）。 产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 / 配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。 18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe 可选：挂上…",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍） → 分镜图（每切一张关键帧：主分镜图钉 0.00 秒，子分镜图钉各自切点）。 每段自带一条 MiniMax H3 视频提示词（官方口径默认英文、逐镜换行，promptLang 可切中文）：对齐指令和 [Shot k] 切点时刻由分镜结构推导、逐字对账，台词逐字进 块（写法规范已内化为 references/h3-prompt.md，不依赖外部 skill）。 产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 / 配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。 18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe 可选：挂上…",
-        "trigger": "给 AI 短剧出分镜：三层结构——段（一次视频生成，≤15 秒）→ 分镜（段内 2–5 秒的剪切，认领剧本节拍） → 分镜图（每切一张关键帧：主分镜图钉 0.00 秒，子分镜图钉各自切点）。 每段自带一条 MiniMax H3 视频提示词（官方口径默认英文、逐镜换行，promptLang 可切中文）：对齐指令和 [Shot k] 切点时刻由分镜结构推导、逐字对账，台词逐字进 块（写法规范已内化为 references/h3-prompt.md，不依赖外部 skill）。 产出 storyboard.json + Markdown + 单页评审报告（分镜节奏带 / 分集分镜表 / 生成批次单 / 配音对齐单，含导出 JSON）。不出图——交付的是每格的画面提示词和它该挂哪些参考图。 18 道质量门全部由脚本确定性检查（第 18 道 shot-recipe 可选：挂上…",
-        "steps": [
-          "outline / --cast：提示词禁人名检查 + 报告里 C01 显示成人名",
-          "art：报告里 S01 显示成场景名 + 批次单嵌场景设定图",
-          "shots ：可选挂载 shot-recipes 的镜头配方卡库（指向 shot-recipes/references/cards，只接受目录不接受导出的 JSON），开第 18 道 shot-recipe 门。没装 shot-recipes 就别给——本 skill 自包含，不依赖它",
-          "{baseDir}/references/storyboard-pass.md 和 {baseDir}/references/schema.md（读它们，照着做）",
-          "该集的 seedScenes 底稿 + 场景卡（art.json 的锚点与光照提示词）+ 角色卡（cast.json 的形象要点）"
-        ],
-        "sourceUrl": "https://github.com/eternityspring/shuohao-skills/blob/HEAD/skills/novel-storyboard/SKILL.md",
-        "sourceHash": "2af3bb17fa9719976fe9f2486ba09f26bdc4397aa45f13a18884408e2a7fe857",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "eternityspring-shuohao-skills"
+      "sourceId": "composio-community-open-claude-cowork"
     },
     {
       "id": "liustack-modlens-skills-modlens",
@@ -152422,93 +152742,6 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "onehumanbeing-esp32-iphone-agent"
-    },
-    {
-      "id": "composio-community-open-claude-cowork--claude-skills-brand-guidelines",
-      "name": "brand-guidelines",
-      "titleZh": "brand-guidelines",
-      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "composio-community",
-        "url": "https://github.com/composio-community",
-        "verified": false,
-        "avatar": "https://github.com/composio-community.png"
-      },
-      "gitUrl": "https://github.com/composio-community/open-claude-cowork",
-      "subPath": ".claude/skills/brand-guidelines",
-      "stars": 4289,
-      "halowakeScore": 91,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 4289,
-        "forks": 703,
-        "lastCommitDaysAgo": 160,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-        "steps": [],
-        "sourceUrl": "https://github.com/composio-community/open-claude-cowork/blob/HEAD/.claude/skills/brand-guidelines/SKILL.md",
-        "sourceHash": "0ef5365ce4ee2233acfb6c6fc0c3227a6944a44f8889400f5e1300611bcfb940",
-        "extractedAt": 1791697538255
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "composio-community-open-claude-cowork"
-    },
-    {
-      "id": "composio-community-open-claude-cowork--claude-skills-remotion-best-practices",
-      "name": "Remotion Best Practices",
-      "titleZh": "Remotion Best Practices",
-      "description": "Use this skill when the user asks about creating videos with React, Remotion framework, programmatic video generation, video animations, or needs help with Remotion projects",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "composio-community",
-        "url": "https://github.com/composio-community",
-        "verified": false,
-        "avatar": "https://github.com/composio-community.png"
-      },
-      "gitUrl": "https://github.com/composio-community/open-claude-cowork",
-      "subPath": ".claude/skills/remotion-best-practices",
-      "stars": 4289,
-      "halowakeScore": 91,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 4289,
-        "forks": 703,
-        "lastCommitDaysAgo": 160,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "User asks about creating videos with code；User mentions Remotion or programmatic video generation",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use this skill when the user asks about creating videos with React, Remotion framework, programmatic video generation, video animations, or needs help with Remotion projects",
-        "trigger": "User asks about creating videos with code；User mentions Remotion or programmatic video generation",
-        "steps": [],
-        "sourceUrl": "https://github.com/composio-community/open-claude-cowork/blob/HEAD/.claude/skills/remotion-best-practices/SKILL.md",
-        "sourceHash": "8a6b33e5d974f8f7f98ee0f87e3d5be7e94856467de51e846eedef00119f562d",
-        "extractedAt": 1791697538255
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "composio-community-open-claude-cowork"
     },
     {
       "id": "jimliu-baoyu-design--claude-skills-release-skills",
@@ -267529,8 +267762,8 @@
           "More generally: if a mode exists specifically to be cheap, ask which step it bought that discount by skipping, and whether your bug lives there."
         ],
         "sourceUrl": "https://github.com/kajisho5/ffmpeg-skill/blob/HEAD/.claude/skills/verifying-external-behavior/SKILL.md",
-        "sourceHash": "212ee8a1246a05ef580820ff7d759f83c81ec235b6a2f73a7d6c08e007b12671",
-        "extractedAt": 1791466098779
+        "sourceHash": "afa527d2511f3325c6191bf50517950dda5fb7fc00fbe63dce1b15ac01a61f9f",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -267575,11 +267808,11 @@
           "Prefer lossless: no re-encode when a cut, remux or audio-only change suffices.",
           "Plan with --dry-run --json, then run. Trust --json numbers, not the summary line.",
           "Chain: colour → cut → join → silence → fit → caption/overlay → sync → audio → loudness → export. A delivery request is one render.py --template; three or more steps: a render.py project.",
-          "Check with check.py OUTPUT --platform X --expect-identity S:M (the writer's outputidentity): fix format rows; fix duration, aspect, fps or loudness only when the request implies it. Mention WARNs."
+          "Check with check.py OUTPUT --platform X --expect-identity S:M (the writer's outputidentity): fix format rows; fix duration, aspect, fps or loudness only when the request implies it. Mention WARNs. A basis: guidance WARN…"
         ],
         "sourceUrl": "https://github.com/kajisho5/ffmpeg-skill/blob/HEAD/SKILL.md",
-        "sourceHash": "b9176063511cd085a3036aeb240bd293b484489e5c9d45fff25c8e4c6cdfe3ea",
-        "extractedAt": 1794088174811
+        "sourceHash": "695dcc491870da5c32f27b64736fed7c32385038ca1162ee0216775d51c4cd5a",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -294475,8 +294708,8 @@
           "剧本：跳跃、否定式对白、尽早结束说明、空转扇动；台词来自内心对话与真实取材；保留暧昧。"
         ],
         "sourceUrl": "https://github.com/jtydhr88/screenwriting-skills/blob/HEAD/plugins/screenwriting/skills/sw-japanese-screenwriting/SKILL.md",
-        "sourceHash": "65693df8fa257cd4236deab43fda9b74c8b7e6ffa98d67a06c1faf0f3b678a55",
-        "extractedAt": 1791439367455
+        "sourceHash": "b1338353560e5ef568b49c7601cbac205e20afdc520dc77738fff6d2ac1e6584",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -319246,14 +319479,15 @@
       "howToUse": "stepaudio-3-tts rejects voicelabel (the step-tts-2 way) — verified on v3 2026-09-16: HTTP 400 voicelabel is not supported for this model. Emotion/prosody goes through instruction (natural-language description, ≤500…",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Generates Chinese/Japanese speech with StepFun's Contextual TTS — default stepaudio-2.5-tts, stepaudio-3-tts for whisper/inline-() prosody. Replaces step-tts-2's voicelabel with natural-language instruction. Use for emotional/prosody-controlled synthesis, batch voice lines, migrating from step-tts-2, or cloned voices (2.5/step-tts-2, not v3). Triggers on 阶跃 TTS, 语音合成, 配音. Not for transcription…",
+        "summary": "Generates speech with StepFun contextual TTS, including Chinese/Japanese speech, emotional delivery, inline natural-language directions, cloned voices and batch voice lines. Supports native HTTP, SSE, WebSocket and voice/file lifecycle requests, plus migration from step-tts-2. Use for 阶跃 TTS, 语音合成 or 配音. Not for transcription (use stepfun-asr).",
         "steps": [
-          "stepaudio-3-tts rejects voicelabel (the step-tts-2 way) — verified on v3 2026-09-16: HTTP 400 voicelabel is not supported for this model. Emotion/prosody goes through instruction (natural-language description, ≤500…",
-          "Censorship behavior is model-version-specific — the 2.5-era trigger list (死 / 消失 / sensitive political terms → censorshipblock) did not fire on v3 in a 2026-09-16 single-sample probe; treat censorship as present but…"
+          "Use the bundled wrapper for synthesis and voice management. Read the API and control reference before choosing a model, cloning a voice, adding expression controls or using streaming. Current official documentation…",
+          "Write alternative takes to a parallel output directory; preserve the production corpus. scripts/abcompare.sh compares directory duration and size, which do not establish listening quality. Do not silently rewrite a…",
+          "Read migration from v2 before migrating an existing step-tts-2 corpus. It preserves the historical emotion-to-instruction mapping, comparison layout and per-line recovery decisions; its old account, model and price…"
         ],
         "sourceUrl": "https://github.com/daymade/claude-code-skills/blob/HEAD/daymade-audio/stepfun-tts/SKILL.md",
-        "sourceHash": "6f09cdecbba82813b983803d012fb4a61b295e5d52ad001bb6a892d585b4ea6f",
-        "extractedAt": 1791466095213
+        "sourceHash": "b2d74f7b32b50e708696e3e43a8091084bea014093f818a5388ec9e84e9b9a98",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -319292,13 +319526,13 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Corrects ASR/STT transcription errors — homophones, garbled terms, person-name errors, mixed Chinese/English — with dictionary rules plus Claude's built-in AI, no external API key required. Use to clean meeting notes, lecture transcripts, interviews or speech-recognition text, even when the user only says \"fix this transcript\". Not for structuring a clean transcript into minutes (use…",
+        "summary": "Corrects ASR/STT transcription errors — homophones, garbled terms, person-name errors, mixed Chinese/English — with dictionary rules plus Claude's built-in AI, no external API key required. Use to clean meeting notes, lecture transcripts, interviews or speech-recognition text, even when the user only says \"fix this transcript\". On request, prepare a reading copy to remove filler (口水话、重复起句). For…",
         "steps": [
           "Resolve through the context location before filling the explicit file argument below."
         ],
         "sourceUrl": "https://github.com/daymade/claude-code-skills/blob/HEAD/daymade-audio/transcript-fixer/SKILL.md",
-        "sourceHash": "14152d49764ff4e065b92231cf0803067512673bb6c935efcc35af8303ce6a63",
-        "extractedAt": 1794088174811
+        "sourceHash": "5780c14deaa357cfa5a93119b8b5d96af639e495fb35f1f0cdfa30846847c435",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -319386,8 +319620,8 @@
         "steps": [],
         "example": "UserPromptSubmit granter: reads the user's prompt → matches an explicit authorization phrase (consent verb + action noun + target) → writes a time-boxed, path-scoped consent file (mtime = grant time) PreToolUse guard: before blocking, reads the consent file — fresh (≤TTL) and covering the target → allow; otherwise block as before",
         "sourceUrl": "https://github.com/daymade/claude-code-skills/blob/HEAD/daymade-claude-code/claude-code-hooks/SKILL.md",
-        "sourceHash": "1b043b51ca4f49cab48917fe6ecc8a8b10b73388cfdf445c0cfab9da18e0bc42",
-        "extractedAt": 1794088174811
+        "sourceHash": "603df826a22fa02a4b7aa58ecd31727837ca54ac91ab48e41701b18d926d5677",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -319426,11 +319660,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "plugin/Skill repair, marketplace, statusline, model profiles/source sync, 1M/[1m] context, usage/quota reset ping, memory→docs, .txt repair, MCP startup context. Routes Claude Code to one bundled specialist, including turning auto memory off. History, hooks, and Lark keep their own entries.",
+        "summary": "plugin/Skill repair,marketplace,permission-triage,statusline,model sync,1M/[1m], usage/quota ping,memory→docs,.txt repair,MCP startup context. Routes to one bundled Claude Code specialist, including auto-memory off. History, hooks, and Lark keep their own entries.",
         "steps": [],
         "sourceUrl": "https://github.com/daymade/claude-code-skills/blob/HEAD/daymade-claude-code/claude-code-ops-router/SKILL.md",
-        "sourceHash": "9198b9b8f4afaadd125dde1ad10186cd13871beff25f147773e994376041001e",
-        "extractedAt": 1794088174811
+        "sourceHash": "87e08642c16cad3e233d5b303273f826ad3e6a517de6ae3303eea5bc1217737d",
+        "extractedAt": 1798206255204
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -499696,6 +499930,48 @@
         "sourceHash": "9f73224a6f916e8d366fc84249a73db4dda389b4cd9fe677d88a4a4c445b76d0",
         "extractedAt": 1797681792920
       }
+    },
+    {
+      "id": "haruhi764-saturncad-skill-root",
+      "name": "saturncad-skill",
+      "titleZh": "saturncad-skill",
+      "description": "Generate, revise and verify editable 2D CAD engineering drawings from reviewed dimensions. Use for DXF drafting, architectural and civil 2D geometry, mechanical shaft and flange drawings, bounded CAD revisions, dimension and layer checks, and Windows AutoCAD DWG/PDF publication and evidence audits.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "Haruhi764",
+        "url": "https://github.com/Haruhi764",
+        "verified": false,
+        "avatar": "https://github.com/Haruhi764.png"
+      },
+      "gitUrl": "https://github.com/Haruhi764/SaturnCAD-Skill",
+      "stars": 566,
+      "halowakeScore": 96,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 566,
+        "forks": 71,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Generate, revise and verify editable 2D CAD engineering drawings from reviewed dimensions. Use for DXF drafting, architectural and civil 2D geometry, mechanical shaft and flange drawings, bounded CAD revisions, dimension and layer checks, and Windows AutoCAD DWG/PDF publication and evidence audits.",
+        "steps": [],
+        "sourceUrl": "https://github.com/Haruhi764/SaturnCAD-Skill/blob/HEAD/SKILL.md",
+        "sourceHash": "cfac0d1b138eb6547f4865e13aee1d2ec0b97f4eee4b4c8da520407c820555dd",
+        "extractedAt": 1798206255165
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "haruhi764-saturncad-skill"
     },
     {
       "id": "vladikk-modularity-skills-balanced-coupling",
@@ -685283,13 +685559,12 @@
         "summary": "Use when the user mentions Marketing Studio, DTC Ads, ad video, UGC video, the marketingstudiovideo MCP model, or wants to generate one of the 9 Marketing Studio ad presets (UGC, Tutorial, Unboxing, Hyper Motion, Product Review, TV Spot, Wild Card, UGC Virtual Try On, Pro Virtual Try On). Also triggers on hook+setting picklist questions, preset-avatar / custom-avatar / text-generated-avatar…",
         "trigger": "Use when the user mentions Marketing Studio, DTC Ads, ad video, UGC video, the marketingstudiovideo MCP model, or wants to generate one of the 9 Marketing Studio ad presets (UGC, Tutorial, Unboxing, Hyper Motion, Product Review, TV Spot, Wild Card, UGC Virtual Try On, Pro Virtual Try On). Also triggers on hook+setting picklist questions, preset-avatar / custom-avatar / text-generated-avatar…",
         "steps": [
-          "Marketing Studio doesn't operate alone in practice. Adil's documented production recipe across SRT-1 / SRT-2 / SRT-3 routes brand-identity assets through GPT Image 2.0, locations through Soul Cinema, refinements and…",
-          "When the user asks about building a full ad campaign (brand identity → product mockups → packaging → ad videos), route to the companion cross-surface-workflow.md. It documents the four-surface recipe, names the msimage…"
+          "The companion cross-surface-workflow.md documented a campaign workflow adapted from third-party videos and example prompts. It has been withdrawn — see THIRDPARTYNOTICES.md at the repository root."
         ],
-        "example": "Marketing Studio accepts both prompt styles. Pick the one that fits your concept; don't enforce either as a universal rule.",
+        "example": "[Third-party example material withdrawn — see THIRDPARTYNOTICES.md.]",
         "sourceUrl": "https://github.com/OSideMedia/higgsfield-ai-prompt-skill/blob/HEAD/skills/higgsfield-marketing-studio/SKILL.md",
-        "sourceHash": "db219ad14259aa65c777d719ed8b1f4c60b123310118a56aa3499fdaf7307cc0",
-        "extractedAt": 1790860400001
+        "sourceHash": "030eca6ff7884279d12cd4b23c1ef0197d37b92aef1849fc0b3646cc2301326a",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -685380,8 +685655,8 @@
         "trigger": "Use when building, writing, refining, or structuring a Higgsfield AI prompt. Covers the MCSLA formula, prompt structure, narrative vs. timestamped formats, and how to write for both text-to-video and image-to-video workflows.",
         "steps": [],
         "sourceUrl": "https://github.com/OSideMedia/higgsfield-ai-prompt-skill/blob/HEAD/skills/higgsfield-prompt/SKILL.md",
-        "sourceHash": "9afff6011a6a71125d830aa54ef2f700bf0d2d44200550923cd176428212f5f8",
-        "extractedAt": 1790860400001
+        "sourceHash": "310fb065f827c9b53686c9021bddd7ac760a037bf54d52271785523844208ff9",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -694128,19 +694403,19 @@
       "sourceId": "agent-skills-corpus",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use when you have a rough idea and want it sharpened before any code is written. Refines the idea through questions, one at a time. Explores 2-3 approaches with trade-offs. Walks the design with you, section by section. Saves a brief your next steps read. Still challenges scope and finds the smallest starting point. Supports --autopilot to run the full sprint automatically after approval. Use…",
-        "trigger": "Use when you have a rough idea and want it sharpened before any code is written. Refines the idea through questions, one at a time. Explores 2-3 approaches with trade-offs. Walks the design with you, section by section. Saves a brief your next steps read. Still challenges scope and finds the smallest starting point. Supports --autopilot to run the full sprint automatically after approval. Use…",
+        "summary": "Explore a rough idea, compare approaches and narrow the scope before planning. Use when the goal is still unclear.",
+        "trigger": "Explore a rough idea, compare approaches and narrow the scope before planning. Use when the goal is still unclear.",
         "steps": [
-          "Gather sprint data:",
-          "Also read the most recent sprint journal if one exists:",
-          "If no sprint data exists (no artifacts, no journal, no sessions), tell the user: \"No sprint data found. Run a sprint first, then come back with /think --retro.\" Stop here.",
-          "1b. Gather git metrics:",
-          "The output is JSON with git (commits, lines added/removed, files changed) and cycletime (total seconds, slowest phase, per-phase durations). Use these numbers in your diagnostic. Lines changed gives scale. Phase…",
-          "Retro diagnostic — four questions:"
+          "If RUNMODE=reportonly, return the brief and stop. If AUTOPILOT=true and the Brief Gate passed:",
+          "Autopilot active. /nano-feature will coordinate /nano, build, /nano-review, /security, /qa, /ship. I'll stop for unresolved scope, safety issues, or required publication approval.",
+          "Finalize telemetry, then invoke /nano-feature without waiting. Pass the completed brief and explicitly request reuse of this active development session, not initialization of a new feature session. /nano-feature invokes…",
+          "If --autopilot was used but the Brief Gate failed: Stop. Ask the one question from Phase 6.6. Do not advance to /nano. Do not \"decide for the user\".",
+          "Otherwise, check if this is an early sprint (first or second for this project):",
+          "If 0 or 1 archived sessions (new user), show the sprint guide:"
         ],
         "sourceUrl": "https://github.com/garagon/nanostack/blob/HEAD/think/SKILL.md",
-        "sourceHash": "48e67c307d79333f8a32773df79a8149acc886fd5d808806eb6a813aac468324",
-        "extractedAt": 1790860400001
+        "sourceHash": "9d25cec052696b201d25bfc43b4142e970195542cc175d47cf397620319a9e42",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -694318,8 +694593,8 @@
           "fizzy signup complete --account SLUG < /tmp/fizzy-session"
         ],
         "sourceUrl": "https://github.com/basecamp/fizzy-cli/blob/HEAD/skills/fizzy/SKILL.md",
-        "sourceHash": "f70832f5813efc5408f0a9f5b6f193dfd5ff4eb7452758027de5a0b02d3f3b66",
-        "extractedAt": 1790860400001
+        "sourceHash": "261de7286899db90542ad33e8f6260206f6c071507bf18c9cdcc27001c34cb90",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -694672,8 +694947,8 @@
         "summary": "内容生产和分发统一管线。素材收集→出稿→排版→封面→朋友圈文案→多平台转换→一键分发。涵盖公众号写作、小红书轮播图、即刻文案、播客音频、品牌视频、Chrome CDP 自动发布。",
         "steps": [],
         "sourceUrl": "https://github.com/OrangeViolin/content-pipeline/blob/HEAD/SKILL.md",
-        "sourceHash": "c80a4b5c9ae84979e8c579f312f0bfd4cd6061935a3a8777d1665a48638d4fc3",
-        "extractedAt": 1790860400001
+        "sourceHash": "ec119c1cf7ba733fd82624f51f7908798672a55c6e365aa6268295bf056f30b4",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -695317,8 +695592,8 @@
           "Search: \"[ChainName] EVM compatible\""
         ],
         "sourceUrl": "https://github.com/shapeshift/web/blob/HEAD/.claude/skills/chain-integration/SKILL.md",
-        "sourceHash": "cf18549d7fcbe3eba7504aa2031c0c0948ce4714e8121ca8950e8e723c5b7ee5",
-        "extractedAt": 1790860400001
+        "sourceHash": "a3731a940365140fdd7b926381c917f395d09ec5ff52b4bce802130419219240",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -695367,8 +695642,8 @@
           "Example: Bitcoin > Enter amount and confirm send"
         ],
         "sourceUrl": "https://github.com/shapeshift/web/blob/HEAD/.claude/skills/qabot/SKILL.md",
-        "sourceHash": "4bb1eb46a2321bf5c6967495fb836bcb78b715a637f4145301a5266e07c2557f",
-        "extractedAt": 1790860400001
+        "sourceHash": "963eaca7e36fd78ef8f6169af736e02a40b3ce40566f52a347547896ad8e9275",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -696774,8 +697049,8 @@
           "Phase 5 always runs. Every image on the Phase 4 reshoot list is cropped here — the crop directs the reader's eye; there is no other form of emphasis."
         ],
         "sourceUrl": "https://github.com/imbue-ai/sculptor/blob/HEAD/.claude/skills/update-help-docs/SKILL.md",
-        "sourceHash": "66f3025c4d5b684edcb11e9c1043f4fa7c8db8e5a79401a2cfecfe29a21d0fc7",
-        "extractedAt": 1790860400001
+        "sourceHash": "f9874c408f02548d287d0244b58aa108d45a6c31abe1d5d191248638b1fb1147",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -704093,8 +704368,8 @@
         "summary": "baserCMS 4 (CakePHP 2ベース) のプラグイン内部コードを baserCMS 5 (CakePHP 5ベース) へ移行する際の、Controller/Table/Entity/View/Helper/フォーム/Vue・JS の具体的な書き換えパターン集。「プラグインを4から5へ移行」「admin メソッドを Controller/Admin へ」「public $belongsTo/$hasMany を initialize() へ」「ClassRegistry/TableRegistry」「find(all/first/list, 配列) をクエリビルダへ」「$this->Model（null）を fetchTable へ」「getControlSource の単数→複数形」「$this->Form を BcAdminForm・control() へ」「検索フォーム…",
         "steps": [],
         "sourceUrl": "https://github.com/baserproject/basercms/blob/HEAD/.agents/skills/basercms-plugin-4-to-5-upgrade/SKILL.md",
-        "sourceHash": "a7873d4a9801af63d1e0ced73a1370a96234e71b020d465a4c6131f6195e14fc",
-        "extractedAt": 1790860400001
+        "sourceHash": "467410a6fa90922e6308bf72d44621c619efc03c9af0fe0484f22de8d7615876",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -704134,8 +704409,8 @@
         "summary": "baserCMS 4 (CakePHP 2ベース) のコード・サイトを baserCMS 5 (CakePHP 5ベース) へアップグレード／移行する際に AIエージェントが遵守すべきルールとパターン集。「baserCMS 4 から 5 へ移行」「4系を5系にアップグレード」「BcDbMigrator でデータ移行」「BcAddonMigrator でテーマ／プラグイン変換」「CakePHP 2 → CakePHP 5 への書き換え」「admin プレフィックスメソッドの Controller/Admin への移動」「config/setting.php・config.php の return 配列化」「init.php 廃止と PluginClass 作成」「migrationsnapshot 生成」「siteconfigs theme → sites…",
         "steps": [],
         "sourceUrl": "https://github.com/baserproject/basercms/blob/HEAD/.agents/skills/basercms4-to-5-upgrade/SKILL.md",
-        "sourceHash": "b042864f39a05e42cce9f586bf64ca38e42686b79d0782ea1cebce8922da4f06",
-        "extractedAt": 1790860400001
+        "sourceHash": "a2cfa1b98c8d88d3c9923b23839dbf27d1557260e25e49e6de03829bb560748d",
+        "extractedAt": 1798206255204
       }
     },
     {
@@ -704836,19 +705111,19 @@
       "sourceId": "agent-skills-corpus",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Consolidated expert library for professional Godot 4.x game and application development. Orchestrates 94 specialized blueprints through architectural workflows, anti-pattern catalogs, performance budgets, and Server API patterns. Use when: (1) starting a new Godot project, (2) designing game or app architecture, (3) building entity/component systems, (4) debugging performance or physics issues,…",
-        "trigger": "Consolidated expert library for professional Godot 4.x game and application development. Orchestrates 94 specialized blueprints through architectural workflows, anti-pattern catalogs, performance budgets, and Server API patterns. Use when: (1) starting a new Godot project, (2) designing game or app architecture, (3) building entity/component systems, (4) debugging performance or physics issues,…",
+        "summary": "Covers consolidated expert knowledge and multi-system guidelines for Godot development. Use when referencing cross-cutting engine architecture and best practices.",
+        "trigger": "Covers consolidated expert knowledge and multi-system guidelines for Godot development. Use when referencing cross-cutting engine architecture and best practices.",
         "steps": [
           "Organize by Feature (/features/player/, /features/combat/), not by class type. A player/ folder contains the scene, script, resources, and tests for the player.",
           "READ: Signal Architecture — Create GlobalSignalBus autoload with < 15 events.",
           "READ: GDScript Mastery — Enable untypeddeclaration warning in Project Settings → GDScript → Debugging.",
           "Apply Project Templates for base .gitignore, export presets, and input map.",
-          "Use MCP Scene Builder if available to generate scene hierarchies programmatically.",
+          "Use Builder (buildercreatescene.py, builderaddnode.py, buildersavescene.py) to generate scene hierarchies programmatically via the Godot CLI.",
           "The State Machine queries an InputComponent, never handles input directly. This allows AI/Player swap with zero refactoring."
         ],
         "sourceUrl": "https://github.com/nix-community/nur-combined/blob/HEAD/repos/ahmet-cetinkaya/agent-ctrl/profiles/godot/skills/godot-master/SKILL.md",
-        "sourceHash": "eb12848e28dc0c307656c4305c4ce8983f57c41b5746edc3f51001d414d485a0",
-        "extractedAt": 1790860400001
+        "sourceHash": "6709505440440091f5452b9679825eb9089026bb526547073869e1d1a82a4981",
+        "extractedAt": 1798206255204
       }
     },
     {
