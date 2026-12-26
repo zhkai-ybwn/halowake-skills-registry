@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": 1798239174762,
+  "updatedAt": 1798264267048,
   "description": "Halowake Skills Registry: curated skills and community source pointers",
   "skills": [
     {
@@ -18,13 +18,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/brainstorming",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -40,7 +40,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/brainstorming/SKILL.md",
         "sourceHash": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
-        "extractedAt": 1798239188769
+        "extractedAt": 1798264281140
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -61,13 +61,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/diagnosing-superpowers",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -91,7 +91,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/diagnosing-superpowers/SKILL.md",
         "sourceHash": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
-        "extractedAt": 1798239188770
+        "extractedAt": 1798264281140
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112,13 +112,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/dispatching-parallel-agents",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -135,7 +135,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/dispatching-parallel-agents/SKILL.md",
         "sourceHash": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
-        "extractedAt": 1798239188770
+        "extractedAt": 1798264281141
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -156,13 +156,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/executing-plans",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -183,7 +183,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/executing-plans/SKILL.md",
         "sourceHash": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
-        "extractedAt": 1798239188771
+        "extractedAt": 1798264281141
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -204,13 +204,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/finishing-a-development-branch",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -234,7 +234,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/finishing-a-development-branch/SKILL.md",
         "sourceHash": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
-        "extractedAt": 1798239188772
+        "extractedAt": 1798264281142
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -255,13 +255,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/receiving-code-review",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -279,7 +279,7 @@
         "example": "Reviewer: \"Remove legacy code\" ❌ \"You're absolutely right! Let me remove that...\"",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/receiving-code-review/SKILL.md",
         "sourceHash": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
-        "extractedAt": 1798239188773
+        "extractedAt": 1798264281142
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -300,13 +300,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/requesting-code-review",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -323,7 +323,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/requesting-code-review/SKILL.md",
         "sourceHash": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
-        "extractedAt": 1798239188773
+        "extractedAt": 1798264281143
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -344,13 +344,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/subagent-driven-development",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -367,7 +367,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/subagent-driven-development/SKILL.md",
         "sourceHash": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
-        "extractedAt": 1798239188773
+        "extractedAt": 1798264281143
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -387,13 +387,13 @@
         "avatar": "https://github.com/obra.png"
       },
       "gitUrl": "https://github.com/obra/superpowers",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -545,13 +545,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/systematic-debugging",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -575,7 +575,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/systematic-debugging/SKILL.md",
         "sourceHash": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
-        "extractedAt": 1798239188774
+        "extractedAt": 1798264281143
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -596,13 +596,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/test-driven-development",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -620,7 +620,7 @@
         "example": "test('rejects empty email', async () => { const result = await submitForm({ email: '' }); expect(result.error).toBe('Email required'); });",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/test-driven-development/SKILL.md",
         "sourceHash": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
-        "extractedAt": 1798239188774
+        "extractedAt": 1798264281144
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -641,13 +641,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-git-worktrees",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -671,7 +671,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-git-worktrees/SKILL.md",
         "sourceHash": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0",
-        "extractedAt": 1798239188774
+        "extractedAt": 1798264281144
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -692,13 +692,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/using-superpowers",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -717,7 +717,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/using-superpowers/SKILL.md",
         "sourceHash": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba",
-        "extractedAt": 1798239188775
+        "extractedAt": 1798264281144
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -738,13 +738,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/verification-before-completion",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -761,7 +761,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/verification-before-completion/SKILL.md",
         "sourceHash": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
-        "extractedAt": 1798239188775
+        "extractedAt": 1798264281144
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -782,13 +782,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-plans",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -812,7 +812,7 @@
         ],
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-plans/SKILL.md",
         "sourceHash": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
-        "extractedAt": 1798239188775
+        "extractedAt": 1798264281145
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -833,13 +833,13 @@
       },
       "gitUrl": "https://github.com/obra/superpowers",
       "subPath": "skills/writing-skills",
-      "stars": 343715,
+      "stars": 343783,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 343715,
-        "forks": 30426,
-        "lastCommitDaysAgo": 13,
+        "githubStars": 343783,
+        "forks": 30439,
+        "lastCommitDaysAgo": 14,
         "issueCloseRate": 75,
         "securityAuditPassed": true
       },
@@ -864,7 +864,7 @@
         "example": "One excellent example beats many mediocre ones",
         "sourceUrl": "https://github.com/obra/superpowers/blob/HEAD/skills/writing-skills/SKILL.md",
         "sourceHash": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
-        "extractedAt": 1798239188776
+        "extractedAt": 1798264281145
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -885,12 +885,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/academy-guide",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -907,7 +907,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/academy-guide/SKILL.md",
         "sourceHash": "f27992510c051355dfe68c92394d509af730da5298094ec86834ee40bbd31376",
-        "extractedAt": 1798239187534
+        "extractedAt": 1798264279891
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -928,12 +928,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/algorithmic-art",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -958,7 +958,7 @@
         "example": "\"Organic Turbulence\" Philosophy: Chaos constrained by natural law, order emerging from disorder. Algorithmic expression: Flow fields driven by layered Perlin noise. Thousands of particles following vector forces, their trails accumulating into organic density maps. Multiple noise octaves create turbulent regions and…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/algorithmic-art/SKILL.md",
         "sourceHash": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef",
-        "extractedAt": 1798239187537
+        "extractedAt": 1798264279894
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -979,12 +979,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/brand-guidelines",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1001,7 +1001,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/brand-guidelines/SKILL.md",
         "sourceHash": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe",
-        "extractedAt": 1798239187538
+        "extractedAt": 1798264279896
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1022,12 +1022,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/canvas-design",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1049,7 +1049,7 @@
         "example": "\"Concrete Poetry\" Philosophy: Communication through monumental form and bold geometry. Visual expression: Massive color blocks, sculptural typography (huge single words, tiny labels), Brutalist spatial divisions, Polish poster energy meets Le Corbusier. Ideas expressed through visual weight and spatial tension, not…",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/canvas-design/SKILL.md",
         "sourceHash": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b",
-        "extractedAt": 1798239187539
+        "extractedAt": 1798264279896
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1070,12 +1070,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/claude-api",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1093,7 +1093,7 @@
         "example": "Prefix match. Any byte change anywhere in the prefix invalidates everything after it. Render order is tools -> system -> messages. Keep stable content first (frozen system prompt, deterministic tool list), put volatile content (timestamps, per-request IDs, varying questions) after the last cachecontrol breakpoint.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/claude-api/SKILL.md",
         "sourceHash": "ecd0d4009acbe76cf21ab4653a928760a1ae282daacae22c12ca64e9a3829074",
-        "extractedAt": 1798239187540
+        "extractedAt": 1798264279897
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1114,12 +1114,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/discernment-nudge",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1137,7 +1137,7 @@
         "example": "The nudge is two or three follow-up questions the user could send back to you, each one referencing something concrete from the answer you just gave — a number, a named step, an assumption. Generic prompts (\"Can you verify those facts?\") defeat the purpose; the value is in the specificity.",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/discernment-nudge/SKILL.md",
         "sourceHash": "9191177c4a8ef11a20dace786d708506b22d43e748c71287bb823de0dc812dad",
-        "extractedAt": 1798239187541
+        "extractedAt": 1798264279898
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1158,12 +1158,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/doc-coauthoring",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1188,7 +1188,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/doc-coauthoring/SKILL.md",
         "sourceHash": "2e47d78846faeea4a56e9809c52700087a15a2155a3f293a3efbaded81398ef4",
-        "extractedAt": 1798239187541
+        "extractedAt": 1798264279899
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1209,12 +1209,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/docx",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1232,7 +1232,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/docx/SKILL.md",
         "sourceHash": "895d5aa6c4cd98e4aed4c995d846f056f3549086e79bcd6617afea6014f82288",
-        "extractedAt": 1798239187542
+        "extractedAt": 1798264279900
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1253,12 +1253,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/frontend-design",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1282,7 +1282,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/frontend-design/SKILL.md",
         "sourceHash": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
-        "extractedAt": 1798239187543
+        "extractedAt": 1798264279900
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1303,12 +1303,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/internal-comms",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1333,7 +1333,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/internal-comms/SKILL.md",
         "sourceHash": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
-        "extractedAt": 1798239187543
+        "extractedAt": 1798264279901
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1354,12 +1354,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/mcp-builder",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1379,7 +1379,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/mcp-builder/SKILL.md",
         "sourceHash": "b483b56d6673134497e45489c317f26ae0f1429c194db0297e43073e17e6748c",
-        "extractedAt": 1798239187544
+        "extractedAt": 1798264279901
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1400,12 +1400,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pdf",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1427,7 +1427,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pdf/SKILL.md",
         "sourceHash": "d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
-        "extractedAt": 1798239187544
+        "extractedAt": 1798264279902
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1448,12 +1448,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/pptx",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1470,7 +1470,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/pptx/SKILL.md",
         "sourceHash": "598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
-        "extractedAt": 1798239187545
+        "extractedAt": 1798264279903
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1491,12 +1491,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/skill-creator",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1521,7 +1521,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/skill-creator/SKILL.md",
         "sourceHash": "dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
-        "extractedAt": 1798239187546
+        "extractedAt": 1798264279903
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1541,12 +1541,12 @@
         "avatar": "https://github.com/anthropics.png"
       },
       "gitUrl": "https://github.com/anthropics/skills",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 96,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1731,12 +1731,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/slack-gif-creator",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1756,7 +1756,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/slack-gif-creator/SKILL.md",
         "sourceHash": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22",
-        "extractedAt": 1798239187547
+        "extractedAt": 1798264279904
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1777,12 +1777,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/theme-factory",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1806,7 +1806,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/theme-factory/SKILL.md",
         "sourceHash": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552",
-        "extractedAt": 1798239187547
+        "extractedAt": 1798264279905
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1827,12 +1827,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/web-artifacts-builder",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1856,7 +1856,7 @@
         ],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/web-artifacts-builder/SKILL.md",
         "sourceHash": "81c5002c6643b0de7b8710b00e7a9038daa6fb9b68d59870ee6adb12da8d10f8",
-        "extractedAt": 1798239187548
+        "extractedAt": 1798264279905
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1877,12 +1877,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/webapp-testing",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1900,7 +1900,7 @@
         "example": "python scripts/withserver.py --server \"npm run dev\" --port 5173 -- python yourautomation.py",
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/webapp-testing/SKILL.md",
         "sourceHash": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
-        "extractedAt": 1798239187548
+        "extractedAt": 1798264279906
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -1921,12 +1921,12 @@
       },
       "gitUrl": "https://github.com/anthropics/skills",
       "subPath": "skills/xlsx",
-      "stars": 212232,
+      "stars": 212298,
       "halowakeScore": 100,
       "badge": "verified",
       "metrics": {
-        "githubStars": 212232,
-        "forks": 24745,
+        "githubStars": 212298,
+        "forks": 24752,
         "lastCommitDaysAgo": 3,
         "issueCloseRate": 75,
         "securityAuditPassed": true
@@ -1943,7 +1943,7 @@
         "steps": [],
         "sourceUrl": "https://github.com/anthropics/skills/blob/HEAD/skills/xlsx/SKILL.md",
         "sourceHash": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
-        "extractedAt": 1798239187549
+        "extractedAt": 1798264279906
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -21977,8 +21977,8 @@
         "trigger": "Always for launch copy, pricing pages, and high-traffic landing pages；Recommended for email sequences, sales pages, and ad copy",
         "steps": [],
         "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/HEAD/skills/copy-editing/SKILL.md",
-        "sourceHash": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
-        "extractedAt": 1794262851775
+        "sourceHash": "253b06371fc4d910c9aded8cece9289543cb1819840a346fb4a7ac56f6b814ee",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -111770,11 +111770,12 @@
         "summary": "Provides knowledge and workflows to implement Android's Restore Credentials feature using the androidx.credentials library. Use this skill to create, sign in with, and delete restore keys, enabling silent user sign-in on new devices after a restore. It covers version compatibility, dependencies, server-side prerequisites, and the complete client-side implementation for creating, retrieving, and…",
         "steps": [
           "Test Restore Credentials: Test cloud and device-to-device (D2D) restore flows using Android Studio or adb shell bmgr.",
-          "Automated backup and restore testing: Write JUnit 5 host tests with BackupRestoreController to verify CLOUDENCRYPTED and DEVICETODEVICE restores in CI."
+          "Automated backup and restore testing: Write JUnit 5 host tests with BackupRestoreController to verify CLOUDENCRYPTED and DEVICETODEVICE restores in CI.",
+          "Troubleshoot common Credential Manager errors: Diagnose E2eeUnavailableException, CreateRestoreCredentialDomException, and other common Credential Manager exceptions."
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/identity/restore-credentials/SKILL.md",
-        "sourceHash": "c594f1a914f55d7661005bd328bf3b0f7094a806ed88de22c70a84b402fc4828",
-        "extractedAt": 1794262851775
+        "sourceHash": "22ba801592c30f079bfc3c8b2422496ffbebe099dee7a215ca763512385f5d20",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -111817,8 +111818,8 @@
         "steps": [],
         "example": "OpenID4VP Standard: The specification used to create digital credentials requests.",
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/identity/verified-email/SKILL.md",
-        "sourceHash": "7cf5fcfdc361bb483eccbf1bc2a98086b9a092edd3f7b95c8738da111d919086",
-        "extractedAt": 1794262851775
+        "sourceHash": "9eb233587ff732218f2acb0be6ff33b0d3f3dada9bb8ea5bf9752055ccf2f581",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -111857,18 +111858,18 @@
       "howToUse": "Step 1: Verify current UI",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR. It includes how to handle different window sizes, pointing devices (such as mouse) and text entry devices (such as keyboard) using the Compose MediaQuery API, and how to preserve UI, navigation, scroll, and media playback state across…",
+        "summary": "Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR. It includes fixing letterboxing (removing black lines or bars when an app is letterboxed in compatibility mode), handling different window sizes, pointing devices (such as mouse) and text entry devices (such as keyboard) using the…",
         "steps": [
           "Step 1: Verify current UI",
-          "Step 2: Make the navigation bar adaptive",
-          "Step 3: Add multi-pane layouts",
-          "Step 4: Make vertical lists adaptive by changing the number of columns",
-          "Step 5: Hide app bars when scrolling",
-          "Step 6: Preserve UI state across configuration changes"
+          "Step 2: Fix letterboxing (black lines or bars)",
+          "Step 3: Make the navigation bar adaptive",
+          "Step 4: Add multi-pane layouts",
+          "Step 5: Make vertical lists adaptive by changing the number of columns",
+          "Step 6: Hide app bars when scrolling"
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/jetpack-compose/adaptive/SKILL.md",
-        "sourceHash": "c1e674393d0ea57d04349f8ec85df5b7e043d4ea1cbbe5b0c5989ac3dac456a1",
-        "extractedAt": 1794262851775
+        "sourceHash": "87aab02ac38871acb70a24af7556d1abde7b4c369cad964ca4de56582114b464",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -111917,8 +111918,8 @@
           "Set up Compose theming"
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/SKILL.md",
-        "sourceHash": "79d7bdcbf88f1a0e88bce08f7d016d24648a609059cd7f2c9adaa0abbfb16f18",
-        "extractedAt": 1791668603890
+        "sourceHash": "256ced3f7e8dbebe165e8e599932b045165c2e4c34e7ec0a69a16e81ad45d952",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112015,11 +112016,11 @@
           "androidx.media3:media3-exoplayer",
           "androidx.media3:media3-session",
           "androidx.media3:media3-ui-compose",
-          "If the application uses legacy Views, add media3-ui."
+          "androidx.media3:media3-ui-compose-material3"
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/media/media3-cast-integration/SKILL.md",
-        "sourceHash": "34dd7b45a71c6029ec099d97256f956d0e97d7ab64fd60c3421b2293aa025b6b",
-        "extractedAt": 1794262851775
+        "sourceHash": "ad973fe397066f6b033429f473926cb2f41dec4f520d77bc60d94e5a19683bb6",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112062,11 +112063,12 @@
         "steps": [
           "Basic: Shows most basic API usage.",
           "Saveable back stack: Shows basic API usage with a persistent back stack.",
-          "Entry provider DSL: Shows basic API usage using the entryProvider DSL."
+          "Entry provider DSL: Shows basic API usage using the entryProvider DSL.",
+          "Basic Parcelable: Shows how to use Parcelable with Navigation 3 arguments."
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/navigation/navigation-3/SKILL.md",
-        "sourceHash": "da661728611eb5b0e474128ee8aeb926ac916e5ceff3589310e3916da0df9cc3",
-        "extractedAt": 1794262851775
+        "sourceHash": "107d46952cc9c4e0874bbf8b064ae911de6983b5f14a6b80bb51f7d8d0b046c1",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112115,8 +112117,8 @@
           "For setting up compile SDKs, declaring catalog versions, and adding dependencies, follow setup guide."
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/navigation/navigation-event/SKILL.md",
-        "sourceHash": "4e9acfb0190cdee56dafb063868965992fdba2ad1694a7fc2524b9046a199609",
-        "extractedAt": 1794262851775
+        "sourceHash": "c355a0097c523452945774a1a650201133f7fdedb441c864d41ded8179bb9622",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112158,15 +112160,15 @@
         "summary": "Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this skill when developers want to optimize their Android app's size, remove redundant or overly broad keep rules, or troubleshoot ProGuard configurations. Don't use for general Gradle build errors, Compose UI performance, or runtime CPU…",
         "steps": [
           "Inspect build.gradle, build.gradle.kts, and gradle.properties.",
-          "Use references/CONFIGURATION.md to identify missing optimizations.",
-          "AGP : If the version is lower than 9.3, suggest migration to 9.3 for the simplified optimization {} DSL and the Configuration Analyzer task.",
+          "Use references/configuration.md to identify missing optimizations.",
+          "AGP : If the version is lower than 9.3, suggest migration to 9.3. AGP 9.3 has the simplified optimization {} DSL and the Configuration Analyzer task.",
           "Full mode : Verify android.enableR8.fullMode=false is removed from the gradle.properties file.",
           "Inspect build.gradle, build.gradle.kts, settings.gradle, settings.gradle.kts, gradle.properties, and libs.versions.toml to get the AGP and R8 versions. An R8 version pinned in settings.gradle(.kts) replaces the R8…",
           "Find the app module (usually app) and a build variant with R8 enabled (usually release). The following commands use them as and , for example :app:minifyReleaseWithR8."
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/performance/r8-analyzer/SKILL.md",
-        "sourceHash": "b6001b06ff0ebcbe87b98534a239c8c22b818b97681972db50d5b26466d2bf06",
-        "extractedAt": 1794262851775
+        "sourceHash": "fc02e4df574c50eb1063d560e714a5114a01ab3a9d3399464ea157dec81323e4",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -112216,8 +112218,8 @@
           "Always refer to common.md for common entities."
         ],
         "sourceUrl": "https://github.com/android/skills/blob/HEAD/play/engage-sdk-integration/SKILL.md",
-        "sourceHash": "2bfe2f8dac7cc6bceb0f280c9c735545669ecadbb5a27fc0fc6f251c8f216a07",
-        "extractedAt": 1794262851775
+        "sourceHash": "8cc265cfa2cbd76859b145d80fbfee160444a54497340fc080f9d55faa4c3b0e",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -117417,6 +117419,49 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "steipete-agent-scripts"
+    },
+    {
+      "id": "datajuicer-data-juicer--agents-skills-data-juicer",
+      "name": "data-juicer",
+      "titleZh": "data-juicer",
+      "description": "Use Data-Juicer (DJ) to clean, filter or analyze datasets, write and validate recipes, check operator dependencies, run jobs and inspect results.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "datajuicer",
+        "url": "https://github.com/datajuicer",
+        "verified": false,
+        "avatar": "https://github.com/datajuicer.png"
+      },
+      "gitUrl": "https://github.com/datajuicer/data-juicer",
+      "subPath": ".agents/skills/data-juicer",
+      "stars": 7362,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 7362,
+        "forks": 509,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 75,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use Data-Juicer (DJ) to clean, filter or analyze datasets, write and validate recipes, check operator dependencies, run jobs and inspect results.",
+        "steps": [],
+        "sourceUrl": "https://github.com/datajuicer/data-juicer/blob/HEAD/.agents/skills/data-juicer/SKILL.md",
+        "sourceHash": "63b7b50a1daf4c8bcf6b5775e21fcd633f810286bbe06e3dba2173ec96c21e7e",
+        "extractedAt": 1798264287234
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "datajuicer-data-juicer"
     },
     {
       "id": "tw93-waza-plugins-waza-skills-check",
@@ -144389,6 +144434,698 @@
       "sourceId": "marker-inc-korea-autorag"
     },
     {
+      "id": "basicmachines-co-basic-memory--agents-skills-adversarial-review",
+      "name": "adversarial-review",
+      "titleZh": "adversarial-review",
+      "description": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging. Report-only — never auto-applies fixes.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/adversarial-review",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging.…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging.…",
+        "trigger": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging.…",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/adversarial-review/SKILL.md",
+        "sourceHash": "5171d85fef990ee990a3365c3172a8c69e36374d54b2c1c26d683472bd7a92bf",
+        "extractedAt": 1798264283868
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-cmux",
+      "name": "cmux",
+      "titleZh": "cmux",
+      "description": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/cmux",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
+        "trigger": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux/SKILL.md",
+        "sourceHash": "f9343b1e05a2560cee8e4141fd7f5038e0dfd5f6d8c67ca9c7b9c27f64b84506",
+        "extractedAt": 1798264283870
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-cmux-markdown",
+      "name": "cmux-markdown",
+      "titleZh": "cmux-markdown",
+      "description": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/cmux-markdown",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
+        "trigger": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
+        "steps": [
+          "Write the full plan file first, then open it, so the panel never shows a partially written file. After that, overwrite or append freely: each write triggers a re-render, and atomic replacement (editor saves, sed -i, VS…",
+          "To instruct coding agents in a project, add to its AGENTS.md:"
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux-markdown/SKILL.md",
+        "sourceHash": "6ca591db043b5dd3db79f637431e28a26712a0fdae7fb3055a40df72ab8793d1",
+        "extractedAt": 1798264283869
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-cmux-settings",
+      "name": "cmux-settings",
+      "titleZh": "cmux-settings",
+      "description": "View and edit cmux settings in ~/.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set <something> in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux shortcut'.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/cmux-settings",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "View and edit cmux settings in /.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "View and edit cmux settings in /.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux…",
+        "trigger": "View and edit cmux settings in /.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux…",
+        "steps": [
+          "Look up the key when the user named a setting in plain English:",
+          "Set it. JSON literals must be valid JSON.",
+          "Read back and cmux-settings validate.",
+          "Tell the user it auto-reloaded, and that cmux-settings unset reverts it."
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux-settings/SKILL.md",
+        "sourceHash": "86cecd66eaa175e7c48963c1e124c30c6aa3d410e8169dbdb0baff00b175e25c",
+        "extractedAt": 1798264283869
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-cmux-workspace",
+      "name": "cmux-workspace",
+      "titleZh": "cmux-workspace",
+      "description": "Work inside the current cmux workspace and terminal. Use for cmux workspace, current workspace, caller surface, panes, surfaces, socket targeting, and non-interfering cmux automation.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/cmux-workspace",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Work inside the current cmux workspace and terminal. Use for cmux workspace, current workspace, caller surface, panes, surfaces, socket targeting, and non-interfering cmux automation.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux-workspace/SKILL.md",
+        "sourceHash": "1c8e787a74c4694a4c392cf0ddff526af7d9f115f745e5d4c1c1d1328cf31c1c",
+        "extractedAt": 1798264283870
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-code-review",
+      "name": "code-review",
+      "titleZh": "code-review",
+      "description": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/code-review",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
+        "trigger": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/code-review/SKILL.md",
+        "sourceHash": "b57ca19f2ddb40387bc0aad5a4e39045083163a7089bac2af62a6cc286183a0e",
+        "extractedAt": 1798264283870
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-fix-pr-issues",
+      "name": "fix-pr-issues",
+      "titleZh": "fix-pr-issues",
+      "description": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/fix-pr-issues",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
+        "trigger": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/fix-pr-issues/SKILL.md",
+        "sourceHash": "1c2660e2d8741f2de24f4b596fe5c76d21d5becef4ed0ae7eb77b65c7fcef08f",
+        "extractedAt": 1798264283870
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-infographics",
+      "name": "infographics",
+      "titleZh": "infographics",
+      "description": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/infographics",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
+        "trigger": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/infographics/SKILL.md",
+        "sourceHash": "704f6586608a1c412ab442e4ccfec45598755f226fad364fa325e00b1545a25b",
+        "extractedAt": 1798264283871
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-instrumentation",
+      "name": "instrumentation",
+      "titleZh": "instrumentation",
+      "description": "Add Pydantic Logfire observability to applications. Use this skill whenever the user asks to \"add logfire\", \"instrument with logfire\", \"add observability\", \"add tracing\", \"configure logfire\", \"add monitoring\", or mentions Logfire in any context. Supports Python, JavaScript/TypeScript, and Rust. Also use when adding logging, tracing, or metrics to a project - Logfire is the recommended approach. Even if the user just says \"add logging\" or \"I want to see what my app is doing\", consider suggesting Logfire.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/instrumentation",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Invoke this skill when:；User asks to \"add logfire\", \"add observability\", \"add tracing\", or \"add monitoring\"",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Add Pydantic Logfire observability to applications. Use this skill whenever the user asks to \"add logfire\", \"instrument with logfire\", \"add observability\", \"add tracing\", \"configure logfire\", \"add monitoring\", or mentions Logfire in any context. Supports Python, JavaScript/TypeScript, and Rust. Also use when adding logging, tracing, or metrics to a project - Logfire is the recommended approach.…",
+        "trigger": "Invoke this skill when:；User asks to \"add logfire\", \"add observability\", \"add tracing\", or \"add monitoring\"",
+        "steps": [
+          "Python: Read pyproject.toml or requirements.txt. Common instrumentable libraries: FastAPI, httpx, asyncpg, SQLAlchemy, psycopg, Redis, Celery, Django, Flask, requests, PydanticAI.",
+          "JavaScript/TypeScript: Read package.json. Common frameworks: Express, Next.js, Fastify. Also check for Cloudflare Workers or Deno.",
+          "Rust: Read Cargo.toml."
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/instrumentation/SKILL.md",
+        "sourceHash": "20d97e2fe98f68673793057e5444500879744abe293f720120fd9400a6a8f2d1",
+        "extractedAt": 1798264283871
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-pr-create",
+      "name": "pr-create",
+      "titleZh": "pr-create",
+      "description": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/pr-create",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
+        "trigger": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
+        "steps": [
+          "Read and follow pull-request for branch hygiene, validation, pushing, and PR creation or reuse.",
+          "Read and follow pr-description when creating or materially updating the PR body.",
+          "Confirm commits are signed off, the title follows the repository's semantic PR-title format, and the validation appropriate to the changed surface has passed.",
+          "Push the branch and create or reuse the PR. Do not enable auto-merge.",
+          "Read and follow pr-review-loop on the latest head SHA. Green CI alone is not approval.",
+          "If Codex or CI reports a blocker, use fix-pr-issues, push the fix, and restart pr-review-loop for the new head."
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pr-create/SKILL.md",
+        "sourceHash": "e960b58d886f8ba1663eb17fcf02bf4dec9826b0e71bb4074e40fe3ce311efcb",
+        "extractedAt": 1798264283871
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-pr-description",
+      "name": "pr-description",
+      "titleZh": "pr-description",
+      "description": "Use when opening or updating a GitHub PR - writes a detailed PR description that explains what changed, why it changed, how it was implemented, and how it was tested.",
+      "stage": "testing",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/pr-description",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Opening a new PR；Refreshing a stale or minimal PR description",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use when opening or updating a GitHub PR - writes a detailed PR description that explains what changed, why it changed, how it was implemented, and how it was tested.",
+        "trigger": "Opening a new PR；Refreshing a stale or minimal PR description",
+        "steps": [
+          "Discover PR context and changed files.",
+          "Extract intent from commit(s) and code changes.",
+          "Draft a structured PR body.",
+          "Apply the body to the PR.",
+          "Re-open the PR view and confirm body/labels."
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pr-description/SKILL.md",
+        "sourceHash": "26554a60eea5de496124da3dff94d270b7032afb3ec9dc6f6b089b6398ca04b2",
+        "extractedAt": 1798264283872
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-pr-review-loop",
+      "name": "pr-review-loop",
+      "titleZh": "pr-review-loop",
+      "description": "Enforce the Basic Machines GitHub PR review loop before merging. Use whenever Codex is preparing to merge, squash-merge, auto-merge, declare a PR ready, monitor Codex comments, address review feedback, or wait for Codex approval on a GitHub PR, especially when the user says \"approved\", \"merge\", \"ship\", \"PR is ready\", \"monitor Codex comments\", or \"address Codex feedback\".",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/pr-review-loop",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Resolve the PR and current head SHA.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Enforce the Basic Machines GitHub PR review loop before merging. Use whenever Codex is preparing to merge, squash-merge, auto-merge, declare a PR ready, monitor Codex comments, address review feedback, or wait for Codex approval on a GitHub PR, especially when the user says \"approved\", \"merge\", \"ship\", \"PR is ready\", \"monitor Codex comments\", or \"address Codex feedback\".",
+        "steps": [
+          "Resolve the PR and current head SHA.",
+          "Read Codex state on the latest head. Check every GitHub surface where Codex can leave state:",
+          "PR body/description reactions: the approval thumbs-up may be here.",
+          "PR issue comments: Codex posts \"Codex Review\" summaries here, including the reviewed commit.",
+          "PR reviews and inline review comments: Codex posts actionable findings here.",
+          "Review threads: unresolved, non-outdated Codex threads remain blocking across pushes. Do not infer thread state from the placement commit recorded on individual comments."
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pr-review-loop/SKILL.md",
+        "sourceHash": "60a2c4452cd8d7e0316107fec5cd6737b6034726159d516be832339a29a6fda6",
+        "extractedAt": 1798264283872
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-pull-request",
+      "name": "pull-request",
+      "titleZh": "pull-request",
+      "description": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/pull-request",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
+        "trigger": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pull-request/SKILL.md",
+        "sourceHash": "821afc162dc035ee2b65b0f12fe3c5964d77e1ca8146e7833c839c67100db8c7",
+        "extractedAt": 1798264283873
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory--agents-skills-pythonic-code",
+      "name": "pythonic-code",
+      "titleZh": "pythonic-code",
+      "description": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": ".agents/skills/pythonic-code",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
+        "trigger": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
+        "steps": [],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pythonic-code/SKILL.md",
+        "sourceHash": "04c25a2f0c03e0d595b279b1348f5074bb55f146431d825f9258a5823e51a232",
+        "extractedAt": 1798264283874
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
+      "id": "basicmachines-co-basic-memory-integrations-hermes-skill",
+      "name": "basic-memory",
+      "titleZh": "basic-memory",
+      "description": "Use the Basic Memory knowledge graph for persistent memory across sessions. Search before answering; capture decisions, meetings, and insights as notes.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "basicmachines-co",
+        "url": "https://github.com/basicmachines-co",
+        "verified": false,
+        "avatar": "https://github.com/basicmachines-co.png"
+      },
+      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
+      "subPath": "integrations/hermes/skill",
+      "stars": 5094,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 5094,
+        "forks": 425,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 88,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "[ ] Implement",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use the Basic Memory knowledge graph for persistent memory across sessions. Search before answering; capture decisions, meetings, and insights as notes.",
+        "steps": [
+          "[ ] Implement",
+          "[ ] Document"
+        ],
+        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/integrations/hermes/skill/SKILL.md",
+        "sourceHash": "abd6fa82de102b71ce67bb5809b85e80a12ce3c6d4dec4c9394602d894c502ea",
+        "extractedAt": 1798264283874
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "basicmachines-co-basic-memory"
+    },
+    {
       "id": "emqx-mqttx-skills-mqttx-cli",
       "name": "mqttx-cli",
       "titleZh": "mqttx-cli",
@@ -151269,6 +152006,683 @@
       }
     },
     {
+      "id": "davidondrej-skills-skills-4x4",
+      "name": "4x4",
+      "titleZh": "4x4",
+      "description": "Pull 16 fast decisions out of the user with 4 sets of 4 open questions, then present an implementation plan. Only for risky changes, large product decisions, or large refactors. Run when the user types /4x4. Agents may suggest it in one line but never start it on their own.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/4x4",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Load context fast. Use what's already in the thread. Skim only the files and docs that matter (scopes, ADRs, the diff). No research, no subagents.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Pull 16 fast decisions out of the user with 4 sets of 4 open questions, then present an implementation plan. Only for risky changes, large product decisions, or large refactors. Run when the user types /4x4. Agents may suggest it in one line but never start it on their own.",
+        "steps": [
+          "Load context fast. Use what's already in the thread. Skim only the files and docs that matter (scopes, ADRs, the diff). No research, no subagents.",
+          "Pick the order. Start with the set whose answers most change the others.",
+          "Pick 4 questions per set. Choose the 4 decisions with the biggest impact that only the user can make. Never ask what the code, docs, or common sense already answer. Skip anything already decided.",
+          "Show one set at a time. Never preview or list the other sets. Stop and wait. Show the next set only after the user answers.",
+          "Adapt. Rewrite later sets based on earlier answers.",
+          "Present the plan. After set 4, give plain step-by-step instructions to execute the work properly, built from their answers. Chat only. Then stop. Don't build or write docs until the user says go."
+        ],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/4x4/SKILL.md",
+        "sourceHash": "8b18c7ef2f92c12db73a3bd3004a27201d444385deb686cd71c85bd49cf431ba",
+        "extractedAt": 1798264285262
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-adr-verbatim",
+      "name": "adr-verbatim",
+      "titleZh": "adr-verbatim",
+      "description": "Record concise ADRs that preserve the user's decisions without conversational noise. Use for \"adr-verbatim\", \"new ADR\", \"document that as an ADR\", \"record this decision\", or supplied ADR wording.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/adr-verbatim",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Extract the decision the user stated or approved in the conversation. Ask only if the decision is unclear; do not require them to dictate polished wording.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Record concise ADRs that preserve the user's decisions without conversational noise. Use for \"adr-verbatim\", \"new ADR\", \"document that as an ADR\", \"record this decision\", or supplied ADR wording.",
+        "steps": [
+          "Extract the decision the user stated or approved in the conversation. Ask only if the decision is unclear; do not require them to dictate polished wording.",
+          "Use the project's established ADR location, including a previously specified repository. Do not assume the current checkout owns the ADRs. Name the file by that directory's rule (check its README or AGENTS.md); if it…",
+          "Write a short, clear ADR. Remove filler, emotional reactions, repetition, rhetorical questions, and instructions to the agent. Fix grammar and clarify references without changing the meaning, scope, conditions, or…",
+          "Check every statement against the user's decision. Remove invented requirements and unapproved agent suggestions.",
+          "Show the saved path and full ADR in a code block."
+        ],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/adr-verbatim/SKILL.md",
+        "sourceHash": "72c5c985aa35c9ff502eaa6676e0566aa5a80c8a993910116bb1beae64d8ba96",
+        "extractedAt": 1798264285262
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-anti-sleep",
+      "name": "anti-sleep",
+      "titleZh": "anti-sleep",
+      "description": "Keep a Mac awake for a set duration or while a process runs. Use only when the user explicitly invokes /anti-sleep.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/anti-sleep",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Inspect current state:",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Keep a Mac awake for a set duration or while a process runs. Use only when the user explicitly invokes /anti-sleep.",
+        "steps": [
+          "Inspect current state:",
+          "If status reports an active session and the user requested a new duration, automatically stop the old session. Never ask for confirmation.",
+          "Start the new timer for the requested duration:",
+          "In a separate tool/shell call after the start command has returned, verify:"
+        ],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/anti-sleep/SKILL.md",
+        "sourceHash": "b5f8bda0a4a6a1fc1c1e84f151e6b64826da2524593444716eec7ed909a989f0",
+        "extractedAt": 1798264285262
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-ask-then-build",
+      "name": "ask-then-build",
+      "titleZh": "ask-then-build",
+      "description": "Clarify a feature, change, or refactor through questions, then write a build prompt for another agent. Use for /ask-then-build or requests to ask questions before producing an implementation prompt.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/ask-then-build",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Clarify a feature, change, or refactor through questions, then write a build prompt for another agent. Use for /ask-then-build or requests to ask questions before producing an implementation prompt.",
+        "steps": [],
+        "example": "After the last answer, deliver ONE concise paragraph prompt for another agent. It must include, in this order:",
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/ask-then-build/SKILL.md",
+        "sourceHash": "f3d8b16fb3995021a57ab2f0f2f64f90f3da435a97e83ec370b7ca09acf1af7f",
+        "extractedAt": 1798264285262
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-backup-computer-use-2026-11-23-skills-browser-harness",
+      "name": "browser-harness",
+      "titleZh": "browser-harness",
+      "description": "Direct browser control via CDP. Use when the user wants to automate, scrape, test, or interact with web pages. Connects to the user's already-running Chrome.",
+      "stage": "testing",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills-backup/computer-use-2026-11-23/skills/browser-harness",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Direct browser control via CDP. Use when the user wants to automate, scrape, test, or interact with web pages. Connects to the user's already-running Chrome.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Direct browser control via CDP. Use when the user wants to automate, scrape, test, or interact with web pages. Connects to the user's already-running Chrome.",
+        "trigger": "Direct browser control via CDP. Use when the user wants to automate, scrape, test, or interact with web pages. Connects to the user's already-running Chrome.",
+        "steps": [
+          "Invoke as browser-harness — it's on $PATH. No cd, no uv run.",
+          "First navigation is newtab(url), not gotourl(url) — goto runs in the user's active tab and clobbers their work."
+        ],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills-backup/computer-use-2026-11-23/skills/browser-harness/SKILL.md",
+        "sourceHash": "46dfe87e0cb68488e692ea47498c3116def8040ae450f0d274438821e1bd7c96",
+        "extractedAt": 1798264285259
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-backup-computer-use-2026-11-23-skills-browser-use",
+      "name": "browser-use",
+      "titleZh": "browser-use",
+      "description": "Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills-backup/computer-use-2026-11-23/skills/browser-use",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Invoke as browser-use. Use heredocs for multi-line commands.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work.",
+        "steps": [
+          "Invoke as browser-use. Use heredocs for multi-line commands.",
+          "Helpers are pre-imported. run.py calls ensuredaemon() before exec.",
+          "First navigation for a task is newtab(url), not gotourl(url). The daemon preserves the attached tab across separate CLI invocations, so do not call newtab() again in every script.",
+          "Keep one working tab per task/site. Before opening another, inspect currenttab() and listtabs() and use switchtab() to reuse a matching tab. Do not leave duplicate tabs on the same URL or close tabs you did not create.",
+          "newtab() and switchtab() attach and move the horse marker without changing Chrome's visible tab. Screenshots and normal CDP input work in the background; call activatetab(target) only when the user explicitly asks or a…",
+          "Set BHTABMARKER=0 before starting the daemon to leave page titles unchanged. The horse marker remains enabled by default."
+        ],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills-backup/computer-use-2026-11-23/skills/browser-use/SKILL.md",
+        "sourceHash": "58d07219a900116242ce948253bf1d6ebd84d9a5b0743e3e1e5609f0f8296a51",
+        "extractedAt": 1798264285260
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-backup-computer-use-2026-11-23-skills-codex-computer-use",
+      "name": "codex-computer-use",
+      "titleZh": "codex-computer-use",
+      "description": "Use only when the user explicitly invokes this skill for human-style UI QA or click-heavy setup, such as testing components and user flows or configuring Google Cloud Console. Delegate the manual clicking and back-and-forth to Codex Computer Use.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills-backup/computer-use-2026-11-23/skills/codex-computer-use",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use only when the user explicitly invokes this skill for human-style UI QA or click-heavy setup, such as testing components and user flows or configuring Google Cloud Console. Delegate the manual clicking and back-and-forth to Codex Computer Use.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills-backup/computer-use-2026-11-23/skills/codex-computer-use/SKILL.md",
+        "sourceHash": "ec64ccc6ed93f5b09fafdbb4f78e69238d7d1b5d439eb5623ee1142432520eb9",
+        "extractedAt": 1798264285261
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-backup-computer-use-2026-11-23-skills-codex-cu",
+      "name": "codex-cu",
+      "titleZh": "codex-cu",
+      "description": "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills-backup/computer-use-2026-11-23/skills/codex-cu",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken.",
+        "trigger": "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills-backup/computer-use-2026-11-23/skills/codex-cu/SKILL.md",
+        "sourceHash": "b7f3933e10821570280f3970ba1458a7ec60dbc1c526040c0d38a8f9cb4f10b6",
+        "extractedAt": 1798264285261
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-backup-computer-use-2026-11-23-skills-cua-driver",
+      "name": "cua-driver",
+      "titleZh": "cua-driver",
+      "description": "Use Cua Driver for desktop or browser tasks that are awkward or unavailable through Bash/APIs, or when the user explicitly wants GUI interaction: app testing, visual bug reproduction, form filling, calendar entry, screenshots, and demo recording. Also covers Cua setup; not OpenAI Codex Computer Use or web research.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills-backup/computer-use-2026-11-23/skills/cua-driver",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use Cua Driver for desktop or browser tasks that are awkward or unavailable through Bash/APIs, or when the user explicitly wants GUI interaction: app testing, visual bug reproduction, form filling, calendar entry, screenshots, and demo recording. Also covers Cua setup; not OpenAI Codex Computer Use or web research.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills-backup/computer-use-2026-11-23/skills/cua-driver/SKILL.md",
+        "sourceHash": "0fdff8550306b9b6171d64a501293e4d80bcde7db0f019dac5127dc27eec8fb0",
+        "extractedAt": 1798264285261
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-bb-cli",
+      "name": "bb-cli",
+      "titleZh": "bb-cli",
+      "description": "Use this when controlling bb. The bb CLI inspects and manages threads, environments, projects, machines, providers, skills, plugins, settings, terminals, and other BB services.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/bb-cli",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Use this when controlling bb. The bb CLI inspects and manages threads, environments, projects, machines, providers, skills, plugins, settings, terminals, and other BB services.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/bb-cli/SKILL.md",
+        "sourceHash": "ce194029318b49f499f63b8e68c66ad1664288fb713281b19b5a8b89b713940d",
+        "extractedAt": 1798264285263
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-bb-plugins",
+      "name": "bb-plugins",
+      "titleZh": "bb-plugins",
+      "description": "Build, install, and debug bb plugins. Use when the user wants a bb plugin, a sidebar panel, a bb CLI subcommand, an agent tool, a theme, a provider, or to extend bb itself. For running threads and the core bb CLI, use bb-cli instead.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/bb-plugins",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Build, install, and debug bb plugins. Use when the user wants a bb plugin, a sidebar panel, a bb CLI subcommand, an agent tool, a theme, a provider, or to extend bb itself. For running threads and the core bb CLI, use bb-cli instead.",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Build, install, and debug bb plugins. Use when the user wants a bb plugin, a sidebar panel, a bb CLI subcommand, an agent tool, a theme, a provider, or to extend bb itself. For running threads and the core bb CLI, use bb-cli instead.",
+        "trigger": "Build, install, and debug bb plugins. Use when the user wants a bb plugin, a sidebar panel, a bb CLI subcommand, an agent tool, a theme, a provider, or to extend bb itself. For running threads and the core bb CLI, use bb-cli instead.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/bb-plugins/SKILL.md",
+        "sourceHash": "70eff09b88ffd029ff0f134d879fa0f6a39f5afbd5dae4c14fed7272257ff0d2",
+        "extractedAt": 1798264285263
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-before-building",
+      "name": "before-building",
+      "titleZh": "before-building",
+      "description": "Fire the moment the user proposes a build. Instantly surface the 1-3 consequential choices hidden in their idea. Can also be invoked with /before-building.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/before-building",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Fire the moment the user proposes a build. Instantly surface the 1-3 consequential choices hidden in their idea. Can also be invoked with /before-building.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/before-building/SKILL.md",
+        "sourceHash": "311dc762c6bdf92911ffb0c25eaeeaa739194096d623a8407c00022b2377d780",
+        "extractedAt": 1798264285263
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-better-prompt",
+      "name": "better-prompt",
+      "titleZh": "better-prompt",
+      "description": "Rewrite a prompt into a deeper version of the same task, the way a top professional would approach it. Use only when explicitly invoked with /better-prompt.",
+      "stage": "delivery",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/better-prompt",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Rewrite a prompt into a deeper version of the same task, the way a top professional would approach it. Use only when explicitly invoked with /better-prompt.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/better-prompt/SKILL.md",
+        "sourceHash": "2c40a34a0fedb068f707842f0e41ea1accddcdbbfd62e7092b9292ccf77ba84f",
+        "extractedAt": 1798264285264
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-boat",
+      "name": "boat",
+      "titleZh": "boat",
+      "description": "Manage Boat (boat.dev, formerly Box by Ascii) cloud sandboxes via API, CLI, and SSH. Use for provisioning, environments, secrets, templates, snapshots, stop/resume/fork, or running BB and coding agents on Boat.",
+      "stage": "coding",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/boat",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Manage Boat (boat.dev, formerly Box by Ascii) cloud sandboxes via API, CLI, and SSH. Use for provisioning, environments, secrets, templates, snapshots, stop/resume/fork, or running BB and coding agents on Boat.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/boat/SKILL.md",
+        "sourceHash": "84738f2595124985a783440b5be86dbb3d18d0357502d0b723173f8acaa58fd3",
+        "extractedAt": 1798264285265
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
+      "id": "davidondrej-skills-skills-cmux",
+      "name": "cmux",
+      "titleZh": "cmux",
+      "description": "Control the cmux macOS terminal app: workspaces, panes, surfaces, browsers, notifications, settings, and hooks. Use only when the user explicitly names cmux. Read before running any cmux command.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "davidondrej",
+        "url": "https://github.com/davidondrej",
+        "verified": false,
+        "avatar": "https://github.com/davidondrej.png"
+      },
+      "gitUrl": "https://github.com/davidondrej/skills",
+      "subPath": "skills/cmux",
+      "stars": 4448,
+      "halowakeScore": 100,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4448,
+        "forks": 628,
+        "lastCommitDaysAgo": 0,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Control the cmux macOS terminal app: workspaces, panes, surfaces, browsers, notifications, settings, and hooks. Use only when the user explicitly names cmux. Read before running any cmux command.",
+        "steps": [],
+        "sourceUrl": "https://github.com/davidondrej/skills/blob/HEAD/skills/cmux/SKILL.md",
+        "sourceHash": "57dae426aabc7bf7a1501996b41ef7bf192c9312ec53106eb40c08d9a7a1256c",
+        "extractedAt": 1798264285265
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "davidondrej-skills"
+    },
+    {
       "id": "microsoft-flint-chart-agent-skills-flint-board-author",
       "name": "flint-board-author",
       "titleZh": "flint-board-author",
@@ -153293,6 +154707,49 @@
       }
     },
     {
+      "id": "muxuuu-serenity-skill-root",
+      "name": "serenity-skill",
+      "titleZh": "serenity-skill",
+      "description": "Research technology and advanced-manufacturing investments using Serenity-inspired supply-chain bottleneck analysis. Use for theme scans, company thesis challenges, candidate comparisons, or learning this method. Prioritize A-shares unless another market is requested. Return research priorities, dated evidence, profit implications, and conditions that would change the judgment.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "muxuuu",
+        "url": "https://github.com/muxuuu",
+        "verified": false,
+        "avatar": "https://github.com/muxuuu.png"
+      },
+      "gitUrl": "https://github.com/muxuuu/serenity-skill",
+      "stars": 4226,
+      "halowakeScore": 95,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 4226,
+        "forks": 643,
+        "lastCommitDaysAgo": 75,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Research technology and advanced-manufacturing investments using Serenity-inspired supply-chain bottleneck analysis. Use for theme scans, company thesis challenges, candidate comparisons, or learning this method. Prioritize A-shares unless another market is requested. Return research priorities, dated evidence, profit implications, and conditions that would change the judgment.",
+        "steps": [],
+        "example": "A-share AI semiconductor scan: a dated research case.",
+        "sourceUrl": "https://github.com/muxuuu/serenity-skill/blob/HEAD/SKILL.md",
+        "sourceHash": "068d0b89859b17f51921d0c69a678b52fe8055e0260f914d59efa53c25fa68c8",
+        "extractedAt": 1798264286251
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "muxuuu-serenity-skill"
+    },
+    {
       "id": "copilotkit-opengenerativeui-apps-agent-skills-advanced-visualization",
       "name": "advanced-visualization",
       "titleZh": "advanced-visualization",
@@ -153421,6 +154878,49 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "copilotkit-opengenerativeui"
+    },
+    {
+      "id": "lirantal-nodejs-cli-apps-best-practices-skills-nodejs-cli-best-practices",
+      "name": "nodejs-cli-best-practices",
+      "titleZh": "nodejs-cli-best-practices",
+      "description": "Guide and audit Node.js CLI application development against 41 established best practices covering UX, distribution, interoperability, accessibility, testing, error handling, development setup, analytics, versioning, and security. Use this skill when building, extending, reviewing, or scaffolding a Node.js CLI — including when someone says \"audit my CLI\", \"review my CLI code\", \"I'm building a CLI tool\", or asks about adding argument parsing, help output, shell completion/autocomplete, error handling, color output, STDIN, --json flags, exit codes, --version flags, or npm publishing. Applies even when best practices are not explicitly mentioned. Also trigger for \"how should I implement X in my CLI\" or \"what's the right way to do Y in a Node.js CLI\". Do NOT use for Node.js backend or API development with no CLI entry point.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "lirantal",
+        "url": "https://github.com/lirantal",
+        "verified": false,
+        "avatar": "https://github.com/lirantal.png"
+      },
+      "gitUrl": "https://github.com/lirantal/nodejs-cli-apps-best-practices",
+      "subPath": "skills/nodejs-cli-best-practices",
+      "stars": 4164,
+      "halowakeScore": 99,
+      "badge": "trending",
+      "metrics": {
+        "githubStars": 4164,
+        "forks": 165,
+        "lastCommitDaysAgo": 34,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Guide and audit Node.js CLI application development against 41 established best practices covering UX, distribution, interoperability, accessibility, testing, error handling, development setup, analytics, versioning, and security. Use this skill when building, extending, reviewing, or scaffolding a Node.js CLI — including when someone says \"audit my CLI\", \"review my CLI code\", \"I'm building a CLI…",
+        "steps": [],
+        "sourceUrl": "https://github.com/lirantal/nodejs-cli-apps-best-practices/blob/HEAD/skills/nodejs-cli-best-practices/SKILL.md",
+        "sourceHash": "3921087ee614cc48258aa5e34e99cfc9ed38b2858762ae0a7521d63b2d7a7326",
+        "extractedAt": 1798264282405
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "lirantal-nodejs-cli-apps-best-practices"
     },
     {
       "id": "kkkkhazix-human-writing-human-writing",
@@ -154202,741 +155702,6 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "nexu-io-opengame"
-    },
-    {
-      "id": "lirantal-nodejs-cli-apps-best-practices-skills-nodejs-cli-best-practices",
-      "name": "nodejs-cli-best-practices",
-      "titleZh": "nodejs-cli-best-practices",
-      "description": "Guide and audit Node.js CLI application development against 41 established best practices covering UX, distribution, interoperability, accessibility, testing, error handling, development setup, analytics, versioning, and security. Use this skill when building, extending, reviewing, or scaffolding a Node.js CLI — including when someone says \"audit my CLI\", \"review my CLI code\", \"I'm building a CLI tool\", or asks about adding argument parsing, help output, shell completion/autocomplete, error handling, color output, STDIN, --json flags, exit codes, --version flags, or npm publishing. Applies even when best practices are not explicitly mentioned. Also trigger for \"how should I implement X in my CLI\" or \"what's the right way to do Y in a Node.js CLI\". Do NOT use for Node.js backend or API development with no CLI entry point.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "lirantal",
-        "url": "https://github.com/lirantal",
-        "verified": false,
-        "avatar": "https://github.com/lirantal.png"
-      },
-      "gitUrl": "https://github.com/lirantal/nodejs-cli-apps-best-practices",
-      "subPath": "skills/nodejs-cli-best-practices",
-      "stars": 4133,
-      "halowakeScore": 91,
-      "badge": "security",
-      "metrics": {
-        "githubStars": 4133,
-        "forks": 163,
-        "lastCommitDaysAgo": 94,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Guide and audit Node.js CLI application development against 41 established best practices covering UX, distribution, interoperability, accessibility, testing, error handling, development setup, analytics, versioning, and security. Use this skill when building, extending, reviewing, or scaffolding a Node.js CLI — including when someone says \"audit my CLI\", \"review my CLI code\", \"I'm building a CLI…",
-        "steps": [],
-        "sourceUrl": "https://github.com/lirantal/nodejs-cli-apps-best-practices/blob/HEAD/skills/nodejs-cli-best-practices/SKILL.md",
-        "sourceHash": "3921087ee614cc48258aa5e34e99cfc9ed38b2858762ae0a7521d63b2d7a7326",
-        "extractedAt": 1791697542559
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "lirantal-nodejs-cli-apps-best-practices"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-adversarial-review",
-      "name": "adversarial-review",
-      "titleZh": "adversarial-review",
-      "description": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging. Report-only — never auto-applies fixes.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/adversarial-review",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging.…",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging.…",
-        "trigger": "Cross-vendor adversarial code review of the current branch. Two different model families (Claude + Codex/GPT) review the diff independently, then try to refute each other's findings; survivors are reported by confidence. Runs from either Claude Code or Codex. Use when the user asks for an adversarial review, a cross-model / second-opinion review, or wants high-confidence findings before merging.…",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/adversarial-review/SKILL.md",
-        "sourceHash": "5171d85fef990ee990a3365c3172a8c69e36374d54b2c1c26d683472bd7a92bf",
-        "extractedAt": 1791697543911
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-cmux",
-      "name": "cmux",
-      "titleZh": "cmux",
-      "description": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/cmux",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
-        "trigger": "End-user control of cmux topology and routing (windows, workspaces, panes/surfaces, focus, moves, reorder, identify, trigger flash). Use when automation needs deterministic placement and navigation in a multi-pane cmux layout.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux/SKILL.md",
-        "sourceHash": "f9343b1e05a2560cee8e4141fd7f5038e0dfd5f6d8c67ca9c7b9c27f64b84506",
-        "extractedAt": 1791697543912
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-cmux-markdown",
-      "name": "cmux-markdown",
-      "titleZh": "cmux-markdown",
-      "description": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/cmux-markdown",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
-        "trigger": "Open markdown files in a formatted viewer panel with live reload. Use when you need to display plans, documentation, or notes alongside the terminal with rich rendering (headings, code blocks, tables, lists).",
-        "steps": [
-          "Write the full plan file first, then open it, so the panel never shows a partially written file. After that, overwrite or append freely: each write triggers a re-render, and atomic replacement (editor saves, sed -i, VS…",
-          "To instruct coding agents in a project, add to its AGENTS.md:"
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux-markdown/SKILL.md",
-        "sourceHash": "6ca591db043b5dd3db79f637431e28a26712a0fdae7fb3055a40df72ab8793d1",
-        "extractedAt": 1791697543911
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-cmux-settings",
-      "name": "cmux-settings",
-      "titleZh": "cmux-settings",
-      "description": "View and edit cmux settings in ~/.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set <something> in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux shortcut'.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/cmux-settings",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "View and edit cmux settings in /.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux…",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "View and edit cmux settings in /.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux…",
-        "trigger": "View and edit cmux settings in /.config/cmux/cmux.json. Use when the user wants to change cmux preferences (appearance, sidebar, notifications, automation, browser, shortcuts), set a value by JSON path, validate the file, open it in an editor, or look up which keys cmux recognizes. Triggers on '/cmux-settings', 'change cmux setting', 'set in cmux', 'cmux config', 'cmux.json', or 'rebind a cmux…",
-        "steps": [
-          "Look up the key when the user named a setting in plain English:",
-          "Set it. JSON literals must be valid JSON.",
-          "Read back and cmux-settings validate.",
-          "Tell the user it auto-reloaded, and that cmux-settings unset reverts it."
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux-settings/SKILL.md",
-        "sourceHash": "86cecd66eaa175e7c48963c1e124c30c6aa3d410e8169dbdb0baff00b175e25c",
-        "extractedAt": 1791697543912
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-cmux-workspace",
-      "name": "cmux-workspace",
-      "titleZh": "cmux-workspace",
-      "description": "Work inside the current cmux workspace and terminal. Use for cmux workspace, current workspace, caller surface, panes, surfaces, socket targeting, and non-interfering cmux automation.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/cmux-workspace",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Work inside the current cmux workspace and terminal. Use for cmux workspace, current workspace, caller surface, panes, surfaces, socket targeting, and non-interfering cmux automation.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/cmux-workspace/SKILL.md",
-        "sourceHash": "1c8e787a74c4694a4c392cf0ddff526af7d9f115f745e5d4c1c1d1328cf31c1c",
-        "extractedAt": 1791697543912
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-code-review",
-      "name": "code-review",
-      "titleZh": "code-review",
-      "description": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/code-review",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
-        "trigger": "Use when reviewing Basic Machines code for house style, architecture risk, pre-merge hardening, or whether a change fits basic-memory/basic-memory-cloud conventions.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/code-review/SKILL.md",
-        "sourceHash": "b57ca19f2ddb40387bc0aad5a4e39045083163a7089bac2af62a6cc286183a0e",
-        "extractedAt": 1791697543913
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-fix-pr-issues",
-      "name": "fix-pr-issues",
-      "titleZh": "fix-pr-issues",
-      "description": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/fix-pr-issues",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
-        "trigger": "Use when addressing Basic Memory pull request feedback, failed checks, or Codex review blockers, then re-running the latest-head review gate.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/fix-pr-issues/SKILL.md",
-        "sourceHash": "1c2660e2d8741f2de24f4b596fe5c76d21d5becef4ed0ae7eb77b65c7fcef08f",
-        "extractedAt": 1791697543913
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-infographics",
-      "name": "infographics",
-      "titleZh": "infographics",
-      "description": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/infographics",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
-        "trigger": "Use when generating Basic Memory PR, changelog, release, or weekly images from Codex.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/infographics/SKILL.md",
-        "sourceHash": "704f6586608a1c412ab442e4ccfec45598755f226fad364fa325e00b1545a25b",
-        "extractedAt": 1791697543913
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-instrumentation",
-      "name": "instrumentation",
-      "titleZh": "instrumentation",
-      "description": "Add Pydantic Logfire observability to applications. Use this skill whenever the user asks to \"add logfire\", \"instrument with logfire\", \"add observability\", \"add tracing\", \"configure logfire\", \"add monitoring\", or mentions Logfire in any context. Supports Python, JavaScript/TypeScript, and Rust. Also use when adding logging, tracing, or metrics to a project - Logfire is the recommended approach. Even if the user just says \"add logging\" or \"I want to see what my app is doing\", consider suggesting Logfire.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/instrumentation",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Invoke this skill when:；User asks to \"add logfire\", \"add observability\", \"add tracing\", or \"add monitoring\"",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Add Pydantic Logfire observability to applications. Use this skill whenever the user asks to \"add logfire\", \"instrument with logfire\", \"add observability\", \"add tracing\", \"configure logfire\", \"add monitoring\", or mentions Logfire in any context. Supports Python, JavaScript/TypeScript, and Rust. Also use when adding logging, tracing, or metrics to a project - Logfire is the recommended approach.…",
-        "trigger": "Invoke this skill when:；User asks to \"add logfire\", \"add observability\", \"add tracing\", or \"add monitoring\"",
-        "steps": [
-          "Python: Read pyproject.toml or requirements.txt. Common instrumentable libraries: FastAPI, httpx, asyncpg, SQLAlchemy, psycopg, Redis, Celery, Django, Flask, requests, PydanticAI.",
-          "JavaScript/TypeScript: Read package.json. Common frameworks: Express, Next.js, Fastify. Also check for Cloudflare Workers or Deno.",
-          "Rust: Read Cargo.toml."
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/instrumentation/SKILL.md",
-        "sourceHash": "20d97e2fe98f68673793057e5444500879744abe293f720120fd9400a6a8f2d1",
-        "extractedAt": 1791697543913
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-pr-create",
-      "name": "pr-create",
-      "titleZh": "pr-create",
-      "description": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/pr-create",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
-        "trigger": "Use when explicitly creating or updating a Basic Memory pull request. This compatibility entry point delegates the full workflow to pull-request and the latest-head Codex gate to pr-review-loop.",
-        "steps": [
-          "Read and follow pull-request for branch hygiene, validation, pushing, and PR creation or reuse.",
-          "Read and follow pr-description when creating or materially updating the PR body.",
-          "Confirm commits are signed off, the title follows the repository's semantic PR-title format, and the validation appropriate to the changed surface has passed.",
-          "Push the branch and create or reuse the PR. Do not enable auto-merge.",
-          "Read and follow pr-review-loop on the latest head SHA. Green CI alone is not approval.",
-          "If Codex or CI reports a blocker, use fix-pr-issues, push the fix, and restart pr-review-loop for the new head."
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pr-create/SKILL.md",
-        "sourceHash": "e960b58d886f8ba1663eb17fcf02bf4dec9826b0e71bb4074e40fe3ce311efcb",
-        "extractedAt": 1791697543914
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-pr-description",
-      "name": "pr-description",
-      "titleZh": "pr-description",
-      "description": "Use when opening or updating a GitHub PR - writes a detailed PR description that explains what changed, why it changed, how it was implemented, and how it was tested.",
-      "stage": "testing",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/pr-description",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Opening a new PR；Refreshing a stale or minimal PR description",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use when opening or updating a GitHub PR - writes a detailed PR description that explains what changed, why it changed, how it was implemented, and how it was tested.",
-        "trigger": "Opening a new PR；Refreshing a stale or minimal PR description",
-        "steps": [
-          "Discover PR context and changed files.",
-          "Extract intent from commit(s) and code changes.",
-          "Draft a structured PR body.",
-          "Apply the body to the PR.",
-          "Re-open the PR view and confirm body/labels."
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pr-description/SKILL.md",
-        "sourceHash": "26554a60eea5de496124da3dff94d270b7032afb3ec9dc6f6b089b6398ca04b2",
-        "extractedAt": 1791697543915
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-pr-review-loop",
-      "name": "pr-review-loop",
-      "titleZh": "pr-review-loop",
-      "description": "Enforce the Basic Machines GitHub PR review loop before merging. Use whenever Codex is preparing to merge, squash-merge, auto-merge, declare a PR ready, monitor Codex comments, address review feedback, or wait for Codex approval on a GitHub PR, especially when the user says \"approved\", \"merge\", \"ship\", \"PR is ready\", \"monitor Codex comments\", or \"address Codex feedback\".",
-      "stage": "requirement",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/pr-review-loop",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Resolve the PR and current head SHA.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Enforce the Basic Machines GitHub PR review loop before merging. Use whenever Codex is preparing to merge, squash-merge, auto-merge, declare a PR ready, monitor Codex comments, address review feedback, or wait for Codex approval on a GitHub PR, especially when the user says \"approved\", \"merge\", \"ship\", \"PR is ready\", \"monitor Codex comments\", or \"address Codex feedback\".",
-        "steps": [
-          "Resolve the PR and current head SHA.",
-          "Read Codex state on the latest head. Check every GitHub surface where Codex can leave state:",
-          "PR body/description reactions: the approval thumbs-up may be here.",
-          "PR issue comments: Codex posts \"Codex Review\" summaries here, including the reviewed commit.",
-          "PR reviews and inline review comments: Codex posts actionable findings here.",
-          "Review threads: unresolved, non-outdated Codex threads remain blocking across pushes. Do not infer thread state from the placement commit recorded on individual comments."
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pr-review-loop/SKILL.md",
-        "sourceHash": "60a2c4452cd8d7e0316107fec5cd6737b6034726159d516be832339a29a6fda6",
-        "extractedAt": 1791697543915
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-pull-request",
-      "name": "pull-request",
-      "titleZh": "pull-request",
-      "description": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/pull-request",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
-        "trigger": "Drive GitHub pull request work end to end. Use when Codex is asked to open, update, describe, push to, monitor, review, address comments on, declare ready, or merge a PR. Covers branch hygiene, PR descriptions with why/what/testing/risk, CI checks, Codex review-loop monitoring, comment handling, and the final merge gate.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pull-request/SKILL.md",
-        "sourceHash": "821afc162dc035ee2b65b0f12fe3c5964d77e1ca8146e7833c839c67100db8c7",
-        "extractedAt": 1791697543916
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory--agents-skills-pythonic-code",
-      "name": "pythonic-code",
-      "titleZh": "pythonic-code",
-      "description": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
-      "stage": "coding",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": ".agents/skills/pythonic-code",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
-        "trigger": "Write, refactor, and review Python for clarity, explicit behavior, local reasoning, strong types, constructive domain modeling, and minimal abstraction. Use when creating or changing nontrivial Python, simplifying object-heavy, helper-heavy, or overly procedural code, evaluating whether code is Pythonic, or reviewing Python maintainability in Basic Memory repositories.",
-        "steps": [],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/.agents/skills/pythonic-code/SKILL.md",
-        "sourceHash": "04c25a2f0c03e0d595b279b1348f5074bb55f146431d825f9258a5823e51a232",
-        "extractedAt": 1791697543917
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
-    },
-    {
-      "id": "basicmachines-co-basic-memory-integrations-hermes-skill",
-      "name": "basic-memory",
-      "titleZh": "basic-memory",
-      "description": "Use the Basic Memory knowledge graph for persistent memory across sessions. Search before answering; capture decisions, meetings, and insights as notes.",
-      "stage": "delivery",
-      "category": "Community",
-      "author": {
-        "name": "basicmachines-co",
-        "url": "https://github.com/basicmachines-co",
-        "verified": false,
-        "avatar": "https://github.com/basicmachines-co.png"
-      },
-      "gitUrl": "https://github.com/basicmachines-co/basic-memory",
-      "subPath": "integrations/hermes/skill",
-      "stars": 4132,
-      "halowakeScore": 98,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4132,
-        "forks": 307,
-        "lastCommitDaysAgo": 0,
-        "issueCloseRate": 88,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "[ ] Implement",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Use the Basic Memory knowledge graph for persistent memory across sessions. Search before answering; capture decisions, meetings, and insights as notes.",
-        "steps": [
-          "[ ] Implement",
-          "[ ] Document"
-        ],
-        "sourceUrl": "https://github.com/basicmachines-co/basic-memory/blob/HEAD/integrations/hermes/skill/SKILL.md",
-        "sourceHash": "96ec2f0f8ef5a239b1a02942856f9823ce1ad5a0f974e94a8c4da11614c615da",
-        "extractedAt": 1794294985988
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "basicmachines-co-basic-memory"
     },
     {
       "id": "anhao-ai-pose-gallery-zh-skills-pose-reference-all",
@@ -157384,49 +158149,6 @@
       "sourceId": "leonxlnx-unlazy"
     },
     {
-      "id": "muxuuu-serenity-skill-root",
-      "name": "serenity-skill",
-      "titleZh": "serenity-skill",
-      "description": "Research technology and advanced-manufacturing investments using Serenity-inspired supply-chain bottleneck analysis. Use for theme scans, company thesis challenges, candidate comparisons, or learning this method. Prioritize A-shares unless another market is requested. Return research priorities, dated evidence, profit implications, and conditions that would change the judgment.",
-      "stage": "design",
-      "category": "Community",
-      "author": {
-        "name": "muxuuu",
-        "url": "https://github.com/muxuuu",
-        "verified": false,
-        "avatar": "https://github.com/muxuuu.png"
-      },
-      "gitUrl": "https://github.com/muxuuu/serenity-skill",
-      "stars": 4061,
-      "halowakeScore": 99,
-      "badge": "trending",
-      "metrics": {
-        "githubStars": 4061,
-        "forks": 626,
-        "lastCommitDaysAgo": 24,
-        "issueCloseRate": 95,
-        "securityAuditPassed": true
-      },
-      "tags": [
-        "agent",
-        "skill"
-      ],
-      "recommendedWith": [],
-      "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
-      "usageGuide": {
-        "extractorVersion": 3,
-        "summary": "Research technology and advanced-manufacturing investments using Serenity-inspired supply-chain bottleneck analysis. Use for theme scans, company thesis challenges, candidate comparisons, or learning this method. Prioritize A-shares unless another market is requested. Return research priorities, dated evidence, profit implications, and conditions that would change the judgment.",
-        "steps": [],
-        "example": "A-share AI semiconductor scan: a dated research case.",
-        "sourceUrl": "https://github.com/muxuuu/serenity-skill/blob/HEAD/SKILL.md",
-        "sourceHash": "068d0b89859b17f51921d0c69a678b52fe8055e0260f914d59efa53c25fa68c8",
-        "extractedAt": 1791697546041
-      },
-      "compatibleAgents": [],
-      "isBundle": false,
-      "sourceId": "muxuuu-serenity-skill"
-    },
-    {
       "id": "ginobefun-bestblogs-skills-bestblogs-brief",
       "name": "bestblogs-brief",
       "titleZh": "bestblogs-brief",
@@ -157459,11 +158181,11 @@
       "howToUse": "未收录触发条件。请查看来源仓库中的 SKILL.md，并按原作者说明使用。",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use this skill when the user asks about today's daily brief, morning digest, or BestBlogs highlights. Triggers include \"今天早报 / 今日早报 / BestBlogs 早报 / 今天有啥好文 / 今日精选 / 给我看早报\", \"today's brief\", \"today's digest\", \"BestBlogs morning brief\", \"today's highlights on BestBlogs\", \"what's in today's brief\". Invokes the bestblogs CLI.",
+        "summary": "Use this skill when the user asks about today's daily brief, morning digest, or BestBlogs highlights. Triggers include \"今天早报 / 今日早报 / BestBlogs AI 早报 / 读见早报 / 我的早报 / BestBlogs 早报 / 今天有啥好文 / 今日精选 / 给我看早报\", \"today's brief\", \"today's digest\", \"BestBlogs morning brief\", \"today's highlights on BestBlogs\", \"what's in today's brief\". Invokes the bestblogs CLI.",
         "steps": [],
         "sourceUrl": "https://github.com/ginobefun/BestBlogs/blob/HEAD/skills/bestblogs-brief/SKILL.md",
-        "sourceHash": "7144fba4e1e887c09c92029a06133aff89fd7cbf9438ead66233ae3ff927bf09",
-        "extractedAt": 1791722936362
+        "sourceHash": "42b6e265ce3878a9b9b7dd7ae73bb866e5ee9e71dfe5b4ffce98e6ec4e28a4f3",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -157548,8 +158270,8 @@
         "summary": "Use this skill when the user wants to find today's most worth-reading content from BestBlogs, browse personalized feeds, check trending items, search specific topics, or explore curated newsletters. Triggers include \"今天有什么值得读的 / BestBlogs 推荐 / 本周 BestBlogs 热趋 / 搜一下 AI coding / 看关注源的最新 / 最近有什么好周刊\", \"what's worth reading today\", \"bestblogs trending this week\", \"bestblogs discover\", \"search…",
         "steps": [],
         "sourceUrl": "https://github.com/ginobefun/BestBlogs/blob/HEAD/skills/bestblogs-discover/SKILL.md",
-        "sourceHash": "ec340e1ec23e57f50f6cda177694a9b9bd0e29a764d97e0bef2070bd0185c0fa",
-        "extractedAt": 1791722936363
+        "sourceHash": "3628b8a73b5ad45cd5ac1969e408d47b9887629bf0805b8999c8b6a171af816f",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -157591,8 +158313,8 @@
         "summary": "Use this skill when the user wants to understand the \"why\" behind BestBlogs recommendations — view their interest profile summary, see which followed sources are driving their daily brief, or inspect the score breakdown of a specific resource. Triggers include \"BestBlogs 为什么推这条 / 看我的画像 / 我关注的源哪些最有价值 / 这篇文章评分多少\", \"why did BestBlogs recommend this\", \"which of my followed sources contribute most\",…",
         "steps": [],
         "sourceUrl": "https://github.com/ginobefun/BestBlogs/blob/HEAD/skills/bestblogs-explain/SKILL.md",
-        "sourceHash": "7e0baf252638466ef5cc0dda0fa2b1c7851b3e24435ca19fb10f51904df6376f",
-        "extractedAt": 1791722936363
+        "sourceHash": "1cf460e8053abef441c670bb9b805d57d2998c275574bc0305048075b6e81bea",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -329238,19 +329960,19 @@
       "howToUse": "Use to persist progress: player stats, inventory, world flags, settings, positions — across sessions and game updates.；Use to design save slots, quicksave/autosave, and crash-safe writes.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Design save/load for game state — choosing what to serialize, file formats, save slots, atomic crash-safe writes, schema versioning and migration, and autosave. Engine-neutral. Use when the user mentions save system, save/load, game state persistence, save slots, autosave, save file corruption, or migrating old saves to a new version.",
-        "trigger": "Use to persist progress: player stats, inventory, world flags, settings, positions — across sessions and game updates.；Use to design save slots, quicksave/autosave, and crash-safe writes.",
+        "summary": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not for Roblox DataStores (roblox-datastores), data assets (godot-resources, unity-scriptableobjects) or genre save screens (rpg, visual-novel).",
+        "trigger": "Persisting progress: stats, inventory ids, world flags, settings, positions, seeds.；Save slots, quicksave, autosave, crash-safe writes, backups.",
         "steps": [
-          "Decide what state is authoritative. Save the data (hp, position, seed, unlocked flags), not engine objects or scene nodes. You will reconstruct objects from data on load — never serialize live node references.",
-          "Define a versioned schema. Every save embeds a version integer. This is the single most important field for a game you intend to patch.",
-          "Pick a format. JSON/text for readability and debuggability; a binary format for size/speed or mild tamper-resistance. Start with JSON.",
-          "Write atomically. Serialize to a temp file, flush, then rename over the real file. A crash leaves either the old save or the new one — never a half-written one.",
-          "Load defensively. Read version → migrate up to current → validate → instantiate. Keep a backup of the last good save and fall back on parse error.",
-          "Autosave on safe boundaries (level change, checkpoint), throttled, and to a separate slot so it can't clobber a manual save."
+          "Find what exists. Grep for the current save code (FileAccess, ConfigFile, ResourceSaver, PlayerPrefs, SaveGameToSlot, persistentDataPath) and any shipped saves. If players already have saves, every change below needs a…",
+          "Save data, not objects. Ids, numbers, flags and the RNG seed; rebuild nodes and objects from that data on load. Live references and node paths do not survive a refactor.",
+          "Stamp an integer version in every save from the first release.",
+          "Start with JSON (readable, diffable, easy to migrate); move to binary only for size or speed you have measured.",
+          "Write atomically: temp file, keep the previous save as .bak, rename into place.",
+          "Load defensively: parse, read version, refuse newer saves, migrate older ones step by step, validate, then apply. Fall back to the backup on failure and tell the player."
         ],
         "sourceUrl": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/HEAD/skills/disciplines/save-systems/SKILL.md",
-        "sourceHash": "17a7e580cdb8ee2fe654fe1b2d9ba3066c57ef1ea6a8cd9cc69141ebaea16224",
-        "extractedAt": 1794205533616
+        "sourceHash": "38d5dbe0a58cedd4fbcb81eb51cdd2eae46696b27837d145285a68297d323ebb",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -369262,8 +369984,8 @@
         "trigger": "Name the consequence before you act, same as any Reticle drive:；If the check runs on blur rather than on keystroke, move focus to a different control as its own step before asserting: reticleact({ sessionId, ref: otherRef, action: \"focus\" }) on the submit button or the next field, since focusing anything else is what fires the blur you need. If it's debounced instead, don't sleep…",
         "steps": [],
         "sourceUrl": "https://github.com/reticlehq/reticle/blob/HEAD/skills/verify-form-validation/SKILL.md",
-        "sourceHash": "2ecf0d8950886f7e6e6131b1bd0fff5cf2e8afd1b254ef612dc9ac5f7fa306b0",
-        "extractedAt": 1794175450206
+        "sourceHash": "bccbd2d11ad4212d489ad518dfad07dfecac4b155b2625a3b28d21b5b410d876",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -369306,8 +370028,8 @@
         "trigger": "Verify that every interactive control on a page can take keyboard focus and that its primary action fires from the keyboard rather than only the mouse, and say plainly that Tab order cannot be verified today. Use when a component was hand-tested with a mouse, a custom dropdown/modal/combobox was added, or an accessibility report flags an unreachable control.",
         "steps": [],
         "sourceUrl": "https://github.com/reticlehq/reticle/blob/HEAD/skills/verify-keyboard-access/SKILL.md",
-        "sourceHash": "d3c32e1c0cc473458596b6e51465ec94db2297c2d9085421155fe1d7466961e2",
-        "extractedAt": 1794175450206
+        "sourceHash": "8dc703b54433506c0db6dc50d4cff048b0fbbeaa3231790cbbe5ab39edad46ae",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -391363,12 +392085,12 @@
       "howToUse": "Use when writing or reviewing Kotlin branching and control flow: when expressions, guard conditions, sealed type exhaustiveness, smart casts, nullable branching, early returns, or replacing complex if/else chains.",
       "usageGuide": {
         "extractorVersion": 3,
-        "summary": "Use when writing or reviewing Kotlin branching and control flow: when expressions, guard conditions, sealed type exhaustiveness, smart casts, nullable branching, early returns, or replacing complex if/else chains.",
-        "trigger": "Use when writing or reviewing Kotlin branching and control flow: when expressions, guard conditions, sealed type exhaustiveness, smart casts, nullable branching, early returns, or replacing complex if/else chains.",
+        "summary": "Use when writing or reviewing Kotlin branching and control flow: when expressions, nested checks in a when branch, guard conditions, sealed type exhaustiveness, smart casts, nullable branching, early returns, or replacing complex if/else chains.",
+        "trigger": "Use when writing or reviewing Kotlin branching and control flow: when expressions, nested checks in a when branch, guard conditions, sealed type exhaustiveness, smart casts, nullable branching, early returns, or replacing complex if/else chains.",
         "steps": [],
         "sourceUrl": "https://github.com/chrisbanes/skills/blob/HEAD/skills/kotlin-control-flow/SKILL.md",
-        "sourceHash": "dd45004142078e8fd8b231a18906db452af06da5ead09446ef0b2ec703d5159b",
-        "extractedAt": 1794205533616
+        "sourceHash": "90108fdd97b610eba3c4787c8195edb062146f1c2c6122312889d85f548fc70e",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -391411,8 +392133,8 @@
         "trigger": "Use when preparing, publishing, or checking readiness for a Kotlin library release, including verifying its gradle-maven-publish-plugin prerequisite, reconciling changelogs and API snapshots, and checking publication.",
         "steps": [],
         "sourceUrl": "https://github.com/chrisbanes/skills/blob/HEAD/skills/release-kotlin-library/SKILL.md",
-        "sourceHash": "0ea3088880c7a51f1aadebb85416e69b2742fe5b1856495646300597c647ca6d",
-        "extractedAt": 1794205533616
+        "sourceHash": "cc7bacf6f7a09be37562c091ead1285446ead5bd7c67586273d5ab38630d28d4",
+        "extractedAt": 1798264289207
       },
       "compatibleAgents": [],
       "isBundle": false,
@@ -940195,6 +940917,51 @@
       "sourceId": "mestrecs-skills"
     },
     {
+      "id": "nitzangames-headless-game-balance-root",
+      "name": "headless-game-balance",
+      "titleZh": "headless-game-balance",
+      "description": "Build and use deterministic headless simulations to tune game difficulty, progression, economies, drops, shops, encounters, and win rates without rendering. Use when balancing roguelites, puzzle games, strategy games, procedural runs, score curves, reward systems, or any game where seeded automated players can expose impossible stages, dominant choices, excessive variance, or regressions across balance versions.",
+      "stage": "design",
+      "category": "Community",
+      "author": {
+        "name": "nitzangames",
+        "url": "https://github.com/nitzangames",
+        "verified": false,
+        "avatar": "https://github.com/nitzangames.png"
+      },
+      "gitUrl": "https://github.com/nitzangames/headless-game-balance",
+      "stars": 28,
+      "halowakeScore": 75,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 28,
+        "forks": 5,
+        "lastCommitDaysAgo": 129,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Build and use deterministic headless simulations to tune game difficulty, progression, economies, drops, shops, encounters, and win rates without rendering. Use when balancing roguelites, puzzle games, strategy games, procedural runs, score curves, reward systems, or any game where seeded automated players can expose impossible stages, dominant choices, excessive variance, or regressions across…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Build and use deterministic headless simulations to tune game difficulty, progression, economies, drops, shops, encounters, and win rates without rendering. Use when balancing roguelites, puzzle games, strategy games, procedural runs, score curves, reward systems, or any game where seeded automated players can expose impossible stages, dominant choices, excessive variance, or regressions across…",
+        "trigger": "Build and use deterministic headless simulations to tune game difficulty, progression, economies, drops, shops, encounters, and win rates without rendering. Use when balancing roguelites, puzzle games, strategy games, procedural runs, score curves, reward systems, or any game where seeded automated players can expose impossible stages, dominant choices, excessive variance, or regressions across…",
+        "steps": [
+          "Run a small deterministic suite in CI. Run larger benchmarks before major balance releases. Store compact summaries as build artifacts and fail CI only on hard invariants or deliberately chosen thresholds; noisy metrics…"
+        ],
+        "sourceUrl": "https://github.com/nitzangames/headless-game-balance/blob/HEAD/SKILL.md",
+        "sourceHash": "6f1a844dbe3e1799a35b860c8e2a642543389406bb25def937729e35ef0c3b01",
+        "extractedAt": 1798264288126
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "nitzangames-headless-game-balance"
+    },
+    {
       "id": "viamindev-cgpilot-plugins-cgpilot-skills-cgpilot",
       "name": "cgpilot",
       "titleZh": "cgpilot",
@@ -956131,6 +956898,57 @@
       "compatibleAgents": [],
       "isBundle": false,
       "sourceId": "timeance-unity-text-locator"
+    },
+    {
+      "id": "vavo-comfyui-codex-plugins-comfyui-codex-skills-comfyui",
+      "name": "comfyui",
+      "titleZh": "comfyui",
+      "description": "Build, run, inspect, install, and troubleshoot ComfyUI workflows and integrations using official docs plus proven agent workflow patterns. Use when Codex needs to help with ComfyUI installation paths, ComfyUI Manager, custom node installation or dependencies, ComfyUI Server API or Comfy Cloud API calls, API-format workflow JSON, editor workflow conversion, node graph creation or modification, workflow-as-skill packaging, missing models or custom nodes, VRAM/startup/runtime failures, or quick beginner how-to guidance for ComfyUI.",
+      "stage": "requirement",
+      "category": "Community",
+      "author": {
+        "name": "vavo",
+        "url": "https://github.com/vavo",
+        "verified": false,
+        "avatar": "https://github.com/vavo.png"
+      },
+      "gitUrl": "https://github.com/vavo/comfyui-codex",
+      "subPath": "plugins/comfyui-codex/skills/comfyui",
+      "stars": 18,
+      "halowakeScore": 85,
+      "badge": "security",
+      "metrics": {
+        "githubStars": 18,
+        "forks": 2,
+        "lastCommitDaysAgo": 2,
+        "issueCloseRate": 95,
+        "securityAuditPassed": true
+      },
+      "tags": [
+        "agent",
+        "skill"
+      ],
+      "recommendedWith": [],
+      "howToUse": "Build, run, inspect, install, and troubleshoot ComfyUI workflows and integrations using official docs plus proven agent workflow patterns. Use when Codex needs to help with ComfyUI installation paths, ComfyUI Manager, custom node installation or dependencies, ComfyUI Server API or Comfy Cloud API calls, API-format workflow JSON, editor workflow conversion, node graph creation or modification,…",
+      "usageGuide": {
+        "extractorVersion": 3,
+        "summary": "Build, run, inspect, install, and troubleshoot ComfyUI workflows and integrations using official docs plus proven agent workflow patterns. Use when Codex needs to help with ComfyUI installation paths, ComfyUI Manager, custom node installation or dependencies, ComfyUI Server API or Comfy Cloud API calls, API-format workflow JSON, editor workflow conversion, node graph creation or modification,…",
+        "trigger": "Build, run, inspect, install, and troubleshoot ComfyUI workflows and integrations using official docs plus proven agent workflow patterns. Use when Codex needs to help with ComfyUI installation paths, ComfyUI Manager, custom node installation or dependencies, ComfyUI Server API or Comfy Cloud API calls, API-format workflow JSON, editor workflow conversion, node graph creation or modification,…",
+        "steps": [
+          "Identify target runtime: local ComfyUI server, Comfy Desktop, portable Windows build, cloud notebook, Runpod/Jupyter, Comfy Cloud, or Comfy Agent on Cloud.",
+          "For install work, identify install type, OS, GPU, Python environment, startup command, and whether Manager/custom nodes are involved before giving commands.",
+          "Establish the interface: local Server API defaults to http://127.0.0.1:8188; new external integrations should prefer Comfy API v2 and its SDKs; self-hosted v2 uses comfy-api-proxy; legacy Cloud v1 uses X-API-Key; Cloud…",
+          "Bootstrap facts: collect /systemstats, /objectinfo, /models, configured workflow folders, available models, and whether the user expects local-first or Cloud behavior.",
+          "Inspect before editing: detect API vs editor workflow JSON, call safe GET endpoints, and compare workflow classtype values with /objectinfo when available.",
+          "For workflow changes, modify the smallest set of node inputs. Do not invent custom node class names; fetch node definitions or ask for the workflow/custom node source."
+        ],
+        "sourceUrl": "https://github.com/vavo/comfyui-codex/blob/HEAD/plugins/comfyui-codex/skills/comfyui/SKILL.md",
+        "sourceHash": "57e6b3ba92d23878df8fe759a2744c6f3f0b2d176ce21b909f2540efda0b1cff",
+        "extractedAt": 1798264289169
+      },
+      "compatibleAgents": [],
+      "isBundle": false,
+      "sourceId": "vavo-comfyui-codex"
     },
     {
       "id": "windxran-fanqie-radar-skills-fanqie-radar",
